@@ -1,11 +1,5 @@
 {
-"id": "nkPjDxMrrkKbgHaV",
-"meta": {
-"instanceId": "a4bfc93e975ca233ac45ed7c9227d84cf5a2329310525917adaf3312e10d5462",
-"templateCredsSetupCompleted": true
-},
 "name": "Effortless Email Management with AI",
-"tags": [],
 "nodes": [
 {
 "id": "9d77e26f-de2b-4bd4-b0f0-9924a8f459a6",
@@ -20,7 +14,7 @@
 },
 "credentials": {
 "imap": {
-"id": "k31W9oGddl9pMDy4",
+"id": null,
 "name": "IMAP account"
 }
 },
@@ -48,7 +42,6 @@
 400,
 -320
 ],
-"webhookId": "a79ae1b4-648c-4cb4-b6cd-04ea3c1d9314",
 "parameters": {
 "html": "={{ $('Edit Fields').item.json.email }}",
 "options": {},
@@ -58,7 +51,7 @@
 },
 "credentials": {
 "smtp": {
-"id": "hRjP3XbDiIQqvi7x",
+"id": null,
 "name": "SMTP account"
 }
 },
@@ -80,14 +73,14 @@
 "qdrantCollection": {
 "__rl": true,
 "mode": "id",
-"value": "=COLLECTION"
+"value": "REPLACE_ME_QDRANT_COLLECTION"
 },
 "includeDocumentMetadata": false
 },
 "credentials": {
 "qdrantApi": {
-"id": "iyQ6MQiVaF3VMBmt",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 1
@@ -105,8 +98,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "CDX6QM4gLYanh0P4",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.2
@@ -170,8 +163,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "CDX6QM4gLYanh0P4",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.2
@@ -184,7 +177,6 @@
 -300,
 -180
 ],
-"webhookId": "d6dd2e7c-90ea-4b65-9c64-523d2541a054",
 "parameters": {
 "sendTo": "recipient@example.invalid",
 "message": "=<h3>MESSAGE</h3>\n{{ $('Email Trigger (IMAP)').item.json.textHtml }}\n\n<h3>AI RESPONSE</h3>\n{{ $json.email }}",
@@ -195,7 +187,7 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "nyuHvSX5HuqfMPlW",
+"id": null,
 "name": "Gmail account"
 }
 },
@@ -292,8 +284,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "qhny6r5ql9wwotpn",
-"name": "Qdrant API (Hetzner)"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -327,8 +319,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "qhny6r5ql9wwotpn",
-"name": "Qdrant API (Hetzner)"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -360,7 +352,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "HEy5EuZkgPZVEa9w",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -391,7 +383,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "HEy5EuZkgPZVEa9w",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -471,13 +463,13 @@
 "qdrantCollection": {
 "__rl": true,
 "mode": "id",
-"value": "=COLLECTION"
+"value": "REPLACE_ME_QDRANT_COLLECTION"
 }
 },
 "credentials": {
 "qdrantApi": {
-"id": "iyQ6MQiVaF3VMBmt",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 1
@@ -495,8 +487,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "CDX6QM4gLYanh0P4",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.1
@@ -530,7 +522,7 @@
 },
 "credentials": {
 "deepSeekApi": {
-"id": "sxh1rfZxonXV83hS",
+"id": null,
 "name": "DeepSeek account"
 }
 },
@@ -649,7 +641,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "de11da52-1513-4797-8070-b64e84b84158",
 "connections": {
 "Gmail": {
 "main": [

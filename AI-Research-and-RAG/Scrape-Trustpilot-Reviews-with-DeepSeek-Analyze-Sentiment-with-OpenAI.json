@@ -1,24 +1,5 @@
 {
-"id": "w434EiZ2z7klQAyp",
-"meta": {
-"instanceId": "a4bfc93e975ca233ac45ed7c9227d84cf5a2329310525917adaf3312e10d5462",
-"templateCredsSetupCompleted": true
-},
 "name": "Scrape Trustpilot Reviews with DeepSeek, Analyze Sentiment with OpenAI",
-"tags": [
-{
-"id": "2VG6RbmUdJ2VZbrj",
-"name": "Google Drive",
-"createdAt": "2024-12-04T16:50:56.177Z",
-"updatedAt": "2024-12-04T16:50:56.177Z"
-},
-{
-"id": "paTcf5QZDJsC2vKY",
-"name": "OpenAI",
-"createdAt": "2024-12-04T16:52:10.768Z",
-"updatedAt": "2024-12-04T16:52:10.768Z"
-}
-],
 "nodes": [
 {
 "id": "095a8e10-1630-4a1a-b6c9-7950ae1ed803",
@@ -337,7 +318,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "JYR6a64Qecd6t8Hb",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -474,7 +455,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "JYR6a64Qecd6t8Hb",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -659,7 +640,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "JYR6a64Qecd6t8Hb",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -698,8 +679,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "97Cz4cqyiy1RdcQL",
-"name": "DeepSeek"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -717,8 +698,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "CDX6QM4gLYanh0P4",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account 2"
 }
 },
 "typeVersion": 1.1
@@ -729,7 +710,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "43c8ee74-159c-4217-9cb4-554c63a3b183",
 "connections": {
 "If": {
 "main": [

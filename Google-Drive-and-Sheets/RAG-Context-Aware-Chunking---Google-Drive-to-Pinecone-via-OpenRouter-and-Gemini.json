@@ -1,18 +1,5 @@
 {
-"id": "VY4WBXuNDPxmOO5e",
-"meta": {
-"instanceId": "d16fb7d4b3eb9b9d4ad2ee6a7fbae593d73e9715e51f583c2a0e9acd1781c08e",
-"templateCredsSetupCompleted": true
-},
 "name": "RAG:Context-Aware Chunking | Google Drive to Pinecone via OpenRouter & Gemini",
-"tags": [
-{
-"id": "XZIQK6NdzGvgbZFd",
-"name": "Sell",
-"createdAt": "2025-01-15T12:28:48.424Z",
-"updatedAt": "2025-01-15T12:28:48.424Z"
-}
-],
 "nodes": [
 {
 "id": "7abbfa6e-4b17-4656-9b82-377b1bacf539",
@@ -51,8 +38,8 @@
 },
 "credentials": {
 "openRouterApi": {
-"id": "ddH6iNlm09UxrXvu",
-"name": "Auto: OpenRouter"
+"id": null,
+"name": "OpenRouter account"
 }
 },
 "typeVersion": 1
@@ -71,14 +58,14 @@
 "pineconeIndex": {
 "__rl": true,
 "mode": "list",
-"value": "context-rag-test",
-"cachedResultName": "context-rag-test"
+"value": "REPLACE_ME_PINECONE_INDEX",
+"cachedResultName": "REPLACE_ME_PINECONE_INDEX"
 }
 },
 "credentials": {
 "pineconeApi": {
-"id": "R3QGXSEIRTEAZttK",
-"name": "Auto: PineconeApi"
+"id": null,
+"name": "Pinecone account"
 }
 },
 "typeVersion": 1
@@ -96,8 +83,8 @@
 },
 "credentials": {
 "googlePalmApi": {
-"id": "9idxGZRZ3BAKDoxq",
-"name": "Google Gemini(PaLM) Api account"
+"id": null,
+"name": "Google Gemini account"
 }
 },
 "typeVersion": 1
@@ -155,8 +142,8 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "SsiQguNA8w3Wwv4w",
-"name": "Auto: Google Drive"
+"id": null,
+"name": "Google Drive account"
 }
 },
 "typeVersion": 3
@@ -307,7 +294,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "4f0e2203-5850-4a32-b1dd-5adc57fa43ff",
 "connections": {
 "Loop Over Items": {
 "main": [

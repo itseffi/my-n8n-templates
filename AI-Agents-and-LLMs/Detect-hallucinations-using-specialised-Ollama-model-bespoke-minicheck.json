@@ -1,8 +1,5 @@
 {
-"meta": {
-"instanceId": "6e361bfcd1e8378c9b07774b22409c7eaea7080f01d5248da45077c0c6108b99",
-"templateCredsSetupCompleted": true
-},
+"name": "Detect hallucinations using specialised Ollama model bespoke minicheck",
 "nodes": [
 {
 "id": "cbc036f7-b0e1-4eb4-94c3-7571c67a1efe",
@@ -62,7 +59,7 @@
 },
 "credentials": {
 "ollamaApi": {
-"id": "DeuK54dDNrCCnXHl",
+"id": null,
 "name": "Ollama account"
 }
 },
@@ -243,7 +240,7 @@
 },
 "credentials": {
 "ollamaApi": {
-"id": "DeuK54dDNrCCnXHl",
+"id": null,
 "name": "Ollama account"
 }
 },
@@ -474,5 +471,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

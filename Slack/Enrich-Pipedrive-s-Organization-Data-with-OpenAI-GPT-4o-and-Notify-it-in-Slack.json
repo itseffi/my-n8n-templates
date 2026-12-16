@@ -1,11 +1,5 @@
 {
-"id": "",
-"meta": {
-"instanceId": "",
-"templateCredsSetupCompleted": true
-},
 "name": "piepdrive-test",
-"tags": [],
 "nodes": [
 {
 "id": "b2838678-c796-4c99-a3da-a2cd1b42ea97",
@@ -15,15 +9,14 @@
 820,
 380
 ],
-"webhookId": "f5de09a8-6601-4ad5-8bc8-9b3f4b83e997",
 "parameters": {
 "action": "added",
 "object": "organization"
 },
 "credentials": {
 "pipedriveApi": {
-"id": "",
-"name": "Pipedrive Connection"
+"id": null,
+"name": "Pipedrive account"
 }
 },
 "typeVersion": 1
@@ -60,8 +53,8 @@
 },
 "credentials": {
 "pipedriveApi": {
-"id": "",
-"name": "Pipedrive Connection"
+"id": null,
+"name": "Pipedrive account"
 }
 },
 "typeVersion": 1
@@ -94,10 +87,6 @@
 "queryParameters": {
 "parameters": [
 {
-"name": "api_key",
-"value": "<YOUR_SCRAPINGBEE_API_KEY>"
-},
-{
 "name": "url",
 "value": "={{ $json.current.<random_api_id_custom_website_field> }}"
 },
@@ -106,9 +95,17 @@
 "value": "false"
 }
 ]
-}
 },
-"typeVersion": 4.2
+"authentication": "genericCredentialType",
+"genericAuthType": "httpQueryAuth"
+},
+"typeVersion": 4.2,
+"credentials": {
+"httpQueryAuth": {
+"id": null,
+"name": "Query auth account"
+}
+}
 },
 {
 "id": "906d44f0-7582-4742-9fd8-4c8dfba918e0",
@@ -146,8 +143,8 @@
 },
 "credentials": {
 "slackOAuth2Api": {
-"id": "",
-"name": "Slack Connection"
+"id": null,
+"name": "Slack account"
 }
 },
 "typeVersion": 2.2
@@ -182,8 +179,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "",
-"name": "OpenAi Connection"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.3
@@ -194,7 +191,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "",
 "connections": {
 "HTML To Markdown": {
 "main": [

@@ -1,18 +1,5 @@
 {
-"id": "vOSQYz747gtzj1zF",
-"meta": {
-"instanceId": "d16fb7d4b3eb9b9d4ad2ee6a7fbae593d73e9715e51f583c2a0e9acd1781c08e",
-"templateId": "2290"
-},
 "name": "Prod: Notion to Vector Store - Dimension 768",
-"tags": [
-{
-"id": "Vs70y1mj5s2XzUap",
-"name": "Production",
-"createdAt": "2024-12-24T14:42:00.549Z",
-"updatedAt": "2024-12-24T14:42:00.549Z"
-}
-],
 "nodes": [
 {
 "id": "6d2579b8-376f-44c3-82e8-9dc608efd98b",
@@ -54,8 +41,8 @@
 },
 "credentials": {
 "notionApi": {
-"id": "oktwaKqpFztx5hYX",
-"name": "Auto: Notion"
+"id": null,
+"name": "Notion account"
 }
 },
 "typeVersion": 1
@@ -80,8 +67,8 @@
 },
 "credentials": {
 "notionApi": {
-"id": "oktwaKqpFztx5hYX",
-"name": "Auto: Notion"
+"id": null,
+"name": "Notion account"
 }
 },
 "typeVersion": 2.2
@@ -197,8 +184,8 @@
 },
 "credentials": {
 "googlePalmApi": {
-"id": "9idxGZRZ3BAKDoxq",
-"name": "Google Gemini(PaLM) Api account"
+"id": null,
+"name": "Google Gemini account"
 }
 },
 "typeVersion": 1
@@ -217,25 +204,24 @@
 "pineconeIndex": {
 "__rl": true,
 "mode": "list",
-"value": "notion-pages",
-"cachedResultName": "notion-pages"
+"value": "REPLACE_ME_PINECONE_INDEX",
+"cachedResultName": "REPLACE_ME_PINECONE_INDEX"
 }
 },
 "credentials": {
 "pineconeApi": {
-"id": "R3QGXSEIRTEAZttK",
-"name": "Auto: PineconeApi"
+"id": null,
+"name": "Pinecone account"
 }
 },
 "typeVersion": 1
 }
 ],
-"active": true,
+"active": false,
 "pinData": {},
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "245f016a-7538-4f45-94f0-d8b7e5c9c891",
 "connections": {
 "Token Splitter": {
 "ai_textSplitter": [

@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "7858a8e25b8fc4dae485c1ef345e6fe74effb1f5060433ef500b4c186c965c18"
-},
+"name": "Daily Podcast Summary",
 "nodes": [
 {
 "id": "49ab7596-665e-4a0f-bb8b-9dc04525ce88",
@@ -18,7 +16,7 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "1MUdv1HbrQUFABiZ",
+"id": null,
 "name": "Gmail account"
 }
 },
@@ -128,8 +126,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "tTOOlpAaNT3QoKbQ",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 3
@@ -262,8 +260,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "tTOOlpAaNT3QoKbQ",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -433,7 +431,6 @@
 1600,
 1360
 ],
-"webhookId": "bc28bc57-d9ea-430e-88db-78d088a058cb",
 "parameters": {},
 "typeVersion": 1.1
 },
@@ -661,5 +658,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

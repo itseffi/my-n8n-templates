@@ -1,11 +1,5 @@
 {
-"id": "eOUewYsEzJmQixI6",
-"meta": {
-"instanceId": "77c4feba8f41570ef06dc76ece9a6ded0f0d44f7f1477a64c2d71a8508c11faa",
-"templateCredsSetupCompleted": true
-},
 "name": "Chat with Postgresql Database",
-"tags": [],
 "nodes": [
 {
 "id": "6501a54f-a68c-452d-b353-d7e871ca3780",
@@ -15,7 +9,6 @@
 -300,
 -80
 ],
-"webhookId": "cf1de04f-3e38-426c-89f0-3bdb110a5dcf",
 "parameters": {
 "options": {}
 },
@@ -55,8 +48,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "48uG61Ilo8jndw3r",
-"name": "Your OpenAI Account Credentials"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.2
@@ -78,8 +71,8 @@
 },
 "credentials": {
 "postgres": {
-"id": "nGI61D0TEEZz18rr",
-"name": "Your Postgresql Database Credentials"
+"id": null,
+"name": "Postgres account"
 }
 },
 "typeVersion": 2.5
@@ -176,8 +169,8 @@
 },
 "credentials": {
 "postgres": {
-"id": "nGI61D0TEEZz18rr",
-"name": "Your Postgresql Database Credentials"
+"id": null,
+"name": "Postgres account"
 }
 },
 "typeVersion": 2.5
@@ -199,8 +192,8 @@
 },
 "credentials": {
 "postgres": {
-"id": "nGI61D0TEEZz18rr",
-"name": "Your Postgresql Database Credentials"
+"id": null,
+"name": "Postgres account"
 }
 },
 "typeVersion": 2.5
@@ -211,7 +204,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "10c7c74e-b383-4ac7-8cb2-c9a15a2818fe",
 "connections": {
 "Chat History": {
 "ai_memory": [

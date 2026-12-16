@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "408f9fb9940c3cb18ffdef0e0150fe342d6e655c3a9fac21f0f644e8bedabcd9"
-},
+"name": "AI agent chat",
 "nodes": [
 {
 "id": "939bb301-5e12-4d5b-9a56-61a61cca5f0d",
@@ -17,8 +15,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -47,7 +45,7 @@
 },
 "credentials": {
 "serpApi": {
-"id": "aJCKjxx6U3K7ydDe",
+"id": null,
 "name": "SerpAPI account"
 }
 },
@@ -61,7 +59,6 @@
 360,
 240
 ],
-"webhookId": "53c136fe-3e77-4709-a143-fe82746dd8b6",
 "parameters": {
 "options": {}
 },
@@ -127,5 +124,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

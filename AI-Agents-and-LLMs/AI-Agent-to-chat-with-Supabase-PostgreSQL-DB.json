@@ -1,4 +1,5 @@
 {
+"name": "AI Agent to chat with Supabase PostgreSQL DB",
 "nodes": [
 {
 "id": "0a4e65b7-39be-44eb-8c66-913ebfe8a87a",
@@ -72,7 +73,6 @@
 720,
 400
 ],
-"webhookId": "6e95bc27-99a6-417c-8bf7-2831d7f7a4be",
 "parameters": {
 "options": {}
 },
@@ -91,7 +91,7 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "zJhr5piyEwVnWtaI",
+"id": null,
 "name": "OpenAI account"
 }
 },
@@ -114,8 +114,8 @@
 },
 "credentials": {
 "postgres": {
-"id": "AO9cER6p8uX7V07T",
-"name": "Postgres Account"
+"id": null,
+"name": "Postgres account"
 }
 },
 "typeVersion": 2.5
@@ -137,8 +137,8 @@
 },
 "credentials": {
 "postgres": {
-"id": "AO9cER6p8uX7V07T",
-"name": "Postgres Account"
+"id": null,
+"name": "Postgres account"
 }
 },
 "typeVersion": 2.5
@@ -193,8 +193,8 @@
 },
 "credentials": {
 "postgres": {
-"id": "AO9cER6p8uX7V07T",
-"name": "Postgres Account"
+"id": null,
+"name": "Postgres account"
 }
 },
 "typeVersion": 2.5
@@ -257,5 +257,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

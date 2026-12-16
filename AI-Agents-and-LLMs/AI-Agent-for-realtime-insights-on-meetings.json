@@ -1,4 +1,5 @@
 {
+"name": "AI Agent for realtime insights on meetings",
 "nodes": [
 {
 "id": "d44489b8-8cb7-4776-8c16-a8bb01e52171",
@@ -18,13 +19,13 @@
 "assistantId": {
 "__rl": true,
 "mode": "list",
-"value": "asst_D5t6bNnNpenmfC7PmvywMqyR",
-"cachedResultName": "Realtime Agent"
+"value": "REPLACE_ME_OPENAI_ASSISTANT_ID",
+"cachedResultName": "REPLACE_ME_OPENAI_ASSISTANT_ID"
 }
 },
 "credentials": {
 "openAiApi": {
-"id": "SphXAX7rlwRLkiox",
+"id": null,
 "name": "OpenAI account"
 }
 },
@@ -47,8 +48,8 @@
 },
 "credentials": {
 "postgres": {
-"id": "AO9cER6p8uX7V07T",
-"name": "Postgres Account"
+"id": null,
+"name": "Postgres account"
 }
 },
 "typeVersion": 2.5
@@ -72,8 +73,8 @@
 },
 "credentials": {
 "postgres": {
-"id": "AO9cER6p8uX7V07T",
-"name": "Postgres Account"
+"id": null,
+"name": "Postgres account"
 }
 },
 "typeVersion": 2.5
@@ -98,8 +99,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "lfHu7Kn7L7SH3LAF",
-"name": "Recall"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -130,7 +131,7 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "SphXAX7rlwRLkiox",
+"id": null,
 "name": "OpenAI account"
 }
 },
@@ -161,8 +162,8 @@
 },
 "credentials": {
 "supabaseApi": {
-"id": "iVKNf5qv3ZFhq0ZV",
-"name": "Supabase Account"
+"id": null,
+"name": "Supabase account"
 }
 },
 "typeVersion": 1
@@ -231,7 +232,7 @@
 "id": "4891fa6e-2dd5-4433-925c-5497ec82e8ab",
 "name": "meeting_url",
 "type": "string",
-"value": "https://meet.google.com/iix-vrav-kuc"
+"value": "REPLACE_ME_MEETING_URL"
 }
 ]
 }
@@ -246,9 +247,8 @@
 -320,
 -300
 ],
-"webhookId": "7f176935-cb83-4147-ac14-48c8d747863a",
 "parameters": {
-"path": "d074ca1e-52f9-47af-8587-8c24d431f9cd",
+"path": "REPLACE_ME_WEBHOOK_PATH",
 "options": {},
 "httpMethod": "POST"
 },
@@ -398,86 +398,7 @@
 "typeVersion": 1
 }
 ],
-"pinData": {
-"Create Recall bot": [
-{
-"id": "ab35fa56-e42b-47c6-b716-eac8d12af601",
-"join_at": null,
-"metadata": {},
-"recording": null,
-"video_url": null,
-"recordings": [],
-"meeting_url": {
-"platform": "google_meet",
-"meeting_id": "zst-ymag-zoa"
-},
-"status_changes": [
-{
-"code": "ready",
-"message": null,
-"sub_code": null,
-"created_at": "2024-11-01T11:29:32.364684Z"
-}
-],
-"meeting_metadata": null,
-"calendar_meetings": [],
-"meeting_participants": []
-}
-],
-"Insert Transcription Part": [
-{
-"dialog": "[{\"order\": 1, \"words\": \"Wait.\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": null, \"speaker_id\": 100}, {\"order\": 2, \"words\": \"A bit.\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": null, \"speaker_id\": 100}, {\"order\": 3, \"words\": \"It's not even subtitles and it's not even a real. It's. A Google Meet.\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": null, \"speaker_id\": 100}, {\"order\": 4, \"words\": \"Same story. I wasn't prepared. I don't know what to tell you. Maybe my AI body can help me.\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": null, \"speaker_id\": 100}, {\"order\": 5, \"words\": \"What truth?\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": null, \"speaker_id\": 100}, {\"order\": 6, \"words\": \"You can get the same AI body in one day. Just drop AI in comment and I will. Send you a guide.\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": null, \"speaker_id\": 100}, {\"order\": 7, \"words\": \"As it works well.\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": \"null\", \"speaker_id\": 100}, {\"order\": 8, \"words\": \"As it works well.\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": \"null\", \"speaker_id\": 100}, {\"order\": 9, \"words\": \"As it works well.\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": \"null\", \"speaker_id\": 100}, {\"order\": 10, \"words\": \"Let's it works well.\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": \"null\", \"speaker_id\": 100}, {\"order\": 11, \"words\": \"Let's it works well.\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": \"null\", \"speaker_id\": 100}, {\"order\": 12, \"words\": \"Let's it works well.\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": \"null\", \"speaker_id\": 100, \"date_updated\": \"2024-11-22T08:41:24.164+01:00\"}, {\"order\": 13, \"words\": \"Let's it works well.\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": \"null\", \"speaker_id\": 100, \"date_updated\": \"2024-11-22T08:50:11.330+01:00\"}]",
-"thread_id": "thread_0g7p3iE7MYmDPiUuPiZP5vfR",
-"date_updated": "2024-11-22T08:37:55.751+01:00"
-}
-],
-"Scenario 2 Start - Webhook": [
-{
-"body": {
-"data": {
-"bot_id": "0032c6e2-78e9-46e7-a2ef-41d7b853ef48",
-"transcript": {
-"words": [
-{
-"text": "Let's",
-"end_time": 11.88,
-"start_time": 11.68
-},
-{
-"text": "it",
-"end_time": 12.12,
-"start_time": 11.88
-},
-{
-"text": "works",
-"end_time": 12.44,
-"start_time": 12.12
-},
-{
-"text": "well.",
-"end_time": 12.48,
-"start_time": 12.44
-}
-],
-"source": "smart_annotator",
-"speaker": "REPLACE_ME_SPEAKER_NAME",
-"is_final": true,
-"language": null,
-"speaker_id": 100,
-"original_transcript_id": 32
-},
-"recording_id": "ee1ad589-39fe-4ed5-b96f-cd14c63f3bc2"
-},
-"event": "bot.transcription"
-},
-"query": {},
-"params": {},
-"headers": {},
-"webhookUrl": "REPLACE_ME_TRANSCRIPTION_WEBHOOK_URL",
-"executionMode": "production"
-}
-]
-},
+"pinData": {},
 "connections": {
 "OpenAI1": {
 "main": [
@@ -567,5 +488,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

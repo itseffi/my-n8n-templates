@@ -1,17 +1,5 @@
 {
-"id": "itzURpN5wbUNOXOw",
-"meta": {
-"instanceId": "205b3bc06c96f2dc835b4f00e1cbf9a937a74eeb3b47c99d0c30b0586dbf85aa"
-},
 "name": "[2/2] KNN classifier (lands dataset)",
-"tags": [
-{
-"id": "QN7etptCmdcGIpkS",
-"name": "classifier",
-"createdAt": "2024-12-08T22:08:15.968Z",
-"updatedAt": "2024-12-09T19:25:04.113Z"
-}
-],
 "nodes": [
 {
 "id": "33373ccb-164e-431c-8a9a-d68668fc70be",
@@ -33,8 +21,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "Vb0RNVDnIHmgnZOP",
-"name": "Voyage API"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -59,8 +47,8 @@
 },
 "credentials": {
 "qdrantApi": {
-"id": "it3j3hP9FICqhgX6",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 4.2
@@ -268,7 +256,7 @@
 "id": "58b7384d-fd0c-44aa-9f8e-0306a99be431",
 "name": "qdrantCloudURL",
 "type": "string",
-"value": "=https://152bc6e2-832a-415c-a1aa-fb529f8baf8d.eu-central-1-0.aws.cloud.qdrant.io"
+"value": "REPLACE_ME_QDRANT_BASE_URL"
 },
 {
 "id": "e34c4d88-b102-43cc-a09e-e0553f2da23a",
@@ -418,21 +406,10 @@
 }
 ],
 "active": false,
-"pinData": {
-"Execute Workflow Trigger": [
-{
-"json": {
-"query": {
-"imageURL": "REPLACE_ME_SAMPLE_IMAGE_URL"
-}
-}
-}
-]
-},
+"pinData": {},
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "c8cfe732-fd78-4985-9540-ed8cb2de7ef3",
 "connections": {
 "Check tie": {
 "main": [

@@ -1,18 +1,5 @@
 {
-"id": "VhN3CX6QPBkX77pZ",
-"meta": {
-"instanceId": "98bf0d6aef1dd8b7a752798121440fb171bf7686b95727fd617f43452393daa3",
-"templateCredsSetupCompleted": true
-},
 "name": "Use any LLM-Model via OpenRouter",
-"tags": [
-{
-"id": "uumvgGHY5e6zEL7V",
-"name": "Published Template",
-"createdAt": "2025-02-10T11:18:10.923Z",
-"updatedAt": "2025-02-10T11:18:10.923Z"
-}
-],
 "nodes": [
 {
 "id": "b72721d2-bce7-458d-8ff1-cc9f6d099aaf",
@@ -88,7 +75,6 @@
 -660,
 -640
 ],
-"webhookId": "71f56e44-401f-44ba-b54d-c947e283d034",
 "parameters": {
 "options": {}
 },
@@ -137,8 +123,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "66JEQJ5kJel1P9t3",
-"name": "OpenRouter"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.1
@@ -164,7 +150,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "6d0caf5d-d6e6-4059-9211-744b0f4bc204",
 "connections": {
 "Settings": {
 "main": [

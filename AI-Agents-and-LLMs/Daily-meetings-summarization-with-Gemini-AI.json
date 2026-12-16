@@ -1,11 +1,5 @@
 {
-"id": "jAML9xW28lOdsObH",
-"meta": {
-"instanceId": "be04c66ddabda64dad2c5d4c4611c3879370cfcff746359dfed22dbbfaacfc1a",
-"templateCredsSetupCompleted": true
-},
 "name": "Daily meetings summarization with Gemini AI",
-"tags": [],
 "nodes": [
 {
 "id": "2f5c6f8b-023a-4fc0-8684-66d7f743af0a",
@@ -63,7 +57,6 @@
 660,
 100
 ],
-"webhookId": "636ae330-cc22-408b-b6a5-caf02e48897f",
 "parameters": {
 "text": "=Gemini : {{ $json.output.removeMarkdown() }} ",
 "select": "channel",
@@ -80,7 +73,7 @@
 },
 "credentials": {
 "slackApi": {
-"id": "DFQMzAsWKIdZFCR4",
+"id": null,
 "name": "Slack account"
 }
 },
@@ -111,8 +104,8 @@
 },
 "credentials": {
 "googleCalendarOAuth2Api": {
-"id": "R2W7XHvEyQgyykI0",
-"name": "Google Calendar Account"
+"id": null,
+"name": "Google Calendar account"
 }
 },
 "typeVersion": 1.2
@@ -183,8 +176,8 @@
 },
 "credentials": {
 "googlePalmApi": {
-"id": "3BBJHhMKD8W8VfL4",
-"name": "Google Gemini(PaLM) Api account"
+"id": null,
+"name": "Google Gemini account"
 }
 },
 "typeVersion": 1
@@ -195,7 +188,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "e517b214-b0e5-4119-8aaf-77ee0655dd78",
 "connections": {
 "Schedule Trigger": {
 "main": [

@@ -1,10 +1,5 @@
 {
-"id": "ZVUQL1bUQ8gBCZTl",
-"meta": {
-"instanceId": "23e6ce638471979c8a2c72a9fb50e44f4f2bfd5a9fc2f5b7f5c842b9abeb9393"
-},
 "name": "Chat with Google Sheet",
-"tags": [],
 "nodes": [
 {
 "id": "89af21df-1125-4df6-9d43-a643e02bb53f",
@@ -87,7 +82,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "cTLaIZBSFJlHuZNs",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -414,8 +409,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "58qWzMjeNE8GjMmI",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -428,7 +423,6 @@
 620,
 560
 ],
-"webhookId": "2b9d9c42-adf4-425d-b0a5-e4f60c750e63",
 "parameters": {},
 "typeVersion": 1
 },
@@ -451,20 +445,10 @@
 }
 ],
 "active": false,
-"pinData": {
-"Execute Workflow Trigger": [
-{
-"json": {
-"query": "222",
-"operation": "row"
-}
-}
-]
-},
+"pinData": {},
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "94885609-92bb-498c-9628-35d9044593e7",
 "connections": {
 "Filter": {
 "main": [

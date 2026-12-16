@@ -1,11 +1,5 @@
 {
-"id": "FU3MrLkaTHmfdG4n",
-"meta": {
-"instanceId": "3294023dd650d95df294922b9d55d174ef26f4a2e6cce97c8a4ab5f98f5b8c7b",
-"templateCredsSetupCompleted": true
-},
 "name": "Hugging Face to Notion",
-"tags": [],
 "nodes": [
 {
 "id": "32d5bfee-97f1-4e92-b62e-d09bdd9c3821",
@@ -176,8 +170,8 @@
 },
 "credentials": {
 "notionApi": {
-"id": "I5KdUzwhWnphQ862",
-"name": "notion"
+"id": null,
+"name": "Notion account"
 }
 },
 "typeVersion": 2.2,
@@ -228,8 +222,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "LmLcxHwbzZNWxqY6",
-"name": "Unnamed credential"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.8
@@ -295,8 +289,8 @@
 },
 "credentials": {
 "notionApi": {
-"id": "I5KdUzwhWnphQ862",
-"name": "notion"
+"id": null,
+"name": "Notion account"
 }
 },
 "typeVersion": 2.2
@@ -328,12 +322,11 @@
 "typeVersion": 1.2
 }
 ],
-"active": true,
+"active": false,
 "pinData": {},
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "4b0ec2a3-253d-46d5-a4d4-1d9ff21ba4a3",
 "connections": {
 "If": {
 "main": [

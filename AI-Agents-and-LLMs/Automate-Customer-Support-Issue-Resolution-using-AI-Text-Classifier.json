@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "408f9fb9940c3cb18ffdef0e0150fe342d6e655c3a9fac21f0f644e8bedabcd9"
-},
+"name": "Automate Customer Support Issue Resolution using AI Text Classifier",
 "nodes": [
 {
 "id": "645799b0-7ddb-4acb-a95d-3b04eadff445",
@@ -17,8 +15,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -37,8 +35,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -57,8 +55,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -77,8 +75,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -116,8 +114,8 @@
 },
 "credentials": {
 "jiraSoftwareCloudApi": {
-"id": "IH5V74q6PusewNjD",
-"name": "Jira SW Cloud account"
+"id": null,
+"name": "Jira Cloud account"
 }
 },
 "typeVersion": 1
@@ -144,8 +142,8 @@
 },
 "credentials": {
 "jiraSoftwareCloudApi": {
-"id": "IH5V74q6PusewNjD",
-"name": "Jira SW Cloud account"
+"id": null,
+"name": "Jira Cloud account"
 }
 },
 "typeVersion": 1
@@ -166,8 +164,8 @@
 },
 "credentials": {
 "jiraSoftwareCloudApi": {
-"id": "IH5V74q6PusewNjD",
-"name": "Jira SW Cloud account"
+"id": null,
+"name": "Jira Cloud account"
 }
 },
 "typeVersion": 1
@@ -202,8 +200,8 @@
 },
 "credentials": {
 "jiraSoftwareCloudApi": {
-"id": "IH5V74q6PusewNjD",
-"name": "Jira SW Cloud account"
+"id": null,
+"name": "Jira Cloud account"
 }
 },
 "typeVersion": 1
@@ -224,8 +222,8 @@
 },
 "credentials": {
 "jiraSoftwareCloudApi": {
-"id": "IH5V74q6PusewNjD",
-"name": "Jira SW Cloud account"
+"id": null,
+"name": "Jira Cloud account"
 }
 },
 "typeVersion": 1
@@ -309,8 +307,8 @@
 },
 "credentials": {
 "jiraSoftwareCloudApi": {
-"id": "IH5V74q6PusewNjD",
-"name": "Jira SW Cloud account"
+"id": null,
+"name": "Jira Cloud account"
 }
 },
 "typeVersion": 1
@@ -450,7 +448,7 @@
 },
 "credentials": {
 "slackApi": {
-"id": "VfK3js0YdqBdQLGP",
+"id": null,
 "name": "Slack account"
 }
 },
@@ -478,8 +476,8 @@
 },
 "credentials": {
 "jiraSoftwareCloudApi": {
-"id": "IH5V74q6PusewNjD",
-"name": "Jira SW Cloud account"
+"id": null,
+"name": "Jira Cloud account"
 }
 },
 "typeVersion": 1
@@ -501,8 +499,8 @@
 },
 "credentials": {
 "jiraSoftwareCloudApi": {
-"id": "IH5V74q6PusewNjD",
-"name": "Jira SW Cloud account"
+"id": null,
+"name": "Jira Cloud account"
 }
 },
 "typeVersion": 1
@@ -720,8 +718,8 @@
 },
 "credentials": {
 "jiraSoftwareCloudApi": {
-"id": "IH5V74q6PusewNjD",
-"name": "Jira SW Cloud account"
+"id": null,
+"name": "Jira Cloud account"
 }
 },
 "typeVersion": 1
@@ -744,7 +742,7 @@
 },
 "credentials": {
 "notionApi": {
-"id": "iHBHe7ypzz4mZExM",
+"id": null,
 "name": "Notion account"
 }
 },
@@ -773,7 +771,7 @@
 },
 "credentials": {
 "slackApi": {
-"id": "VfK3js0YdqBdQLGP",
+"id": null,
 "name": "Slack account"
 }
 },
@@ -1112,5 +1110,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

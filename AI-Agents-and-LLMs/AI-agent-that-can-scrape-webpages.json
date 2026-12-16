@@ -1,10 +1,5 @@
 {
-"id": "dsKnCFwysROIA4MT",
-"meta": {
-"instanceId": "03524270bab2c2dfd5b82778cd1355e56cdda3cf098bf2dfd865e18164c00485"
-},
 "name": "Agent with custom HTTP Request",
-"tags": [],
 "nodes": [
 {
 "id": "e7374976-f3c1-4f60-ae57-9eec65444216",
@@ -35,8 +30,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "wPFAzp4ZHdLLwvkK",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -393,7 +388,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "9db853c5-3658-47c1-b98a-5858b1c184ec",
 "connections": {
 "CONFIG": {
 "main": [

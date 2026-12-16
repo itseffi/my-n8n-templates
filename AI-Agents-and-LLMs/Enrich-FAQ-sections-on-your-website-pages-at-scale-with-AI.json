@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "ff412ab2a6cd55af5dedbbab9b8e43f0f3a0cb16fb794fa8d3837f957b771ad2"
-},
+"name": "Enrich FAQ sections on your website pages at scale with AI",
 "nodes": [
 {
 "id": "9c3c06eb-8b48-4229-9b16-7fe7c4f886c3",
@@ -775,8 +773,8 @@
 },
 "credentials": {
 "wordpressApi": {
-"id": "dk1CzqTOkihXrjym",
-"name": "Wordpress account"
+"id": null,
+"name": "WordPress account"
 }
 },
 "typeVersion": 1
@@ -1157,5 +1155,6 @@ null,
 ]
 ]
 }
-}
+},
+"active": false
 }

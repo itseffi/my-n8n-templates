@@ -1,4 +1,5 @@
 {
+"name": "Deduplicate Scraping AI Grants for Eligibility using AI",
 "nodes": [
 {
 "id": "c17e444e-0a5e-4bfe-8de6-c3185de4465d",
@@ -52,8 +53,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -107,8 +108,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -406,7 +407,7 @@
 },
 "credentials": {
 "airtableTokenApi": {
-"id": "Und0frCQ6SNVX3VV",
+"id": null,
 "name": "Airtable Personal Access Token account"
 }
 },
@@ -472,7 +473,7 @@
 },
 "credentials": {
 "airtableTokenApi": {
-"id": "Und0frCQ6SNVX3VV",
+"id": null,
 "name": "Airtable Personal Access Token account"
 }
 },
@@ -638,7 +639,7 @@
 },
 "credentials": {
 "airtableTokenApi": {
-"id": "Und0frCQ6SNVX3VV",
+"id": null,
 "name": "Airtable Personal Access Token account"
 }
 },
@@ -653,7 +654,6 @@
 480,
 500
 ],
-"webhookId": "37eeec7a-1982-4137-8473-313bfb6c5b42",
 "parameters": {
 "sendTo": "={{ $json.Email }}",
 "message": "={{ $('Generate Email').first().json.html }}",
@@ -662,7 +662,7 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "Sf5Gfl9NiFTNXFWb",
+"id": null,
 "name": "Gmail account"
 }
 },
@@ -881,5 +881,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

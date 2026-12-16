@@ -1,18 +1,5 @@
 {
-"id": "nkMjcOC4hpte1a0t",
-"meta": {
-"instanceId": "3986dc65ca3ddc4ee46e71fc194b0a9d4ef46d960a5e71624f9f7eaa198213cb",
-"templateCredsSetupCompleted": true
-},
 "name": "Extract spend details (template)",
-"tags": [
-{
-"id": "9mCuuNEpnYNvVzb8",
-"name": "Finance",
-"createdAt": "2024-09-15T07:22:30.749Z",
-"updatedAt": "2024-09-15T07:22:30.749Z"
-}
-],
 "nodes": [
 {
 "id": "8e1e0861-9f06-4fe2-a9c1-423bab246959",
@@ -26,7 +13,7 @@
 "simple": false,
 "filters": {
 "labelIds": [
-"Label_7885838942566773656"
+"REPLACE_ME_GMAIL_LABEL_ID"
 ]
 },
 "options": {
@@ -42,7 +29,7 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "fegneFqi8XJX3NJH",
+"id": null,
 "name": "Gmail account"
 }
 },
@@ -60,7 +47,7 @@
 "simple": false,
 "filters": {
 "labelIds": [
-"Label_371722915607774622"
+"REPLACE_ME_GMAIL_LABEL_ID_2"
 ]
 },
 "options": {
@@ -76,7 +63,7 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "fegneFqi8XJX3NJH",
+"id": null,
 "name": "Gmail account"
 }
 },
@@ -93,9 +80,7 @@
 380
 ],
 "parameters": {
-"options": {
-"password": "E223706995"
-},
+"options": {},
 "operation": "pdf",
 "binaryPropertyName": "attachment_0"
 },
@@ -112,9 +97,7 @@
 580
 ],
 "parameters": {
-"options": {
-"password": "E223706995"
-},
+"options": {},
 "operation": "pdf",
 "binaryPropertyName": "attachment_0"
 },
@@ -187,8 +170,8 @@
 },
 "credentials": {
 "googlePalmApi": {
-"id": "QR3KfTwhKpbgAGWU",
-"name": "Google Gemini(PaLM) Api account"
+"id": null,
+"name": "Google Gemini account"
 }
 },
 "typeVersion": 1
@@ -309,7 +292,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "flAcWUeyvdjh7MiW",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -649,7 +632,7 @@
 },
 "credentials": {
 "groqApi": {
-"id": "vaG2nZFaKeQarQHw",
+"id": null,
 "name": "Groq account"
 }
 },
@@ -785,7 +768,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "flAcWUeyvdjh7MiW",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -860,7 +843,7 @@
 "parameters": {
 "width": 720,
 "height": 560,
-"content": "# A. Get data\n- Set up labels in Gmail\n- Suggested using Gmail filters to move emails to labels automatically"
+"content": "# A. Get data\n- Set up labels in Gmail\n- Suggested using Gmail filters to move emails to labels automatically\n\nFor password-protected statements, configure the Password option privately in both Extract invoice and Extract payment. Leave it unset for unprotected PDFs. Test each branch with a sample document."
 },
 "typeVersion": 1
 },
@@ -903,7 +886,6 @@
 "saveManualExecutions": true,
 "saveExecutionProgress": true
 },
-"versionId": "211d9ccc-7a66-41c8-bda1-eacde400eeff",
 "connections": {
 "HTML": {
 "main": [

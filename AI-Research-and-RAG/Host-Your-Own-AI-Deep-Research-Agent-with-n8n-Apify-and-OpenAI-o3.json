@@ -1,8 +1,5 @@
 {
-"meta": {
-"instanceId": "408f9fb9940c3cb18ffdef0e0150fe342d6e655c3a9fac21f0f644e8bedabcd9",
-"templateCredsSetupCompleted": true
-},
+"name": "Host Your Own AI Deep Research Agent with n8n Apify and OpenAI o3",
 "nodes": [
 {
 "id": "645ae2b1-799e-49be-8bdf-12cd1bb739e6",
@@ -77,8 +74,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.2
@@ -101,8 +98,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.2
@@ -125,8 +122,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.2
@@ -153,7 +150,6 @@
 -1760,
 -460
 ],
-"webhookId": "7ddfaa7c-a523-4d92-b033-d76cd5a313e9",
 "parameters": {
 "options": {
 "path": "deep_research",
@@ -228,8 +224,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.2
@@ -466,12 +462,12 @@
 },
 "credentials": {
 "httpQueryAuth": {
-"id": "cO2w8RDNOZg8DRa8",
-"name": "Apify API"
+"id": null,
+"name": "Query auth account"
 },
 "httpHeaderAuth": {
-"id": "SV9BDKc1cRbZBeoL",
-"name": "Apify.com (personal token)"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -551,7 +547,6 @@
 -360,
 -380
 ],
-"webhookId": "ab0d9b81-73f6-4baa-a3cd-ac3b31397708",
 "parameters": {
 "options": {
 "formTitle": "DeepResearcher",
@@ -674,7 +669,6 @@
 960,
 -420
 ],
-"webhookId": "7b531f5d-942f-4c49-ac55-8ee480889600",
 "parameters": {
 "options": {},
 "operation": "completion",
@@ -779,8 +773,8 @@
 },
 "credentials": {
 "httpQueryAuth": {
-"id": "cO2w8RDNOZg8DRa8",
-"name": "Apify API"
+"id": null,
+"name": "Query auth account"
 }
 },
 "typeVersion": 4.2
@@ -962,8 +956,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.2
@@ -1047,7 +1041,7 @@
 },
 "credentials": {
 "notionApi": {
-"id": "iHBHe7ypzz4mZExM",
+"id": null,
 "name": "Notion account"
 }
 },
@@ -1226,7 +1220,7 @@
 },
 "credentials": {
 "notionApi": {
-"id": "iHBHe7ypzz4mZExM",
+"id": null,
 "name": "Notion account"
 }
 },
@@ -1260,7 +1254,7 @@
 },
 "credentials": {
 "notionApi": {
-"id": "iHBHe7ypzz4mZExM",
+"id": null,
 "name": "Notion account"
 }
 },
@@ -1298,7 +1292,7 @@
 },
 "credentials": {
 "notionApi": {
-"id": "iHBHe7ypzz4mZExM",
+"id": null,
 "name": "Notion account"
 }
 },
@@ -1394,8 +1388,8 @@
 },
 "credentials": {
 "googlePalmApi": {
-"id": "dSxo6ns5wn658r8N",
-"name": "Google Gemini(PaLM) Api account"
+"id": null,
+"name": "Google Gemini account"
 }
 },
 "typeVersion": 1
@@ -1458,7 +1452,7 @@
 },
 "credentials": {
 "notionApi": {
-"id": "iHBHe7ypzz4mZExM",
+"id": null,
 "name": "Notion account"
 }
 },
@@ -1478,7 +1472,7 @@
 "color": 7,
 "width": 1740,
 "height": 740,
-"content": "## 8. Web Search and Extracting Web Page Contents using [APIFY.com](https://www.apify.com?fpr=414q6)\n[Read more about the HTTP Request node](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/)\n\nHere is where I deviated a little from the reference implementation. I opted not to use Firecrawl.ai due to (1) high cost of the service and (2) a regular non-ai crawler would work just as well and probably quicker.\nInstead I'm using [APIFY.com](https://www.apify.com?fpr=414q6) which is a more performant, cost-effective and reliable web scraper service. If you don't want to use Apify, feel free to swap this out with your preferred service.\n\nThis step is the most exciting in terms of improvements and optimisations eg. mix in internal data sources! Add in Perplexity.ai or Jina.ai! Possibilities are endless."
+"content": "## 8. Web Search and Extracting Web Page Contents using [APIFY.com](https://www.apify.com)\n[Read more about the HTTP Request node](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/)\n\nHere is where I deviated a little from the reference implementation. I opted not to use Firecrawl.ai due to (1) high cost of the service and (2) a regular non-ai crawler would work just as well and probably quicker.\nInstead I'm using [APIFY.com](https://www.apify.com) which is a more performant, cost-effective and reliable web scraper service. If you don't want to use Apify, feel free to swap this out with your preferred service.\n\nThis step is the most exciting in terms of improvements and optimisations eg. mix in internal data sources! Add in Perplexity.ai or Jina.ai! Possibilities are endless."
 },
 "typeVersion": 1
 },
@@ -1547,7 +1541,7 @@
 },
 "credentials": {
 "notionApi": {
-"id": "iHBHe7ypzz4mZExM",
+"id": null,
 "name": "Notion account"
 }
 },
@@ -1785,7 +1779,6 @@
 780,
 -420
 ],
-"webhookId": "cf41a176-5d30-4274-955e-b0d5b483d37f",
 "parameters": {
 "options": {
 "formTitle": "DeepResearcher",
@@ -1812,7 +1805,6 @@
 -1560,
 -460
 ],
-"webhookId": "d4ea875f-83cb-49a8-8992-c08b4114c9bd",
 "parameters": {
 "options": {
 "formTitle": "DeepResearcher",
@@ -2122,7 +2114,7 @@
 "parameters": {
 "width": 520,
 "height": 1060,
-"content": "## n8n DeepResearcher\n### This template attempts to replicate OpenAI's DeepResearch feature which, at time of writing, is only available to their pro subscribers.\n\nThough the inner workings of DeepResearch have not been made public, it is presumed the feature relies on the ability to deep search the web, scrape web content and invoking reasoning models to generate reports. All of which n8n is really good at!\n\n### How it works\n* A form is used to first capture the user's research query and how deep they'd like the researcher to go.\n* Once submitted, a blank Notion page is created which will later hold the final report and the researcher gets to work.\n* The user's query goes through a recursive series of web serches and web scraping to collect data on the research topic to generate partial learnings.\n* Once complete, all learnings are combined and given to a reasoning LLM to generate the final report.\n* The report is then written to the placeholder Notion page created earlier. \n\n### How to use\n* Create a Notion database with Name (title), Description and Request ID (rich text), Status (Not started, In progress, Done) and Last Updated (date). Share it with your integration and select it in the Notion nodes.\n* Sign-up for [APIFY.com](https://www.apify.com?fpr=414q6) API Key for web search and scraping services.\n* Ensure you have access to OpenAI's o3-mini model. Alternatively, switch this out for o1 series.\n* You must publish this workflow and ensure the form url is publically accessible.\n\n### On Depth & Breadth Configuration\nFor more detailed reports, increase depth and breadth but be warned the workflow will take a exponentially more time and money to complete. The defaults are usually good enough.\n\nDepth=1 & Breadth=2 - will take about 10 - 15mins.\nDepth=1 & Breadth=4 - will take about 30 - 40mins.\nDpeth=3 & Breadth=5 - will take about 2 - 5 hours!\n\n### Need Help?\nJoin the [Discord](https://discord.com/invite/XPKeKXeB7d) or ask in the [Forum](https://community.n8n.io/)!\n\nHappy Hacking!"
+"content": "## n8n DeepResearcher\n### This template attempts to replicate OpenAI's DeepResearch feature which, at time of writing, is only available to their pro subscribers.\n\nThough the inner workings of DeepResearch have not been made public, it is presumed the feature relies on the ability to deep search the web, scrape web content and invoking reasoning models to generate reports. All of which n8n is really good at!\n\n### How it works\n* A form is used to first capture the user's research query and how deep they'd like the researcher to go.\n* Once submitted, a blank Notion page is created which will later hold the final report and the researcher gets to work.\n* The user's query goes through a recursive series of web serches and web scraping to collect data on the research topic to generate partial learnings.\n* Once complete, all learnings are combined and given to a reasoning LLM to generate the final report.\n* The report is then written to the placeholder Notion page created earlier. \n\n### How to use\n* Create a Notion database with Name (title), Description and Request ID (rich text), Status (Not started, In progress, Done) and Last Updated (date). Share it with your integration and select it in the Notion nodes.\n* Sign-up for [APIFY.com](https://www.apify.com) API Key for web search and scraping services.\n* Ensure you have access to OpenAI's o3-mini model. Alternatively, switch this out for o1 series.\n* You must publish this workflow and ensure the form url is publically accessible.\n\n### On Depth & Breadth Configuration\nFor more detailed reports, increase depth and breadth but be warned the workflow will take a exponentially more time and money to complete. The defaults are usually good enough.\n\nDepth=1 & Breadth=2 - will take about 10 - 15mins.\nDepth=1 & Breadth=4 - will take about 30 - 40mins.\nDpeth=3 & Breadth=5 - will take about 2 - 5 hours!\n\n### Need Help?\nJoin the [Discord](https://discord.com/invite/XPKeKXeB7d) or ask in the [Forum](https://community.n8n.io/)!\n\nHappy Hacking!"
 },
 "typeVersion": 1
 },
@@ -2935,5 +2927,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

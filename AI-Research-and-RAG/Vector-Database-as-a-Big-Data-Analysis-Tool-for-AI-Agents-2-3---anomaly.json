@@ -1,17 +1,5 @@
 {
-"id": "m9aACcHqydEbH4nR",
-"meta": {
-"instanceId": "205b3bc06c96f2dc835b4f00e1cbf9a937a74eeb3b47c99d0c30b0586dbf85aa"
-},
 "name": "[2/3] Set up medoids (2 types) for anomaly detection (crops dataset)",
-"tags": [
-{
-"id": "spMntyrlE9ydvWFA",
-"name": "anomaly-detection",
-"createdAt": "2024-12-08T22:05:15.945Z",
-"updatedAt": "2024-12-09T12:50:19.287Z"
-}
-],
 "nodes": [
 {
 "id": "edaa871e-2b79-400e-8328-333d250bfdd2",
@@ -44,8 +32,8 @@
 },
 "credentials": {
 "qdrantApi": {
-"id": "it3j3hP9FICqhgX6",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 4.2
@@ -70,8 +58,8 @@
 },
 "credentials": {
 "qdrantApi": {
-"id": "it3j3hP9FICqhgX6",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 4.2
@@ -111,8 +99,8 @@
 },
 "credentials": {
 "qdrantApi": {
-"id": "it3j3hP9FICqhgX6",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 4.2
@@ -137,8 +125,8 @@
 },
 "credentials": {
 "qdrantApi": {
-"id": "it3j3hP9FICqhgX6",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 4.2
@@ -198,8 +186,8 @@
 },
 "credentials": {
 "qdrantApi": {
-"id": "it3j3hP9FICqhgX6",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 4.2
@@ -253,8 +241,8 @@
 },
 "credentials": {
 "qdrantApi": {
-"id": "it3j3hP9FICqhgX6",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 4.2
@@ -325,8 +313,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "Vb0RNVDnIHmgnZOP",
-"name": "Voyage API"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -351,8 +339,8 @@
 },
 "credentials": {
 "qdrantApi": {
-"id": "it3j3hP9FICqhgX6",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 4.2
@@ -377,8 +365,8 @@
 },
 "credentials": {
 "qdrantApi": {
-"id": "it3j3hP9FICqhgX6",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 4.2
@@ -467,8 +455,8 @@
 },
 "credentials": {
 "qdrantApi": {
-"id": "it3j3hP9FICqhgX6",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 4.2
@@ -535,7 +523,7 @@
 "id": "58b7384d-fd0c-44aa-9f8e-0306a99be431",
 "name": "qdrantCloudURL",
 "type": "string",
-"value": "=https://152bc6e2-832a-415c-a1aa-fb529f8baf8d.eu-central-1-0.aws.cloud.qdrant.io"
+"value": "REPLACE_ME_QDRANT_BASE_URL"
 },
 {
 "id": "e34c4d88-b102-43cc-a09e-e0553f2da23a",
@@ -603,8 +591,8 @@
 },
 "credentials": {
 "qdrantApi": {
-"id": "it3j3hP9FICqhgX6",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 4.2
@@ -848,8 +836,8 @@
 },
 "credentials": {
 "qdrantApi": {
-"id": "it3j3hP9FICqhgX6",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 4.2
@@ -977,7 +965,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "a23fc305-7ecd-4754-b208-2d964d9b1eda",
 "connections": {
 "Merge": {
 "main": [

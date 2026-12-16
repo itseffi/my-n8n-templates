@@ -1,41 +1,5 @@
 {
-"id": "744G7emgZe0pXaPB",
-"meta": {
-"instanceId": "d868e3d040e7bda892c81b17cf446053ea25d2556fcef89cbe19dd61a3e876e9"
-},
 "name": "Hacker News to Video Template",
-"tags": [
-{
-"id": "04PL2irdWYmF2Dg3",
-"name": "RunwayML",
-"createdAt": "2024-11-15T05:55:30.783Z",
-"updatedAt": "2024-11-15T05:55:30.783Z"
-},
-{
-"id": "yrY6updwSCXMsT0z",
-"name": "Video",
-"createdAt": "2024-11-15T05:55:34.333Z",
-"updatedAt": "2024-11-15T05:55:34.333Z"
-},
-{
-"id": "QsH2EXuw2e7YCv0K",
-"name": "OpenAI",
-"createdAt": "2024-11-15T04:05:20.872Z",
-"updatedAt": "2024-11-15T04:05:20.872Z"
-},
-{
-"id": "lvPj9rYRsKOHCi4J",
-"name": "Creatomate",
-"createdAt": "2024-11-19T15:59:16.134Z",
-"updatedAt": "2024-11-19T15:59:16.134Z"
-},
-{
-"id": "9LXACqpQLNtrM6or",
-"name": "Leonardo",
-"createdAt": "2024-11-19T15:59:21.368Z",
-"updatedAt": "2024-11-19T15:59:21.368Z"
-}
-],
 "nodes": [
 {
 "id": "c777c41b-842d-4504-a1a0-ccbb034a0fdd",
@@ -126,7 +90,7 @@
 ],
 "parameters": {
 "operation": "upload",
-"bucketName": "=",
+"bucketName": "REPLACE_ME_BUCKET_NAME",
 "additionalFields": {
 "grantRead": true,
 "parentFolderKey": "="
@@ -311,7 +275,6 @@
 2720,
 300
 ],
-"webhookId": "ddca5833-a40b-404a-9140-686cd4fa26cb",
 "parameters": {
 "unit": "minutes",
 "amount": 3
@@ -455,7 +418,6 @@
 3120,
 100
 ],
-"webhookId": "256c3814-6a52-4eb1-969a-30f9f3b8e04e",
 "parameters": {
 "amount": 30
 },
@@ -499,8 +461,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "ysxujEYFiY5ozRTS",
-"name": "OpenAI Account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.6
@@ -514,7 +476,6 @@
 3080,
 1020
 ],
-"webhookId": "6e4a0b8d-6c31-4a98-8ec3-2509aa2087e8",
 "parameters": {
 "unit": "minutes"
 },
@@ -569,8 +530,8 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "m8K1mbAUn7yuiEwl",
-"name": "Google Drive Account"
+"id": null,
+"name": "Google Drive account"
 }
 },
 "typeVersion": 3
@@ -675,8 +636,8 @@
 },
 "credentials": {
 "httpCustomAuth": {
-"id": "hIzUsjbtHLmIe6uM",
-"name": "RunwayML Custom Auth"
+"id": null,
+"name": "Custom auth account"
 }
 },
 "typeVersion": 4.2
@@ -689,7 +650,6 @@
 2720,
 700
 ],
-"webhookId": "89b31515-b403-4644-a2c1-970e5e774008",
 "parameters": {
 "unit": "minutes",
 "amount": 3
@@ -704,7 +664,6 @@
 3120,
 500
 ],
-"webhookId": "2efb873f-bcbd-41d9-99da-b2b57ef5ad93",
 "parameters": {
 "amount": 30
 },
@@ -819,8 +778,8 @@
 },
 "credentials": {
 "httpCustomAuth": {
-"id": "hIzUsjbtHLmIe6uM",
-"name": "RunwayML Custom Auth"
+"id": null,
+"name": "Custom auth account"
 }
 },
 "typeVersion": 4.2
@@ -940,8 +899,8 @@
 },
 "credentials": {
 "httpCustomAuth": {
-"id": "hIzUsjbtHLmIe6uM",
-"name": "RunwayML Custom Auth"
+"id": null,
+"name": "Custom auth account"
 }
 },
 "typeVersion": 4.2
@@ -968,8 +927,8 @@
 },
 "credentials": {
 "httpCustomAuth": {
-"id": "hIzUsjbtHLmIe6uM",
-"name": "RunwayML Custom Auth"
+"id": null,
+"name": "Custom auth account"
 }
 },
 "typeVersion": 4.2
@@ -1037,8 +996,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "ysxujEYFiY5ozRTS",
-"name": "OpenAI Account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.6
@@ -1081,7 +1040,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "c7ab1ecd-50cb-4e4b-b2f7-aade804bbd63",
 "connections": {
 "X": {
 "main": [

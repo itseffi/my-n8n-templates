@@ -1,10 +1,5 @@
 {
-"id": "Telr6HU0ltH7s9f7",
-"meta": {
-"instanceId": "31e69f7f4a77bf465b805824e303232f0227212ae922d12133a0f96ffeab4fef"
-},
 "name": "🗨️Ollama Chat",
-"tags": [],
 "nodes": [
 {
 "id": "9560e89b-ea08-49dc-924e-ec8b83477340",
@@ -14,7 +9,6 @@
 280,
 60
 ],
-"webhookId": "4d06a912-2920-489c-a33c-0e3ea0b66745",
 "parameters": {
 "options": {}
 },
@@ -49,7 +43,7 @@
 },
 "credentials": {
 "ollamaApi": {
-"id": "IsSBWGtcJbjRiKqD",
+"id": null,
 "name": "Ollama account"
 }
 },
@@ -257,7 +251,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "5175454a-91b7-4c57-890d-629bd4e8d2fd",
 "connections": {
 "Ollama Model": {
 "ai_languageModel": [

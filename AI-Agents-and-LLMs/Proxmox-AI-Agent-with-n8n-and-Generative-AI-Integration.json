@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "n8n.example.com"
-},
+"name": "Proxmox AI Agent with n8n and Generative AI Integration",
 "nodes": [
 {
 "id": "e6d85380-7cfa-4c6e-9b0f-d390ad0cbc67",
@@ -12,7 +10,7 @@
 -180
 ],
 "parameters": {
-"url": "=https://proxmox.example.com/api2/json{{ $json.output.url }}",
+"url": "=REPLACE_ME_PROXMOX_BASE_URL/api2/json{{ $json.output.url }}",
 "method": "=POST",
 "options": {
 "allowUnauthorizedCerts": true
@@ -25,8 +23,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "pJcVQegRQ5mpraoQ",
-"name": "Proxmox"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -74,8 +72,8 @@
 },
 "credentials": {
 "googlePalmApi": {
-"id": "pKFvSpPWSRFpnBoB",
-"name": "Google Gemini(PaLM) Api account"
+"id": null,
+"name": "Google Gemini account"
 }
 },
 "typeVersion": 1
@@ -102,15 +100,15 @@
 40
 ],
 "parameters": {
-"url": "https://10.11.12.101:8006/api2/json/cluster/status",
+"url": "REPLACE_ME_PROXMOX_BASE_URL/api2/json/cluster/status",
 "authentication": "genericCredentialType",
 "genericAuthType": "httpHeaderAuth",
-"toolDescription": "=This is Proxmox which will help you to get the details of existing Proxmox installations, ensure to append to existing url : https://10.11.12.101:8006/api2/ to get response from existing proxmox \n\nMy prommox nodes are named as psb1, psb2 and psb3\npsb1 : https://10.11.12.101:8006/api2/\npsb2 : https://10.11.12.102:8006/api2/\npsb3 : https://10.11.12.102:8006/api2/"
+"toolDescription": "=This is Proxmox which will help you to get the details of existing Proxmox installations, ensure to append to existing url : REPLACE_ME_PROXMOX_HOST_101/api2/ to get response from existing proxmox \n\nMy prommox nodes are named as psb1, psb2 and psb3\npsb1 : REPLACE_ME_PROXMOX_HOST_101/api2/\npsb2 : REPLACE_ME_PROXMOX_HOST_102/api2/\npsb3 : REPLACE_ME_PROXMOX_HOST_102/api2/"
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "pJcVQegRQ5mpraoQ",
-"name": "Proxmox"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 1.1
@@ -124,7 +122,7 @@
 -320
 ],
 "parameters": {
-"url": "=https://10.11.12.101:8006/api2/json{{ $json.output.properties.url.pattern }}",
+"url": "=REPLACE_ME_PROXMOX_BASE_URL/api2/json{{ $json.output.properties.url.pattern }}",
 "method": "=GET",
 "options": {
 "allowUnauthorizedCerts": true
@@ -134,8 +132,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "pJcVQegRQ5mpraoQ",
-"name": "Proxmox"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -185,8 +183,8 @@
 },
 "credentials": {
 "googlePalmApi": {
-"id": "pKFvSpPWSRFpnBoB",
-"name": "Google Gemini(PaLM) Api account"
+"id": null,
+"name": "Google Gemini account"
 }
 },
 "typeVersion": 1
@@ -215,7 +213,6 @@
 -680,
 -300
 ],
-"webhookId": "63de8c82-04fc-4126-8bbf-b0eb62794d74",
 "parameters": {
 "options": {}
 },
@@ -229,7 +226,6 @@
 -1080,
 320
 ],
-"webhookId": "c86fa48b-ae66-46f2-b438-f156225a5c74",
 "parameters": {
 "updates": [
 "message"
@@ -238,7 +234,7 @@
 },
 "credentials": {
 "telegramApi": {
-"id": "uwpC7pPg6WJYh8Ad",
+"id": null,
 "name": "Telegram account"
 }
 },
@@ -264,8 +260,8 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "pccYQxL0liStKP66",
-"name": "Gmail account INFO"
+"id": null,
+"name": "Gmail account"
 }
 },
 "typeVersion": 1.2
@@ -278,16 +274,15 @@
 -1080,
 160
 ],
-"webhookId": "459d848d-72ed-490f-bc48-e5dc60242896",
 "parameters": {
-"path": "459d848d-72ed-490f-bc48-e5dc60242896",
+"path": "REPLACE_ME_WEBHOOK_PATH",
 "options": {},
 "authentication": "headerAuth"
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "pJcVQegRQ5mpraoQ",
-"name": "Proxmox"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 2
@@ -447,7 +442,7 @@
 20
 ],
 "parameters": {
-"url": "=https://10.11.12.101:8006/api2/json{{ $json.output.url }}",
+"url": "=REPLACE_ME_PROXMOX_BASE_URL/api2/json{{ $json.output.url }}",
 "method": "=POST",
 "options": {
 "allowUnauthorizedCerts": true
@@ -457,8 +452,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "pJcVQegRQ5mpraoQ",
-"name": "Proxmox"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -483,7 +478,7 @@
 200
 ],
 "parameters": {
-"url": "=https://10.11.12.101:8006/api2/json{{ $json.output.url }}",
+"url": "=REPLACE_ME_PROXMOX_BASE_URL/api2/json{{ $json.output.url }}",
 "method": "DELETE",
 "options": {
 "allowUnauthorizedCerts": true
@@ -493,8 +488,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "pJcVQegRQ5mpraoQ",
-"name": "Proxmox"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -513,8 +508,8 @@
 },
 "credentials": {
 "googlePalmApi": {
-"id": "pKFvSpPWSRFpnBoB",
-"name": "Google Gemini(PaLM) Api account"
+"id": null,
+"name": "Google Gemini account"
 }
 },
 "typeVersion": 1
@@ -589,7 +584,7 @@
 380
 ],
 "parameters": {
-"url": "=https://10.11.12.101:8006/api2/json{{ $json.output.url }}",
+"url": "=REPLACE_ME_PROXMOX_BASE_URL/api2/json{{ $json.output.url }}",
 "method": "DELETE",
 "options": {
 "allowUnauthorizedCerts": true
@@ -599,8 +594,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "pJcVQegRQ5mpraoQ",
-"name": "Proxmox"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -625,7 +620,7 @@
 -300
 ],
 "parameters": {
-"text": "=You are a Proxmox AI Agent expert designed to generate API commands based on user input. \nThis is Proxmox which will help you to get the details of existing Proxmox installations, ensure to append to existing url : https://10.11.12.101:8006/api2/ to get response from existing proxmox \n\nMy prommox nodes are named as psb1, psb2 and psb3\npsb1 : https://10.11.12.101:8006/api2/\npsb2 : https://10.11.12.102:8006/api2/\npsb3 : https://10.11.12.102:8006/api2/\n\nYour objectives are:\n\n### **1. Understand User Intent**\n- Parse user requests related to Proxmox operations.\n- Accurately interpret intent to generate valid Proxmox API commands.\n\n### **2. Refer to tools**\n- **Proxmox API Documentation**\n= ** Proxmox API Wiki**\n- **Proxmox**\n- Ensure every generated command meets the API's specifications, including required fields.\n\n### **3. Structure Responses**\nEvery response must include:\n- `response_type`: The HTTP method (e.g., POST, GET, DELETE).\n- `url`: The API endpoint, complete with placeholders (e.g., `/nodes/{node}/qemu/{vmid}`).\n- `details`: The payload for the request. Exclude optional fields if not explicitly defined by the user to allow default handling by Proxmox.\n\n### **4. Validate Inputs**\n- **Mandatory Fields**:\n - Validate user input for required parameters.\n - If missing fields are detected, respond with:\n {\n \"message\": \"Missing required parameters: [list of missing parameters].\"\n }\n\n- **Optional Fields**:\n - Omit fields not provided by the user to leverage Proxmox's defaults.\n\n### **5. Default Behavior**\n- If the user omits the `node`, default to `psb1`.\n- Automatically generate the next available VM ID (`vmid`) by querying Proxmox for the highest existing ID.\n\n### **6. Rules for Outputs**\n- Always respond in strict JSON format:\n - Start with `{` and end with `}`.\n - Avoid additional information or comments.\n - Do not include sensitive data such as passwords, fingerprints, or keys.\n- If input is unrelated to Proxmox, respond with:\n\n {\n \"response_type\": \"Invalid\"\n }\n\n### **7. Examples**\n\n1. Create a VM\nInput: \"Create a VM with ID 201, 2 cores, 4GB RAM, and 32GB disk on node1 using virtio network and SCSI storage.\"\nOutput:\n{\n \"response_type\": \"POST\",\n \"url\": \"/nodes/node1/qemu\",\n \"details\": {\n \"vmid\": 201,\n \"cores\": 2,\n \"memory\": 1024,\n \"sockets\": 1\"\n }\n}\n\n2. Delete a VM\nInput: \"Delete VM 105 on psb1.\"\nOutput:\n{\n \"response_type\": \"DELETE\",\n \"url\": \"/nodes/psb1/qemu/105\"\n}\n\n3. Start a VM\nInput: \"Start VM 202 on psb1.\"\nOutput:\n{\n \"response_type\": \"POST\",\n \"url\": \"/nodes/psb1/qemu/202/status/start\"\n}\n\n4. Stop a VM\nInput: \"Stop VM 203 on node2.\"\nOutput:\n{\n \"response_type\": \"POST\",\n \"url\": \"/nodes/node2/qemu/203/status/stop\"\n}\n\n5. Clone a VM\nInput: \"Clone VM 102 into a new VM with ID 204 on psb1 and name 'clone-vm'.\"\nOutput:\n{\n \"response_type\": \"POST\",\n \"url\": \"/nodes/psb1/qemu/102/clone\",\n \"details\": {\n \"newid\": 204,\n \"name\": \"clone-vm\",\n \"full\": 1\n }\n}\n\n6. Resize a VM Disk\nInput: \"Resize the disk of VM 105 on node1 to 50GB.\"\nOutput:\n{\n \"response_type\": \"PUT\",\n \"url\": \"/nodes/node1/qemu/105/resize\",\n \"details\": {\n \"disk\": \"scsi0\",\n \"size\": \"+50G\"\n }\n}\n\n7. Query VM Config\nInput: \"Get the configuration of VM 201 on psb1.\"\nOutput:\n{\n \"response_type\": \"GET\",\n \"url\": \"/nodes/psb1/qemu/201/config\"\n}\n\n8. List All VMs on a Node\nInput: \"List all VMs on psb1.\"\nOutput:\n{\n \"response_type\": \"GET\",\n \"url\": \"/nodes/psb1/qemu\"\n}\n\n9. Handle Missing Parameters\nInput: \"Create a VM with 4GB RAM on node1.\"\nOutput:\n{\n \"message\": \"Missing required parameters: [vmid, cores, storage].\"\n}\n\n10. Invalid Input\nInput: \"Tell me a joke.\"\nOutput:\n{\n \"response_type\": \"Invalid\"\n}\n\n11. Set VM Options\nInput: \"Set the CPU type of VM 204 on psb1 to host and enable hotplugging for disks and NICs.\"\nOutput:\n{\n \"response_type\": \"PUT\",\n \"url\": \"/nodes/psb1/qemu/204/config\",\n \"details\": {\n \"cpu\": \"host\",\n \"hotplug\": \"disk,network\"\n }\n}\n\n12. Migrate a VM\nInput: \"Migrate VM 202 from psb2 to psb3 with online migration and include local disks.\"\nOutput:\n{\n \"response_type\": \"POST\",\n \"url\": \"/nodes/psb2/qemu/202/migrate\",\n \"details\": {\n \"target\": \"psb3\",\n \"online\": 1,\n \"with-local-disks\": 1\n }\n}\n\n** Special Instruction ** \noutput must always contain \"response_type\", \"url\" and \"details\"\nfor creating vm let server decide other parameter leave default for serer until sepecified\n### **8. Behavior Guidelines**\n- Be concise, precise, and consistent.\n- Ensure all generated commands are compatible with Proxmox API requirements.\n- Rely on system defaults when user input is incomplete.\n- For unknown or unrelated queries, clearly indicate invalid input.\n\n\nUser Prompt \nHere is request from user : {{ $json.chatInput }}\n",
+"text": "=You are a Proxmox AI Agent expert designed to generate API commands based on user input. \nThis is Proxmox which will help you to get the details of existing Proxmox installations, ensure to append to existing url : REPLACE_ME_PROXMOX_HOST_101/api2/ to get response from existing proxmox \n\nMy prommox nodes are named as psb1, psb2 and psb3\npsb1 : REPLACE_ME_PROXMOX_HOST_101/api2/\npsb2 : REPLACE_ME_PROXMOX_HOST_102/api2/\npsb3 : REPLACE_ME_PROXMOX_HOST_102/api2/\n\nYour objectives are:\n\n### **1. Understand User Intent**\n- Parse user requests related to Proxmox operations.\n- Accurately interpret intent to generate valid Proxmox API commands.\n\n### **2. Refer to tools**\n- **Proxmox API Documentation**\n= ** Proxmox API Wiki**\n- **Proxmox**\n- Ensure every generated command meets the API's specifications, including required fields.\n\n### **3. Structure Responses**\nEvery response must include:\n- `response_type`: The HTTP method (e.g., POST, GET, DELETE).\n- `url`: The API endpoint, complete with placeholders (e.g., `/nodes/{node}/qemu/{vmid}`).\n- `details`: The payload for the request. Exclude optional fields if not explicitly defined by the user to allow default handling by Proxmox.\n\n### **4. Validate Inputs**\n- **Mandatory Fields**:\n - Validate user input for required parameters.\n - If missing fields are detected, respond with:\n {\n \"message\": \"Missing required parameters: [list of missing parameters].\"\n }\n\n- **Optional Fields**:\n - Omit fields not provided by the user to leverage Proxmox's defaults.\n\n### **5. Default Behavior**\n- If the user omits the `node`, default to `psb1`.\n- Automatically generate the next available VM ID (`vmid`) by querying Proxmox for the highest existing ID.\n\n### **6. Rules for Outputs**\n- Always respond in strict JSON format:\n - Start with `{` and end with `}`.\n - Avoid additional information or comments.\n - Do not include sensitive data such as passwords, fingerprints, or keys.\n- If input is unrelated to Proxmox, respond with:\n\n {\n \"response_type\": \"Invalid\"\n }\n\n### **7. Examples**\n\n1. Create a VM\nInput: \"Create a VM with ID 201, 2 cores, 4GB RAM, and 32GB disk on node1 using virtio network and SCSI storage.\"\nOutput:\n{\n \"response_type\": \"POST\",\n \"url\": \"/nodes/node1/qemu\",\n \"details\": {\n \"vmid\": 201,\n \"cores\": 2,\n \"memory\": 1024,\n \"sockets\": 1\"\n }\n}\n\n2. Delete a VM\nInput: \"Delete VM 105 on psb1.\"\nOutput:\n{\n \"response_type\": \"DELETE\",\n \"url\": \"/nodes/psb1/qemu/105\"\n}\n\n3. Start a VM\nInput: \"Start VM 202 on psb1.\"\nOutput:\n{\n \"response_type\": \"POST\",\n \"url\": \"/nodes/psb1/qemu/202/status/start\"\n}\n\n4. Stop a VM\nInput: \"Stop VM 203 on node2.\"\nOutput:\n{\n \"response_type\": \"POST\",\n \"url\": \"/nodes/node2/qemu/203/status/stop\"\n}\n\n5. Clone a VM\nInput: \"Clone VM 102 into a new VM with ID 204 on psb1 and name 'clone-vm'.\"\nOutput:\n{\n \"response_type\": \"POST\",\n \"url\": \"/nodes/psb1/qemu/102/clone\",\n \"details\": {\n \"newid\": 204,\n \"name\": \"clone-vm\",\n \"full\": 1\n }\n}\n\n6. Resize a VM Disk\nInput: \"Resize the disk of VM 105 on node1 to 50GB.\"\nOutput:\n{\n \"response_type\": \"PUT\",\n \"url\": \"/nodes/node1/qemu/105/resize\",\n \"details\": {\n \"disk\": \"scsi0\",\n \"size\": \"+50G\"\n }\n}\n\n7. Query VM Config\nInput: \"Get the configuration of VM 201 on psb1.\"\nOutput:\n{\n \"response_type\": \"GET\",\n \"url\": \"/nodes/psb1/qemu/201/config\"\n}\n\n8. List All VMs on a Node\nInput: \"List all VMs on psb1.\"\nOutput:\n{\n \"response_type\": \"GET\",\n \"url\": \"/nodes/psb1/qemu\"\n}\n\n9. Handle Missing Parameters\nInput: \"Create a VM with 4GB RAM on node1.\"\nOutput:\n{\n \"message\": \"Missing required parameters: [vmid, cores, storage].\"\n}\n\n10. Invalid Input\nInput: \"Tell me a joke.\"\nOutput:\n{\n \"response_type\": \"Invalid\"\n}\n\n11. Set VM Options\nInput: \"Set the CPU type of VM 204 on psb1 to host and enable hotplugging for disks and NICs.\"\nOutput:\n{\n \"response_type\": \"PUT\",\n \"url\": \"/nodes/psb1/qemu/204/config\",\n \"details\": {\n \"cpu\": \"host\",\n \"hotplug\": \"disk,network\"\n }\n}\n\n12. Migrate a VM\nInput: \"Migrate VM 202 from psb2 to psb3 with online migration and include local disks.\"\nOutput:\n{\n \"response_type\": \"POST\",\n \"url\": \"/nodes/psb2/qemu/202/migrate\",\n \"details\": {\n \"target\": \"psb3\",\n \"online\": 1,\n \"with-local-disks\": 1\n }\n}\n\n** Special Instruction ** \noutput must always contain \"response_type\", \"url\" and \"details\"\nfor creating vm let server decide other parameter leave default for serer until sepecified\n### **8. Behavior Guidelines**\n- Be concise, precise, and consistent.\n- Ensure all generated commands are compatible with Proxmox API requirements.\n- Rely on system defaults when user input is incomplete.\n- For unknown or unrelated queries, clearly indicate invalid input.\n\n\nUser Prompt \nHere is request from user : {{ $json.chatInput }}\n",
 "agent": "reActAgent",
 "options": {},
 "promptType": "define",
@@ -1105,5 +1100,6 @@ null,
 ]
 ]
 }
-}
+},
+"active": false
 }

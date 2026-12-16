@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "408f9fb9940c3cb18ffdef0e0150fe342d6e655c3a9fac21f0f644e8bedabcd9"
-},
+"name": "WhatsApp RAG Chatbot Starter",
 "nodes": [
 {
 "id": "77ee6494-4898-47dc-81d9-35daf6f0beea",
@@ -11,7 +9,6 @@
 1360,
 -280
 ],
-"webhookId": "aaa71f03-f7af-4d18-8d9a-0afb86f1b554",
 "parameters": {
 "updates": [
 "messages"
@@ -19,8 +16,8 @@
 },
 "credentials": {
 "whatsAppTriggerApi": {
-"id": "H3uYNtpeczKMqtYm",
-"name": "WhatsApp OAuth account"
+"id": null,
+"name": "WhatsApp Trigger account"
 }
 },
 "typeVersion": 1
@@ -39,8 +36,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -87,8 +84,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -107,8 +104,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -138,8 +135,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -222,7 +219,7 @@
 },
 "credentials": {
 "whatsAppApi": {
-"id": "9SFJPeqrpChOkAmw",
+"id": null,
 "name": "WhatsApp account"
 }
 },
@@ -248,7 +245,7 @@
 },
 "credentials": {
 "whatsAppApi": {
-"id": "9SFJPeqrpChOkAmw",
+"id": null,
 "name": "WhatsApp account"
 }
 },
@@ -696,5 +693,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

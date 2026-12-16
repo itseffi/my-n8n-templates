@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "e4f78845dfed9ddcfba1945ae00d12e9a7d76eab052afd19299228ce02349d86"
-},
+"name": "AI Driven Lead Management and Inquiry Automation with ERPNext and n8n",
 "nodes": [
 {
 "id": "23291d25-3e1a-4b0d-9b1d-d066e8c04a1f",
@@ -31,8 +29,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "hTl3a2XqteCwExYY",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -62,7 +60,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "L3lApjbQfMm36LLX",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -153,7 +151,7 @@
 },
 "credentials": {
 "microsoftOutlookOAuth2Api": {
-"id": "9gy3uvf3pmBdpEsq",
+"id": null,
 "name": "Microsoft Outlook account"
 }
 },
@@ -285,11 +283,11 @@
 ],
 "parameters": {
 "operation": "get",
-"documentURL": "you-must-provide-the-doc-id"
+"documentURL": "REPLACE_ME_GOOGLE_DOC_ID"
 },
 "credentials": {
 "googleDocsOAuth2Api": {
-"id": "RdTuYvYpBqEKhIQ3",
+"id": null,
 "name": "Google Docs account"
 }
 },
@@ -305,11 +303,11 @@
 ],
 "parameters": {
 "operation": "get",
-"documentURL": "you-must-provide-the-doc-id"
+"documentURL": "REPLACE_ME_GOOGLE_DOC_ID"
 },
 "credentials": {
 "googleDocsOAuth2Api": {
-"id": "RdTuYvYpBqEKhIQ3",
+"id": null,
 "name": "Google Docs account"
 }
 },
@@ -338,7 +336,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "L3lApjbQfMm36LLX",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -520,7 +518,7 @@
 },
 "credentials": {
 "erpNextApi": {
-"id": "PInpnsxvPkvaiW0z",
+"id": null,
 "name": "ERPNext account"
 }
 },
@@ -550,7 +548,6 @@
 -2300,
 640
 ],
-"webhookId": "a39ea4e2-99b7-4ae1-baff-9fb370333e2a",
 "parameters": {
 "path": "new-lead-generated-in-erpnext",
 "options": {},
@@ -726,5 +723,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

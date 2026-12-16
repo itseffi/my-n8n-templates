@@ -1,24 +1,5 @@
 {
-"id": "vzU9QRZsHcyRsord",
-"meta": {
-"instanceId": "a9f3b18652ddc96459b459de4fa8fa33252fb820a9e5a1593074f3580352864a",
-"templateCredsSetupCompleted": true
-},
 "name": "Spot Workplace Discrimination Patterns with AI",
-"tags": [
-{
-"id": "76EYz9X3GU4PtgSS",
-"name": "human_resources",
-"createdAt": "2025-01-30T18:52:17.614Z",
-"updatedAt": "2025-01-30T18:52:17.614Z"
-},
-{
-"id": "ey2Mx4vNaV8cKvao",
-"name": "openai",
-"createdAt": "2024-12-23T07:10:13.400Z",
-"updatedAt": "2024-12-23T07:10:13.400Z"
-}
-],
 "nodes": [
 {
 "id": "b508ab50-158a-4cbf-a52e-f53e1804e770",
@@ -44,8 +25,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "XXXXXX",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -63,8 +44,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "XXXXXX",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -97,8 +78,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "XXXXXX",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -295,8 +276,8 @@
 },
 "credentials": {
 "httpQueryAuth": {
-"id": "XXXXXX",
-"name": "ScrapingBee Query Auth"
+"id": null,
+"name": "Query auth account"
 }
 },
 "typeVersion": 4.2
@@ -362,8 +343,8 @@
 },
 "credentials": {
 "httpQueryAuth": {
-"id": "XXXXXX",
-"name": "ScrapingBee Query Auth"
+"id": null,
+"name": "Query auth account"
 }
 },
 "typeVersion": 4.2
@@ -429,8 +410,8 @@
 },
 "credentials": {
 "httpQueryAuth": {
-"id": "XXXXXX",
-"name": "ScrapingBee Query Auth"
+"id": null,
+"name": "Query auth account"
 }
 },
 "typeVersion": 4.2
@@ -1576,7 +1557,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "ff1df786-ebaf-4ed0-aeca-1872b93ef275",
 "connections": {
 "Merge": {
 "main": [

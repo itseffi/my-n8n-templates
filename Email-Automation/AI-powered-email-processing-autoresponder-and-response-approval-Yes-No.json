@@ -1,11 +1,5 @@
 {
-"id": "OuHrYOR3uWGmrhWQ",
-"meta": {
-"instanceId": "a4bfc93e975ca233ac45ed7c9227d84cf5a2329310525917adaf3312e10d5462",
-"templateCredsSetupCompleted": true
-},
 "name": "AI Email processing autoresponder with approval (Yes/No)",
-"tags": [],
 "nodes": [
 {
 "id": "06a098db-160b-45f7-aeac-a73ef868148e",
@@ -20,7 +14,7 @@
 },
 "credentials": {
 "imap": {
-"id": "k31W9oGddl9pMDy4",
+"id": null,
 "name": "IMAP account"
 }
 },
@@ -59,8 +53,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "XJTqRiKFJpFs5MuX",
-"name": "OpenRouter account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.2
@@ -73,7 +67,6 @@
 1840,
 -120
 ],
-"webhookId": "f84fcde7-6aac-485a-9a08-96a35955af49",
 "parameters": {
 "html": "={{ $('Write email').item.json.output }}",
 "options": {},
@@ -83,7 +76,7 @@
 },
 "credentials": {
 "smtp": {
-"id": "hRjP3XbDiIQqvi7x",
+"id": null,
 "name": "SMTP account"
 }
 },
@@ -105,14 +98,14 @@
 "qdrantCollection": {
 "__rl": true,
 "mode": "id",
-"value": "=COLLECTION"
+"value": "REPLACE_ME_QDRANT_COLLECTION"
 },
 "includeDocumentMetadata": false
 },
 "credentials": {
 "qdrantApi": {
-"id": "iyQ6MQiVaF3VMBmt",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 1
@@ -130,8 +123,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "CDX6QM4gLYanh0P4",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account 2"
 }
 },
 "typeVersion": 1.2
@@ -195,8 +188,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "CDX6QM4gLYanh0P4",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account 2"
 }
 },
 "typeVersion": 1.2
@@ -328,7 +321,6 @@
 1340,
 -100
 ],
-"webhookId": "d6dd2e7c-90ea-4b65-9c64-523d2541a054",
 "parameters": {
 "sendTo": "YOUR GMAIL ADDRESS",
 "message": "=<h3>MESSAGE</h3>\n{{ $('Email Trigger (IMAP)').item.json.textHtml }}\n\n<h3>AI RESPONSE</h3>\n{{ $json.output }}",
@@ -343,7 +335,7 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "nyuHvSX5HuqfMPlW",
+"id": null,
 "name": "Gmail account"
 }
 },
@@ -370,7 +362,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "6f7b864e-1589-418c-960e-b832cf032d1b",
 "connections": {
 "OpenAI": {
 "ai_languageModel": [

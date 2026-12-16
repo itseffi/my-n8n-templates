@@ -1,10 +1,5 @@
 {
-"id": "Z5OgwYfK4reCTv9y",
-"meta": {
-"instanceId": "c59c4acfed171bdc864e7c432be610946898c3ee271693e0303565c953d88c1d"
-},
 "name": "LINE Assistant with Google Calendar and Gmail Integration",
-"tags": [],
 "nodes": [
 {
 "id": "9e1e1c11-f406-47de-8f65-9669cf078d3d",
@@ -139,7 +134,6 @@
 -2320,
 560
 ],
-"webhookId": "********-****-****-****-************",
 "parameters": {
 "path": "linechatbotagent",
 "options": {},
@@ -201,7 +195,7 @@
 "assignments": {
 "assignments": [
 {
-"id": "********-****-****-****-************",
+"id": "7941003f-f0b5-5644-83bb-6c0905547fc9",
 "name": "message.content",
 "type": "string",
 "value": "={{ $json.message.content.replaceAll(\"\\n\",\"\\\\n\").replaceAll(\"\\n\",\"\").removeMarkdown().removeTags().replaceAll('\"',\"\") }}"
@@ -276,7 +270,7 @@
 },
 "credentials": {
 "googleCalendarOAuth2Api": {
-"id": "0PzHsuCKdTBU5E2Q",
+"id": null,
 "name": "Google Calendar account"
 }
 },
@@ -306,7 +300,7 @@
 },
 "credentials": {
 "googleCalendarOAuth2Api": {
-"id": "0PzHsuCKdTBU5E2Q",
+"id": null,
 "name": "Google Calendar account"
 }
 },
@@ -320,7 +314,6 @@
 -700,
 560
 ],
-"webhookId": "********-****-****-****-************",
 "parameters": {
 "limit": 5,
 "filters": {
@@ -330,7 +323,7 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "cZmU8EQya5OtXVgQ",
+"id": null,
 "name": "Gmail account"
 }
 },
@@ -342,7 +335,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "14065639-6706-4161-9380-4f4dde6eb501",
 "connections": {
 "OpenAI": {
 "main": [

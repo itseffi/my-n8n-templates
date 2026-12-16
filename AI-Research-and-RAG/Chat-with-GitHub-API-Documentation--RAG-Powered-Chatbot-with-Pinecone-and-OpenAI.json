@@ -1,10 +1,5 @@
 {
-"id": "FD0bHNaehP3LzCNN",
-"meta": {
-"instanceId": "69133932b9ba8e1ef14816d0b63297bb44feb97c19f759b5d153ff6b0c59e18d"
-},
 "name": "Chat with GitHub OpenAPI Specification using RAG (Pinecone and OpenAI)",
-"tags": [],
 "nodes": [
 {
 "id": "362cb773-7540-4753-a401-e585cdf4af8a",
@@ -45,14 +40,14 @@
 "pineconeIndex": {
 "__rl": true,
 "mode": "list",
-"value": "n8n-demo",
-"cachedResultName": "n8n-demo"
+"value": "REPLACE_ME_PINECONE_INDEX",
+"cachedResultName": "REPLACE_ME_PINECONE_INDEX"
 }
 },
 "credentials": {
 "pineconeApi": {
-"id": "bQTNry52ypGLqt47",
-"name": "PineconeApi account"
+"id": null,
+"name": "Pinecone account"
 }
 },
 "typeVersion": 1
@@ -91,7 +86,6 @@
 -20,
 760
 ],
-"webhookId": "089e38ab-4eee-4c34-aa5d-54cf4a8f53b7",
 "parameters": {
 "options": {}
 },
@@ -125,8 +119,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "tQLWnWRzD8aebYvp",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.1
@@ -169,8 +163,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "tQLWnWRzD8aebYvp",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.1
@@ -217,8 +211,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "tQLWnWRzD8aebYvp",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.2
@@ -236,14 +230,14 @@
 "pineconeIndex": {
 "__rl": true,
 "mode": "list",
-"value": "n8n-demo",
-"cachedResultName": "n8n-demo"
+"value": "REPLACE_ME_PINECONE_INDEX",
+"cachedResultName": "REPLACE_ME_PINECONE_INDEX"
 }
 },
 "credentials": {
 "pineconeApi": {
-"id": "bQTNry52ypGLqt47",
-"name": "PineconeApi account"
+"id": null,
+"name": "Pinecone account"
 }
 },
 "typeVersion": 1
@@ -261,8 +255,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "tQLWnWRzD8aebYvp",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.2
@@ -288,7 +282,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "2908105f-c20c-4183-bb9d-26e3559b9911",
 "connections": {
 "HTTP Request": {
 "main": [

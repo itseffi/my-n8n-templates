@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "26ba763460b97c249b82942b23b6384876dfeb9327513332e743c5f6219c2b8e"
-},
+"name": "Automate Competitor Research with Exa.ai Notion and AI Agents",
 "nodes": [
 {
 "id": "d26b0190-c683-45fc-ac5b-0654af78f080",
@@ -45,8 +43,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -85,8 +83,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "OUOnyTkL9vHZNorB",
-"name": "Firecrawl API"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 1
@@ -125,8 +123,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "OUOnyTkL9vHZNorB",
-"name": "Firecrawl API"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 1
@@ -165,8 +163,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "OUOnyTkL9vHZNorB",
-"name": "Firecrawl API"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 1
@@ -218,8 +216,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "OUOnyTkL9vHZNorB",
-"name": "Firecrawl API"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 1
@@ -310,7 +308,7 @@
 },
 "credentials": {
 "serpApi": {
-"id": "aJCKjxx6U3K7ydDe",
+"id": null,
 "name": "SerpAPI account"
 }
 },
@@ -350,8 +348,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "OUOnyTkL9vHZNorB",
-"name": "Firecrawl API"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 1
@@ -384,7 +382,7 @@
 },
 "credentials": {
 "serpApi": {
-"id": "aJCKjxx6U3K7ydDe",
+"id": null,
 "name": "SerpAPI account"
 }
 },
@@ -419,8 +417,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -468,7 +466,7 @@
 },
 "credentials": {
 "serpApi": {
-"id": "aJCKjxx6U3K7ydDe",
+"id": null,
 "name": "SerpAPI account"
 }
 },
@@ -518,8 +516,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "OUOnyTkL9vHZNorB",
-"name": "Firecrawl API"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 1
@@ -553,8 +551,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -657,7 +655,7 @@
 },
 "credentials": {
 "notionApi": {
-"id": "iHBHe7ypzz4mZExM",
+"id": null,
 "name": "Notion account"
 }
 },
@@ -731,8 +729,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "BWhPl6CgBKn3UJca",
-"name": "Exa.ai"
+"id": null,
+"name": "Header auth account 2"
 }
 },
 "typeVersion": 4.2
@@ -770,12 +768,12 @@
 },
 "credentials": {
 "serpApi": {
-"id": "aJCKjxx6U3K7ydDe",
+"id": null,
 "name": "SerpAPI account"
 },
 "httpHeaderAuth": {
-"id": "BWhPl6CgBKn3UJca",
-"name": "Exa.ai"
+"id": null,
+"name": "Header auth account 2"
 }
 },
 "typeVersion": 1
@@ -945,7 +943,6 @@
 3680,
 280
 ],
-"webhookId": "94b5b09f-0599-4585-b83b-f669726bc2ef",
 "parameters": {
 "amount": 2
 },
@@ -1354,5 +1351,6 @@ null,
 ]
 ]
 }
-}
+},
+"active": false
 }

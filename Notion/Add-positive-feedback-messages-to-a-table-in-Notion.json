@@ -1,4 +1,5 @@
 {
+"name": "Add positive feedback messages to a table in Notion",
 "nodes": [
 {
 "name": "Typeform Trigger",
@@ -7,12 +8,14 @@
 0,
 400
 ],
-"webhookId": "ad8a87ef-d293-4e48-8d36-838d69ebce0f",
 "parameters": {
-"formId": "fBYjtY5e"
+"formId": "REPLACE_ME_FORM_ID"
 },
 "credentials": {
-"typeformApi": ""
+"typeformApi": {
+"id": null,
+"name": "Typeform account"
+}
 },
 "typeVersion": 1
 },
@@ -28,7 +31,10 @@
 "options": {}
 },
 "credentials": {
-"googleCloudNaturalLanguageOAuth2Api": ""
+"googleCloudNaturalLanguageOAuth2Api": {
+"id": null,
+"name": "Google Cloud Natural Language account"
+}
 },
 "typeVersion": 1
 },
@@ -75,7 +81,10 @@
 }
 },
 "credentials": {
-"notionApi": ""
+"notionApi": {
+"id": null,
+"name": "Notion account"
+}
 },
 "typeVersion": 1
 },
@@ -87,7 +96,7 @@
 300
 ],
 "parameters": {
-"channel": "general",
+"channel": "REPLACE_ME_SLACK_CHANNEL_NAME",
 "blocksUi": {
 "blocksValues": []
 },
@@ -100,7 +109,10 @@
 "otherOptions": {}
 },
 "credentials": {
-"slackApi": ""
+"slackApi": {
+"id": null,
+"name": "Slack account"
+}
 },
 "typeVersion": 1
 },
@@ -113,12 +125,15 @@
 ],
 "parameters": {
 "name": "=Score: {{$json[\"documentSentiment\"][\"score\"]}}",
-"listId": "5fbb9e2eb1d5cc0a8a7ab8ac",
+"listId": "REPLACE_ME_LIST_ID",
 "description": "=Score: {{$json[\"documentSentiment\"][\"score\"]}}\nFeedback: {{$node[\"Typeform Trigger\"].json[\"Any suggestions for us? \"]}}\nUser: {{$node[\"Typeform Trigger\"].json[\"Name\"]}}",
 "additionalFields": {}
 },
 "credentials": {
-"trelloApi": ""
+"trelloApi": {
+"id": null,
+"name": "Trello account"
+}
 },
 "typeVersion": 1
 }
@@ -175,5 +190,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

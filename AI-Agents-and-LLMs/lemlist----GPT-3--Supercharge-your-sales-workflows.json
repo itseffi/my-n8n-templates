@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "f0a68da631efd4ed052a324b63ff90f7a844426af0398a68338f44245d1dd9e5"
-},
+"name": "lemlist GPT 3 Supercharge your sales workflows",
 "nodes": [
 {
 "id": "44b2e0ac-1ec9-4acd-bf00-7e280378b8df",
@@ -19,8 +17,8 @@
 },
 "credentials": {
 "lemlistApi": {
-"id": "45",
-"name": "Lemlist - \"lemlist\" team API key"
+"id": null,
+"name": "Lemlist account"
 }
 },
 "typeVersion": 1
@@ -48,8 +46,8 @@
 },
 "credentials": {
 "hubspotOAuth2Api": {
-"id": "14",
-"name": "Hubspot account"
+"id": null,
+"name": "HubSpot account"
 }
 },
 "typeVersion": 1
@@ -122,8 +120,8 @@
 },
 "credentials": {
 "lemlistApi": {
-"id": "45",
-"name": "Lemlist - \"lemlist\" team API key"
+"id": null,
+"name": "Lemlist account"
 }
 },
 "typeVersion": 2
@@ -146,8 +144,8 @@
 },
 "credentials": {
 "hubspotOAuth2Api": {
-"id": "14",
-"name": "Hubspot account"
+"id": null,
+"name": "HubSpot account"
 }
 },
 "typeVersion": 1
@@ -171,8 +169,8 @@
 },
 "credentials": {
 "hubspotOAuth2Api": {
-"id": "14",
-"name": "Hubspot account"
+"id": null,
+"name": "HubSpot account"
 }
 },
 "typeVersion": 1
@@ -187,7 +185,7 @@
 ],
 "parameters": {
 "text": "=Hello a new lead is interested. \n\nMore info in Hubspot here: \nhttps://app-eu1.hubspot.com/contacts/25897606/deal/{{$json[\"dealId\"]}}",
-"channel": "Your channel name",
+"channel": "REPLACE_ME_SLACK_CHANNEL_NAME",
 "attachments": [],
 "otherOptions": {},
 "authentication": "oAuth2"
@@ -213,8 +211,8 @@
 },
 "credentials": {
 "hubspotOAuth2Api": {
-"id": "14",
-"name": "Hubspot account"
+"id": null,
+"name": "HubSpot account"
 }
 },
 "typeVersion": 1
@@ -229,7 +227,7 @@
 ],
 "parameters": {
 "text": "=Hello a lead replied to your emails. \n\nMore info in lemlist here: \nhttps://app.lemlist.com/teams/{{$json[\"teamId\"]}}/reports/campaigns/{{$json[\"campaignId\"]}}",
-"channel": "Your channel name",
+"channel": "REPLACE_ME_SLACK_CHANNEL_NAME",
 "attachments": [],
 "otherOptions": {},
 "authentication": "oAuth2"
@@ -244,7 +242,6 @@
 -520,
 320
 ],
-"webhookId": "c8f49f36-7ab6-4607-bc5a-41c9555ebd09",
 "parameters": {
 "event": "emailsReplied",
 "options": {
@@ -253,8 +250,8 @@
 },
 "credentials": {
 "lemlistApi": {
-"id": "45",
-"name": "Lemlist - \"lemlist\" team API key"
+"id": null,
+"name": "Lemlist account"
 }
 },
 "typeVersion": 1
@@ -277,7 +274,7 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "67",
+"id": null,
 "name": "OpenAI account"
 }
 },
@@ -393,5 +390,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

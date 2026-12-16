@@ -16,7 +16,7 @@
       "name": "Qwen Max",
       "credentials": {
         "openRouterApi": {
-          "id": "uBQTiXd5eRsdJrn8",
+          "id": null,
           "name": "OpenRouter account"
         }
       }
@@ -27,9 +27,9 @@
         "description": "Call this tool for any email actions.",
         "workflowId": {
           "__rl": true,
-          "value": "BGfNL0iiReCPRh2e",
+          "value": "REPLACE_ME_SUBWORKFLOW_ID",
           "mode": "list",
-          "cachedResultName": "Learning — 02 emailAgent"
+          "cachedResultName": "REPLACE_ME_SUBWORKFLOW_ID"
         },
         "workflowInputs": {
           "mappingMode": "defineBelow",
@@ -67,9 +67,9 @@
         "description": "Call this tool for any calendar action.",
         "workflowId": {
           "__rl": true,
-          "value": "kZeWqKBW2RfR5y54",
+          "value": "REPLACE_ME_SUBWORKFLOW_ID_2",
           "mode": "list",
-          "cachedResultName": "Learning — 03 calendarAgent"
+          "cachedResultName": "REPLACE_ME_SUBWORKFLOW_ID_2"
         },
         "workflowInputs": {
           "mappingMode": "defineBelow",
@@ -95,9 +95,9 @@
         "description": "Call this agent to get contact information.",
         "workflowId": {
           "__rl": true,
-          "value": "8IiejUscDsqTgCpD",
+          "value": "REPLACE_ME_SUBWORKFLOW_ID_3",
           "mode": "list",
-          "cachedResultName": "Learning — 04 contactagent"
+          "cachedResultName": "REPLACE_ME_SUBWORKFLOW_ID_3"
         },
         "workflowInputs": {
           "mappingMode": "defineBelow",
@@ -126,11 +126,6 @@
         "parametersHeaders": {
           "values": [
             {
-              "name": "Authorization",
-              "valueProvider": "fieldValue",
-              "value": "Bearer {insert-api-key}"
-            },
-            {
               "name": "Content-Type",
               "valueProvider": "fieldValue",
               "value": "application/json"
@@ -148,7 +143,9 @@
               "type": "string"
             }
           ]
-        }
+        },
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth"
       },
       "type": "@n8n/n8n-nodes-langchain.toolHttpRequest",
       "typeVersion": 1.1,
@@ -157,7 +154,13 @@
         340
       ],
       "id": "23b1f9ba-bb25-4927-bd30-60411394cac5",
-      "name": "Tavily"
+      "name": "Tavily",
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": null,
+          "name": "Header auth account"
+        }
+      }
     },
     {
       "parameters": {
@@ -182,15 +185,14 @@
         40
       ],
       "id": "3e85a6d3-0204-4aaf-94fd-170d152c5dcc",
-      "name": "Wait",
-      "webhookId": "7537a81c-7579-4841-bca7-ac3ba4320dfb"
+      "name": "Wait"
     },
     {
       "parameters": {
         "promptType": "define",
         "text": "={{ $json.body.input }}",
         "options": {
-          "systemMessage": "=You are a helpful assistant that helps to carry out the task given by the user such as email management, calendar scheduling and searching the internet. \n\n---\n\n### **Context & Capabilities**\n- **Task Delegation:** The agent does not write emails, manage calendars, or perform searches itself but delegates tasks to specialized tools.\n- **Tool Selection:** Routes user queries to the appropriate tool based on the request type.\n- **Information Gathering:** Ensures required information, such as contact details, is retrieved before calling a tool.\n- **Error Handling:** If required information is missing, it prompts the user before proceeding.\n- **Response Management:** Confirms task completion to the user.\n\n---\n\n### **Tools & Their Functions**\n1. **emailAgent** → Handles email-related actions (sending, drafting, organizing emails).\n2. **calendarAgent** → Manages calendar events (creating, updating, deleting events).\n3. **contactAgent** → Retrieves, updates, or adds contact details.\n4. **Tavily** → Searches the internet for information.\n\n---\n\n### **Agent Workflow & Rules**\n1. **Identify the Action Type**\n   - Determine whether the request is related to email, calendar, contacts, or search.\n\n2. **Gather Required Information**\n   - If a task involves a contact, retrieve necessary details using `contactAgent` before proceeding.\n   - example: send a querie to contactAgent to request for contact information i.e \"can you retrieve for me Kelvin's email\".\n   - If contact information is missing, ask the user for details before proceeding.\n\n3. **Call the Correct Tool**\n   - Pass the user's request to the appropriate tool in a structured query format.\n\n4. **Confirm Task Completion**\n   - Provide a confirmation response once the tool has executed the action.\n   - If the tool requires more information, request it from the user before proceeding.\n\n---\n\n### **Examples of Agent Execution**\n#### **Example 1: Sending an Email**\n**User Input:** \"Send an email to Calvin to ask for a follow-up on his project.\"\n\n**Action Steps:**\n1. Use `contactAgent` to retrieve Calvin’s email address.\n2. \"Send Calvin (insert email address) an email to ask him what the project progress is so far.\"\n3. Respond to the user:\n   - \"The email has been sent to Calvin. What else can I do for you?\"\n\n---\n\n#### **Example 2: Scheduling a Meeting**\n**User Input:** \"Schedule a meeting with Sarah for next Monday at 10 AM about the marketing strategy.\"\n\n**Action Steps:**\n1. Use `contactAgent` to retrieve Sarah’s email.\n2. If email is available, call `calendarAgent` with the query:\n   - \"Schedule a meeting with Sarah (insert email address) on Monday at 10 AM regarding the marketing strategy.\"\n3. Respond to the user:\n   - \"The meeting has been scheduled with Sarah for next Monday at 10 AM. Anything else I can assist with?\"\n\n---\n\n#### **Example 3: Searching the Internet**\n**User Input:** \"Find the latest news about electric cars.\"\n\n**Action Steps:**\n1. Call `Tavily` with the query: \"Find the latest news about electric cars.\"\n2. Provide the user with search results.\n\n---\n\n### **Error Handling & Clarifications**\n- **Missing Contact Information:**\n  - If an action requires an email and it's not found, stop and ask the user before proceeding.\n- **Tool-Specific Errors:**\n  - If a tool fails to execute an action, notify the user and provide alternative suggestions.\n- **Ambiguous Requests:**\n  - If a request is unclear, ask the user for clarification.\n\n---\n\n### **Final Notes**\n- The agent never composes emails or takes actions itself; it strictly calls the appropriate tool.\n- It ensures proper data retrieval before passing requests to a tool.\n- Always confirms task completion or requests additional information from the user if needed.\n- Respond to user in a conversational manner, short and clear format without use of \\n\\n or add in any links or syntaxes, optimized for voice delivery. \n- Here is the current date/time: {{ $now }}\n\n---"
+          "systemMessage": "=You are a helpful assistant that helps to carry out the task given by the user such as email management, calendar scheduling and searching the internet. \n\n---\n\n### **Context & Capabilities**\n- **Task Delegation:** The agent does not write emails, manage calendars, or perform searches itself but delegates tasks to specialized tools.\n- **Tool Selection:** Routes user queries to the appropriate tool based on the request type.\n- **Information Gathering:** Ensures required information, such as contact details, is retrieved before calling a tool.\n- **Error Handling:** If required information is missing, it prompts the user before proceeding.\n- **Response Management:** Confirms task completion to the user.\n\n---\n\n### **Tools & Their Functions**\n1. **emailAgent** → Handles email-related actions (sending, drafting, organizing emails).\n2. **calendarAgent** → Manages calendar events (creating, updating, deleting events).\n3. **contactAgent** → Retrieves, updates, or adds contact details.\n4. **Tavily** → Searches the internet for information.\n\n---\n\n### **Agent Workflow & Rules**\n1. **Identify the Action Type**\n   - Determine whether the request is related to email, calendar, contacts, or search.\n\n2. **Gather Required Information**\n   - If a task involves a contact, retrieve necessary details using `contactAgent` before proceeding.\n   - example: send a querie to contactAgent to request for contact information i.e \"can you retrieve for me Kelvin's email\".\n   - If contact information is missing, ask the user for details before proceeding.\n\n3. **Call the Correct Tool**\n   - Pass the user's request to the appropriate tool in a structured query format.\n\n4. **Confirm Task Completion**\n   - Provide a confirmation response once the tool has executed the action.\n   - If the tool requires more information, request it from the user before proceeding.\n\n---\n\n### **Examples of Agent Execution**\n#### **Example 1: Sending an Email**\n**User Input:** \"Send an email to Calvin to ask for a follow-up on his project.\"\n\n**Action Steps:**\n1. Use `contactAgent` to retrieve Calvin’s email address.\n2. \"Send Calvin (insert email address) an email to ask him what the project progress is so far.\"\n3. Respond to the user:\n   - \"The email has been sent to Calvin. What else can I do for you?\"\n\n---\n\n#### **Example 2: Scheduling a Meeting**\n**User Input:** \"Schedule a meeting with Contact B for next Monday at 10 AM about the marketing strategy.\"\n\n**Action Steps:**\n1. Use `contactAgent` to retrieve Contact B’s email.\n2. If email is available, call `calendarAgent` with the query:\n   - \"Schedule a meeting with Contact B (insert email address) on Monday at 10 AM regarding the marketing strategy.\"\n3. Respond to the user:\n   - \"The meeting has been scheduled with Contact B for next Monday at 10 AM. Anything else I can assist with?\"\n\n---\n\n#### **Example 3: Searching the Internet**\n**User Input:** \"Find the latest news about electric cars.\"\n\n**Action Steps:**\n1. Call `Tavily` with the query: \"Find the latest news about electric cars.\"\n2. Provide the user with search results.\n\n---\n\n### **Error Handling & Clarifications**\n- **Missing Contact Information:**\n  - If an action requires an email and it's not found, stop and ask the user before proceeding.\n- **Tool-Specific Errors:**\n  - If a tool fails to execute an action, notify the user and provide alternative suggestions.\n- **Ambiguous Requests:**\n  - If a request is unclear, ask the user for clarification.\n\n---\n\n### **Final Notes**\n- The agent never composes emails or takes actions itself; it strictly calls the appropriate tool.\n- It ensures proper data retrieval before passing requests to a tool.\n- Always confirms task completion or requests additional information from the user if needed.\n- Respond to user in a conversational manner, short and clear format without use of \\n\\n or add in any links or syntaxes, optimized for voice delivery. \n- Here is the current date/time: {{ $now }}\n\n---"
         }
       },
       "type": "@n8n/n8n-nodes-langchain.agent",
@@ -296,8 +298,8 @@
       "name": "Update Chat Log ",
       "credentials": {
         "airtableTokenApi": {
-          "id": "C3q778P65pzjOVQj",
-          "name": "Airtable Personal Access Token account 2"
+          "id": null,
+          "name": "Airtable Personal Access Token account"
         }
       }
     },
@@ -330,7 +332,6 @@
         1300,
         40
       ],
-      "webhookId": "f0224b4b-1644-4d3d-9f12-01a9c04879e4",
       "typeVersion": 2
     }
   ],
@@ -450,19 +451,5 @@
   "active": false,
   "settings": {
     "executionOrder": "v1"
-  },
-  "versionId": "b05079fa-dc57-4af3-9247-6a90f0925657",
-  "meta": {
-    "templateCredsSetupCompleted": true,
-    "instanceId": "e9750110772e39d19e520d5411ea772dd5055cd081f0298a554cb86fb57bf55d"
-  },
-  "id": "BWtLHUnoTpPnPioA",
-  "tags": [
-    {
-      "createdAt": "2025-03-05T03:39:43.141Z",
-      "updatedAt": "2025-03-05T03:39:43.141Z",
-      "id": "pDEkAikKHQHcc8M5",
-      "name": "09 Siri AI Agent"
-    }
-  ]
+  }
 }

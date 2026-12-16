@@ -1,18 +1,5 @@
 {
-"id": "TtoDcjgthgA4NTkU",
-"meta": {
-"instanceId": "fb261afc5089eae952e09babdadd9983000b3d863639802f6ded8c5be2e40067",
-"templateCredsSetupCompleted": true
-},
 "name": "AI Voice Chat using Webhook, Memory Manager, OpenAI, Google Gemini & ElevenLabs",
-"tags": [
-{
-"id": "mqOrNvCDgQLzPA2x",
-"name": "Workflows",
-"createdAt": "2024-08-07T14:18:53.614Z",
-"updatedAt": "2024-08-07T14:18:53.614Z"
-}
-],
 "nodes": [
 {
 "id": "86cbf150-df4f-42f7-b7b3-e03c32e6f23c",
@@ -130,8 +117,8 @@
 },
 "credentials": {
 "googlePalmApi": {
-"id": "2bUF1ZI9hoMIM5XN",
-"name": "Google Gemini(PaLM) Api account"
+"id": null,
+"name": "Google Gemini account"
 }
 },
 "typeVersion": 1
@@ -185,8 +172,8 @@
 },
 "credentials": {
 "httpCustomAuth": {
-"id": "lnGfV4BlxSE6Xc4X",
-"name": "Eleven Labs"
+"id": null,
+"name": "Custom auth account"
 }
 },
 "typeVersion": 4.2
@@ -263,7 +250,6 @@
 1320,
 -400
 ],
-"webhookId": "e9f611eb-a8dd-4520-8d24-9f36deaca528",
 "parameters": {
 "path": "voice_message",
 "options": {},
@@ -288,21 +274,20 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "2Cije3KX7OIVwn9B",
-"name": "n8n OpenAI"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.3
 }
 ],
-"active": true,
+"active": false,
 "pinData": {},
 "settings": {
 "callerPolicy": "workflowsFromSameOwner",
 "executionOrder": "v1",
 "saveManualExecutions": true
 },
-"versionId": "fe5792ca-03d7-4cdd-96db-20f4cd479c7e",
 "connections": {
 "Limit": {
 "main": [

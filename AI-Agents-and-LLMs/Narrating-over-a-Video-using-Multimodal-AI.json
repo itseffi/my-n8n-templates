@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "408f9fb9940c3cb18ffdef0e0150fe342d6e655c3a9fac21f0f644e8bedabcd9"
-},
+"name": "Narrating over a Video using Multimodal AI",
 "nodes": [
 {
 "id": "6d16b5be-8f7b-49f2-8523-9b84c62f2759",
@@ -17,8 +15,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -131,7 +129,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "yOwz41gMQclOadgu",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -224,7 +222,6 @@
 2280,
 640
 ],
-"webhookId": "677fa706-b4dd-4fe3-ba17-feea944c3193",
 "parameters": {},
 "typeVersion": 1.1
 },
@@ -309,8 +306,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.5
@@ -576,5 +573,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

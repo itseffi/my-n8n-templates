@@ -1,10 +1,5 @@
 {
-"id": "147",
-"meta": {
-"instanceId": "dfdeafd1c3ed2ee08eeab8c2fa0c3f522066931ed8138ccd35dc20a1e69decd3"
-},
 "name": "OpenAI-model-examples",
-"tags": [],
 "nodes": [
 {
 "id": "ad6dc2cd-21cc-4563-86ba-f78cc4a55543",
@@ -33,8 +28,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "63",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -67,8 +62,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "63",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -89,8 +84,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "63",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -118,8 +113,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "63",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -147,8 +142,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "63",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -221,8 +216,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "63",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 3
@@ -255,8 +250,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "63",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -369,8 +364,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "63",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -415,8 +410,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "63",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -511,7 +506,7 @@
 "content": "Act as an e-mail client. Provide a five to eight word answers to a given user messages."
 },
 {
-"content": "Hi There! My name is Jack.\n\nI'm sending you an overview of my pricelist attached.\nCould you please reply to me within 3 days?\n\nBest regards and have a nice day,\nJack"
+"content": "Hi There! My name is Example Customer.\n\nI'm sending you an overview of my pricelist attached.\nCould you please reply to me within 3 days?\n\nBest regards and have a nice day,\nExample Customer"
 }
 ]
 },
@@ -524,8 +519,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "63",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -577,8 +572,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "63",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 3
@@ -606,7 +601,6 @@
 "saveManualExecutions": false,
 "saveDataSuccessExecution": "none"
 },
-"versionId": "972cd971-9e7e-4a1d-b3fb-6f061e23e96f",
 "connections": {
 "LoadMP3": {
 "main": [

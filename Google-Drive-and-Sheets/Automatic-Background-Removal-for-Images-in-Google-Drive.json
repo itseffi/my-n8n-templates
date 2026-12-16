@@ -1,11 +1,5 @@
 {
-"id": "oNJCLq4egGByMeSl",
-"meta": {
-"instanceId": "1bc0f4fa5e7d17ac362404cbb49337e51e5061e019cfa24022a8667c1f1ce287",
-"templateCredsSetupCompleted": true
-},
 "name": "Remove Advanced Background from Google Drive Images",
-"tags": [],
 "nodes": [
 {
 "id": "99582f98-3707-4480-954a-f091e4e8133a",
@@ -53,13 +47,7 @@
 "id": "9fc440c6-289b-4a6a-8391-479a6660836f",
 "name": "OutputDriveFolder",
 "type": "string",
-"value": "ENTER GOOGLE DRIVE FOLDER URL"
-},
-{
-"id": "f0f1767a-b659-48c4-bef6-8ee4111cb939",
-"name": "api-key",
-"type": "string",
-"value": "ENTER API KEY"
+"value": "REPLACE_ME_DRIVE_FOLDER_ID"
 }
 ]
 }
@@ -84,7 +72,7 @@
 },
 "sendBody": true,
 "contentType": "multipart-form-data",
-"sendHeaders": true,
+"sendHeaders": false,
 "bodyParameters": {
 "parameters": [
 {
@@ -106,16 +94,16 @@
 }
 ]
 },
-"headerParameters": {
-"parameters": [
-{
-"name": "x-api-key",
-"value": "={{ $json['api-key'] }}"
-}
-]
-}
+"authentication": "genericCredentialType",
+"genericAuthType": "httpHeaderAuth"
 },
-"typeVersion": 4.1
+"typeVersion": 4.1,
+"credentials": {
+"httpHeaderAuth": {
+"id": null,
+"name": "Header auth account"
+}
+}
 },
 {
 "id": "66d4f5c2-3d63-4e4a-8ea7-358c17061198",
@@ -157,7 +145,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "X2y13wEmbPaV3QGI",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -181,7 +169,7 @@
 },
 "sendBody": true,
 "contentType": "multipart-form-data",
-"sendHeaders": true,
+"sendHeaders": false,
 "bodyParameters": {
 "parameters": [
 {
@@ -203,16 +191,16 @@
 }
 ]
 },
-"headerParameters": {
-"parameters": [
-{
-"name": "x-api-key",
-"value": "={{ $json['api-key'] }}"
-}
-]
-}
+"authentication": "genericCredentialType",
+"genericAuthType": "httpHeaderAuth"
 },
-"typeVersion": 4.1
+"typeVersion": 4.1,
+"credentials": {
+"httpHeaderAuth": {
+"id": null,
+"name": "Header auth account"
+}
+}
 },
 {
 "id": "16924a69-2711-4dc6-b7ab-c0e2001edfa4",
@@ -253,7 +241,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "X2y13wEmbPaV3QGI",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -278,7 +266,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "X2y13wEmbPaV3QGI",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -325,7 +313,7 @@
 "color": 4,
 "width": 437.4768568353068,
 "height": 395.45317545748134,
-"content": "## Setup\n\n### Requirements\n* Photoroom API Key [Click me](https://docs.photoroom.com/getting-started/how-can-i-get-my-api-key)\n* Google Drive Credential Setup\n\n\n## Config\n* Select Google Drive Credentials within the Google Drive Nodes\n\n* **Please refer to the \"Config\" Node**\n\nFor the API Key you can also setup an Header Authentication"
+"content": "## Setup\n\n### Requirements\n* Photoroom API Key [Click me](https://docs.photoroom.com/getting-started/how-can-i-get-my-api-key)\n* Google Drive Credential Setup\n\n\n## Config\n* Select Google Drive Credentials within the Google Drive Nodes\n\n* **Please refer to the \"Config\" Node**\n\nIn each image request, select a Header Auth credential with the x-api-key header for Photoroom."
 },
 "typeVersion": 1
 },
@@ -356,7 +344,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "X2y13wEmbPaV3QGI",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -390,7 +378,7 @@
 "color": 3,
 "width": 263.8708288482238,
 "height": 227.27233584499461,
-"content": "### Configuration\n* Provide Your API Key\n* Set Background Color\n-HEX or values like white, transparent...\n* Select if Output Size / or Original Size should be used \n* Output Drive Folder\n ->Copy URL\n* Padding (Default 5%)"
+"content": "### Configuration\n* Choose your Photoroom Header Auth credential in both requests.\n* Set Background Color\n-HEX or values like white, transparent...\n* Select if Output Size / or Original Size should be used \n* Output Drive Folder\n ->Copy URL\n* Padding (Default 5%)"
 },
 "typeVersion": 1
 },
@@ -447,7 +435,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "cff1146a-4dfd-4d87-a819-2420652e6c5e",
 "connections": {
 "Merge": {
 "main": [

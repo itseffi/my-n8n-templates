@@ -1,17 +1,5 @@
 {
-"id": "mjCQV12PbF6fw8hR",
-"meta": {
-"instanceId": "021d3c82ba2d3bc090cbf4fc81c9312668bcc34297e022bb3438c5c88a43a5ff"
-},
 "name": "LangChain - Example - Workflow Retriever",
-"tags": [
-{
-"id": "snf16n0p2UrGP838",
-"name": "LangChain - Example",
-"createdAt": "2023-09-25T16:21:55.962Z",
-"updatedAt": "2023-09-25T16:21:55.962Z"
-}
-],
 "nodes": [
 {
 "id": "efdc3050-6c68-4419-9f12-f37d6fefb276",
@@ -33,7 +21,7 @@
 440
 ],
 "parameters": {
-"workflowId": "QacfBRBnf1xOyckC"
+"workflowId": "REPLACE_ME_SUBWORKFLOW_ID"
 },
 "typeVersion": 1
 },
@@ -61,7 +49,7 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "4jRB4A20cPycBqP5",
+"id": null,
 "name": "OpenAI account"
 }
 },
@@ -124,7 +112,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "48d3bdae-4cec-4b18-b92a-89215def0c68",
 "connections": {
 "Example Prompt": {
 "main": [

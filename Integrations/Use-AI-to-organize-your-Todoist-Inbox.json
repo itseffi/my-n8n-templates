@@ -1,4 +1,5 @@
 {
+"name": "Use AI to organize your Todoist Inbox",
 "nodes": [
 {
 "id": "d45cf237-dbbc-48ed-a7f0-fa9506ae1d67",
@@ -17,7 +18,7 @@
 },
 "credentials": {
 "todoistApi": {
-"id": "1",
+"id": null,
 "name": "Todoist account"
 }
 },
@@ -52,14 +53,14 @@
 ],
 "parameters": {
 "filters": {
-"projectId": "938017196"
+"projectId": "REPLACE_ME_PROJECT_ID"
 },
 "operation": "getAll",
 "returnAll": true
 },
 "credentials": {
 "todoistApi": {
-"id": "1",
+"id": null,
 "name": "Todoist account"
 }
 },
@@ -196,8 +197,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "9",
-"name": "n8n OpenAi"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.4
@@ -337,5 +338,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

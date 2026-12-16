@@ -1,8 +1,5 @@
 {
-"meta": {
-"instanceId": "67d4d33d8b0ad4e5e12f051d8ad92fc35893d7f48d7f801bc6da4f39967b3592",
-"templateCredsSetupCompleted": true
-},
+"name": "Create a Branded AI Powered Website Chatbot",
 "nodes": [
 {
 "id": "22c8d63b-ce3c-4aab-b3f6-4bae8c1b9ec5",
@@ -48,8 +45,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "XWFTuTtx9oWglhNn",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -113,8 +110,8 @@
 },
 "credentials": {
 "microsoftOutlookOAuth2Api": {
-"id": "E0WY3yUNKgrxIwLU",
-"name": "Microsoft Outlook Business"
+"id": null,
+"name": "Microsoft Outlook account"
 }
 },
 "typeVersion": 1.1
@@ -216,8 +213,8 @@
 },
 "credentials": {
 "microsoftOutlookOAuth2Api": {
-"id": "E0WY3yUNKgrxIwLU",
-"name": "Microsoft Outlook Business"
+"id": null,
+"name": "Microsoft Outlook account"
 }
 },
 "typeVersion": 4.2
@@ -243,8 +240,8 @@
 "workflowId": {
 "__rl": true,
 "mode": "list",
-"value": "KD21RG8VeXYDS2Vf",
-"cachedResultName": "Website Chatbot"
+"value": "REPLACE_ME_SUBWORKFLOW_ID",
+"cachedResultName": "REPLACE_ME_SUBWORKFLOW_ID"
 },
 "description": "Call this tool to check my calendar for availability before booking an appointment. This will result in all events for the next 2 weeks. Review all events and do not double book."
 },
@@ -271,8 +268,8 @@
 "workflowId": {
 "__rl": true,
 "mode": "list",
-"value": "KD21RG8VeXYDS2Vf",
-"cachedResultName": "Website Chatbot"
+"value": "REPLACE_ME_SUBWORKFLOW_ID",
+"cachedResultName": "REPLACE_ME_SUBWORKFLOW_ID"
 },
 "description": "Call this tool when the customer wants to speak to a human, or is not ready to make an appointment or if the customer has questions outside of your remit. The tool will send an email to our founder, <insert name>. Always send the customer's full name, company and email address along with a detailed message about the enquiry. You must always gather project details.",
 "jsonSchemaExample": "{\n\t\"email\": \"the customer's email\",\n \"subject\": \"the subject of the email\",\n \"message\": \"The customer's enquiry, must be a detailed description of their enquiry\",\n \"name\": \"the customer's full name\",\n \"company\": \"the customer company name\"\n}",
@@ -288,7 +285,6 @@
 620,
 600
 ],
-"webhookId": "f406671e-c954-4691-b39a-66c90aa2f103",
 "parameters": {
 "mode": "webhook",
 "public": true,
@@ -408,8 +404,8 @@
 },
 "credentials": {
 "microsoftOutlookOAuth2Api": {
-"id": "E0WY3yUNKgrxIwLU",
-"name": "Microsoft Outlook Business"
+"id": null,
+"name": "Microsoft Outlook account"
 }
 },
 "typeVersion": 2
@@ -750,5 +746,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

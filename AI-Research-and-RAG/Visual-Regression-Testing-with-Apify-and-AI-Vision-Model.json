@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "408f9fb9940c3cb18ffdef0e0150fe342d6e655c3a9fac21f0f644e8bedabcd9"
-},
+"name": "Visual Regression Testing with Apify and AI Vision Model",
 "nodes": [
 {
 "id": "cb62c9a5-2f43-4328-af94-84c2cb731d9c",
@@ -24,7 +22,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "yOwz41gMQclOadgu",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -44,8 +42,8 @@
 },
 "credentials": {
 "googlePalmApi": {
-"id": "dSxo6ns5wn658r8N",
-"name": "Google Gemini(PaLM) Api account"
+"id": null,
+"name": "Google Gemini account"
 }
 },
 "typeVersion": 1
@@ -76,7 +74,7 @@
 "color": 4,
 "width": 405.95003875719203,
 "height": 180.74812634463558,
-"content": "### Part A. Generate Base Images\nBefore we can run our visual regression tests, we must generate a series of base screenshots to compare against. This part of the workflow uses an external website screenshotting service, [Apify.com](https://www.apify.com?fpr=414q6), to achieve this. This part of the workflow should only be run when we want to update our base screenshots."
+"content": "### Part A. Generate Base Images\nBefore we can run our visual regression tests, we must generate a series of base screenshots to compare against. This part of the workflow uses an external website screenshotting service, [Apify.com](https://www.apify.com), to achieve this. This part of the workflow should only be run when we want to update our base screenshots."
 },
 "typeVersion": 1
 },
@@ -92,7 +90,7 @@
 "color": 7,
 "width": 702.1744987652204,
 "height": 548.4621171664835,
-"content": "## 5. Download Base and Generate new Webpage Screenshot\n[Learn more about Apify.com](https://www.apify.com?fpr=414q6)\n\nLooping for each webpage, we'll do 2 tasks (1) download the base screenshot for the url and (2) and use our [Apify.com](https://www.apify.com?fpr=414q6) webpage screenshot actor again to generate a fresh screenshot."
+"content": "## 5. Download Base and Generate new Webpage Screenshot\n[Learn more about Apify.com](https://www.apify.com)\n\nLooping for each webpage, we'll do 2 tasks (1) download the base screenshot for the url and (2) and use our [Apify.com](https://www.apify.com) webpage screenshot actor again to generate a fresh screenshot."
 },
 "typeVersion": 1
 },
@@ -149,7 +147,6 @@
 -1240,
 820
 ],
-"webhookId": "f06eab66-30a7-48ad-90ee-cb3394eb2edb",
 "parameters": {
 "amount": 2
 },
@@ -196,7 +193,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "yOwz41gMQclOadgu",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -268,7 +265,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "XHvC7jIRR8A2TlUl",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -337,7 +334,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "XHvC7jIRR8A2TlUl",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -363,8 +360,8 @@
 },
 "credentials": {
 "httpQueryAuth": {
-"id": "cO2w8RDNOZg8DRa8",
-"name": "Apify API"
+"id": null,
+"name": "Query auth account"
 }
 },
 "typeVersion": 4.2
@@ -389,8 +386,8 @@
 },
 "credentials": {
 "httpQueryAuth": {
-"id": "cO2w8RDNOZg8DRa8",
-"name": "Apify API"
+"id": null,
+"name": "Query auth account"
 }
 },
 "typeVersion": 4.2
@@ -452,7 +449,6 @@
 1580,
 900
 ],
-"webhookId": "6bbf2e65-bed1-4efc-bb31-09d12c644dc5",
 "parameters": {
 "amount": 1
 },
@@ -482,14 +478,14 @@
 ],
 "parameters": {
 "title": "=Visual Regression Report {{ $now.format('yyyy-MM-dd') }}",
-"teamId": "1c721608-321d-4132-ac32-6e92d04bb487",
+"teamId": "REPLACE_ME_TEAM_ID",
 "additionalFields": {
 "description": "=Visual Regression Workflow picked up the following changes:\n\n{{\n$json.data.map(row =>\n`### ${row.url}\n${row.output.map(issue =>\n`* **${issue.description}** - expected \"${issue.previous_state}\" but got \"${issue.current_state}\"`\n).join('\\n')}`\n).join('\\n');\n}}"
 }
 },
 "credentials": {
 "linearApi": {
-"id": "Nn0F7T9FtvRUtEbe",
+"id": null,
 "name": "Linear account"
 }
 },
@@ -539,7 +535,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "XHvC7jIRR8A2TlUl",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -602,7 +598,7 @@
 "color": 7,
 "width": 653.369086691465,
 "height": 443.1120543367141,
-"content": "## 2. Generate Webpage Screenshot via Apify\n[Learn more about Apify.com](https://www.apify.com?fpr=414q6)\n\nTo generate a screenshot of the webpage, we'll need a third party service since this functionality is outside the scope of n8n. Feel free to pick whichever internal or external service works for you but I've had great experience using [Apify.com](https://www.apify.com?fpr=414q6) - a popular webscraping SaaS who offer a generous free plan and require very little configuration to get started.\n\nThe Apify \"actor\" (ie. a type of scraper) we'll be using is specifically designed to take webpage screenshots."
+"content": "## 2. Generate Webpage Screenshot via Apify\n[Learn more about Apify.com](https://www.apify.com)\n\nTo generate a screenshot of the webpage, we'll need a third party service since this functionality is outside the scope of n8n. Feel free to pick whichever internal or external service works for you but I've had great experience using [Apify.com](https://www.apify.com) - a popular webscraping SaaS who offer a generous free plan and require very little configuration to get started.\n\nThe Apify \"actor\" (ie. a type of scraper) we'll be using is specifically designed to take webpage screenshots."
 },
 "typeVersion": 1
 },
@@ -685,7 +681,7 @@
 "parameters": {
 "width": 553.2963720930223,
 "height": 473.4987906976746,
-"content": "## Try It Out!\n\n### This workflow implements an approach to Visual Regression Testing - a means to test websites for defects - using AI Vision Models.\n\nThis workflow uses a Google Sheet to track a list of webpages to test and is split into 2 parts; Part A generates the base screenshots of the list and Part B runs the visual regression testing.\n\nCreate a sheet with service, url and base columns. Supply your page URLs and the corresponding Drive file references.\n\n**[Apify.com](https://www.apify.com?fpr=414q6)** is the screenshot generator of choice and a free account with $5 in credit is available via this [link](https://www.apify.com?fpr=414q6).\n\n\n### Need Help?\nJoin the [Discord](https://discord.com/invite/XPKeKXeB7d) or ask in the [Forum](https://community.n8n.io/)!"
+"content": "## Try It Out!\n\n### This workflow implements an approach to Visual Regression Testing - a means to test websites for defects - using AI Vision Models.\n\nThis workflow uses a Google Sheet to track a list of webpages to test and is split into 2 parts; Part A generates the base screenshots of the list and Part B runs the visual regression testing.\n\nCreate a sheet with service, url and base columns. Supply your page URLs and the corresponding Drive file references.\n\n**[Apify.com](https://www.apify.com)** is the screenshot generator of choice and a free account with $5 in credit is available via this [link](https://www.apify.com).\n\n\n### Need Help?\nJoin the [Discord](https://discord.com/invite/XPKeKXeB7d) or ask in the [Forum](https://community.n8n.io/)!"
 },
 "typeVersion": 1
 },
@@ -990,5 +986,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

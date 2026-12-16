@@ -1,11 +1,5 @@
 {
-"id": "qmmXKcpJOCm9qaCk",
-"meta": {
-"instanceId": "558d88703fb65b2d0e44613bc35916258b0f0bf983c5d4730c00c424b77ca36a",
-"templateCredsSetupCompleted": true
-},
 "name": "SERPBear analytics template",
-"tags": [],
 "nodes": [
 {
 "id": "2ad0eb40-6628-4c6b-bc15-7081e7712f1a",
@@ -46,7 +40,7 @@
 260
 ],
 "parameters": {
-"url": "https://myserpbearinstance.com/api/keyword?id=22",
+"url": "REPLACE_ME_SERPBEAR_BASE_URL/api/keyword?id=REPLACE_ME_SERPBEAR_SITE_ID",
 "options": {},
 "sendQuery": true,
 "authentication": "genericCredentialType",
@@ -55,15 +49,15 @@
 "parameters": [
 {
 "name": "domain",
-"value": "rumjahn.com"
+"value": "REPLACE_ME_REPORT_DOMAIN"
 }
 ]
 }
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "3fshHb4fyI5XfLyq",
-"name": "Header Auth account 6"
+"id": null,
+"name": "Header auth account"
 }
 },
 "executeOnce": false,
@@ -79,7 +73,7 @@
 260
 ],
 "parameters": {
-"jsCode": "const keywords = items[0].json.keywords;\nconst today = new Date().toISOString().split('T')[0];\n\n// Create summary for each keyword\nconst keywordSummaries = keywords.map(kw => {\n const position = kw.position || 0;\n const lastWeekPositions = Object.values(kw.history || {}).slice(-7);\n const avgPosition = lastWeekPositions.reduce((a, b) => a + b, 0) / lastWeekPositions.length;\n \n return {\n keyword: kw.keyword,\n currentPosition: position,\n averagePosition: Math.round(avgPosition * 10) / 10,\n trend: position < avgPosition ? 'improving' : position > avgPosition ? 'declining' : 'stable',\n url: kw.url || 'not ranking'\n };\n});\n\n// Create the prompt\nconst prompt = `Here's the SEO ranking data for rumjahn.com as of ${today}:\n\n${keywordSummaries.map(kw => `\nKeyword: \"${kw.keyword}\"\nCurrent Position: ${kw.currentPosition}\n7-Day Average: ${kw.averagePosition}\nTrend: ${kw.trend}\nRanking URL: ${kw.url}\n`).join('\\n')}\n\nPlease analyze this data and provide:\n1. Key observations about ranking performance\n2. Keywords showing the most improvement\n3. Keywords needing attention\n4. Suggested actions for improvement`;\n\nreturn {\n prompt\n};"
+"jsCode": "const keywords = items[0].json.keywords;\nconst today = new Date().toISOString().split('T')[0];\n\n// Create summary for each keyword\nconst keywordSummaries = keywords.map(kw => {\n const position = kw.position || 0;\n const lastWeekPositions = Object.values(kw.history || {}).slice(-7);\n const avgPosition = lastWeekPositions.reduce((a, b) => a + b, 0) / lastWeekPositions.length;\n \n return {\n keyword: kw.keyword,\n currentPosition: position,\n averagePosition: Math.round(avgPosition * 10) / 10,\n trend: position < avgPosition ? 'improving' : position > avgPosition ? 'declining' : 'stable',\n url: kw.url || 'not ranking'\n };\n});\n\n// Create the prompt\nconst prompt = `Here's the SEO ranking data for REPLACE_ME_REPORT_DOMAIN as of ${today}:\n\n${keywordSummaries.map(kw => `\nKeyword: \"${kw.keyword}\"\nCurrent Position: ${kw.currentPosition}\n7-Day Average: ${kw.averagePosition}\nTrend: ${kw.trend}\nRanking URL: ${kw.url}\n`).join('\\n')}\n\nPlease analyze this data and provide:\n1. Key observations about ranking performance\n2. Keywords showing the most improvement\n3. Keywords needing attention\n4. Suggested actions for improvement`;\n\nreturn {\n prompt\n};"
 },
 "typeVersion": 2
 },
@@ -103,8 +97,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "WY7UkF14ksPKq3S8",
-"name": "Header Auth account 2"
+"id": null,
+"name": "Header auth account 2"
 }
 },
 "typeVersion": 4.2,
@@ -119,29 +113,29 @@
 260
 ],
 "parameters": {
-"tableId": 644,
+"tableId": "REPLACE_ME_BASEROW_TABLE_ID",
 "fieldsUi": {
 "fieldValues": [
 {
-"fieldId": 6264,
+"fieldId": "REPLACE_ME_BASEROW_FIELD_ID_1",
 "fieldValue": "={{ DateTime.now().toFormat('yyyy-MM-dd') }}"
 },
 {
-"fieldId": 6265,
+"fieldId": "REPLACE_ME_BASEROW_FIELD_ID_2",
 "fieldValue": "={{ $json.choices[0].message.content }}"
 },
 {
-"fieldId": 6266,
-"fieldValue": "Rumjahn"
+"fieldId": "REPLACE_ME_BASEROW_FIELD_ID_3",
+"fieldValue": "REPLACE_ME_REPORT_DOMAIN"
 }
 ]
 },
 "operation": "create",
-"databaseId": 121
+"databaseId": "REPLACE_ME_BASEROW_DATABASE_ID"
 },
 "credentials": {
 "baserowApi": {
-"id": "8w0zXhycIfCAgja3",
+"id": null,
 "name": "Baserow account"
 }
 },
@@ -159,7 +153,7 @@
 "color": 5,
 "width": 614.709677419355,
 "height": 208.51612903225802,
-"content": "## Send Matomo analytics to A.I. and save results to baserow\n\nThis workflow will check the Google keywords for your site and it's rank.\n\n[💡 You can read more about this workflow here](https://rumjahn.com/how-to-create-an-a-i-agent-to-analyze-serpbear-keyword-rankings-using-n8n-for-free-without-any-coding-skills-required/)"
+"content": "## Send Matomo analytics to A.I. and save results to baserow\n\nThis workflow will check the Google keywords for your site and it's rank."
 },
 "typeVersion": 1
 },
@@ -216,7 +210,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "8b7e7da7-1965-4ca4-8e15-889eda819723",
 "connections": {
 "Schedule Trigger": {
 "main": [

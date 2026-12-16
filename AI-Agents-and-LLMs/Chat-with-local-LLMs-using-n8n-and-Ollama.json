@@ -1,11 +1,5 @@
 {
-"id": "af8RV5b2TWB2LclA",
-"meta": {
-"instanceId": "95f2ab28b3dabb8da5d47aa5145b95fe3845f47b20d6343dd5256b6a28ba8fab",
-"templateCredsSetupCompleted": true
-},
 "name": "Chat with local LLMs using n8n and Ollama",
-"tags": [],
 "nodes": [
 {
 "id": "475385fa-28f3-45c4-bd1a-10dde79f74f2",
@@ -15,7 +9,6 @@
 700,
 460
 ],
-"webhookId": "ebdeba3f-6b4f-49f3-ba0a-8253dd226161",
 "parameters": {
 "options": {}
 },
@@ -34,8 +27,8 @@
 },
 "credentials": {
 "ollamaApi": {
-"id": "MyYvr1tcNQ4e7M6l",
-"name": "Local Ollama"
+"id": null,
+"name": "Ollama account"
 }
 },
 "typeVersion": 1
@@ -88,7 +81,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "3af03daa-e085-4774-8676-41578a4cba2d",
 "connections": {
 "Ollama Chat Model": {
 "ai_languageModel": [

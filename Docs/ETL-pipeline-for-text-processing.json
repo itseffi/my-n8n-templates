@@ -1,5 +1,4 @@
 {
-"id": "6",
 "name": "ETL pipeline",
 "nodes": [
 {
@@ -16,7 +15,10 @@
 "additionalFields": {}
 },
 "credentials": {
-"XOAuth1Api": "X_api"
+"XOAuth1Api": {
+"id": null,
+"name": "X account"
+}
 },
 "typeVersion": 1
 },
@@ -33,7 +35,10 @@
 "returnFields": "=*"
 },
 "credentials": {
-"postgres": "postgres"
+"postgres": {
+"id": null,
+"name": "Postgres account"
+}
 },
 "typeVersion": 1
 },
@@ -51,7 +56,10 @@
 "collection": "tweets"
 },
 "credentials": {
-"mongoDb": "mongodb"
+"mongoDb": {
+"id": null,
+"name": "MongoDB account"
+}
 },
 "typeVersion": 1
 },
@@ -64,12 +72,15 @@
 ],
 "parameters": {
 "text": "=🐦 NEW TWEET with sentiment score {{$json[\"score\"]}} and magnitude {{$json[\"magnitude\"]}} ⬇️\n{{$json[\"text\"]}}",
-"channel": "tweets",
+"channel": "REPLACE_ME_SLACK_CHANNEL_NAME",
 "attachments": [],
 "otherOptions": {}
 },
 "credentials": {
-"slackApi": "slack"
+"slackApi": {
+"id": null,
+"name": "Slack account"
+}
 },
 "typeVersion": 1
 },
@@ -114,7 +125,10 @@
 "options": {}
 },
 "credentials": {
-"googleCloudNaturalLanguageOAuth2Api": "google_nlp"
+"googleCloudNaturalLanguageOAuth2Api": {
+"id": null,
+"name": "Google Cloud Natural Language account"
+}
 },
 "typeVersion": 1
 },

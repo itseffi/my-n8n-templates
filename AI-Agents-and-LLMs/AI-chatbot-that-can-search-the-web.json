@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "408f9fb9940c3cb18ffdef0e0150fe342d6e655c3a9fac21f0f644e8bedabcd9"
-},
+"name": "AI chatbot that can search the web",
 "nodes": [
 {
 "id": "3a3bcb2d-cb94-40d8-8b9e-322ea9d27f6e",
@@ -45,8 +43,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -191,5 +189,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

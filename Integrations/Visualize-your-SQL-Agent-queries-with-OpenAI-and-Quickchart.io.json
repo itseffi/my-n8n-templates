@@ -1,8 +1,5 @@
 {
-"meta": {
-"instanceId": "f4f5d195bb2162a0972f737368404b18be694648d365d6c6771d7b4909d28167",
-"templateCredsSetupCompleted": true
-},
+"name": "Visualize your SQL Agent queries with OpenAI and Quickchart.io",
 "nodes": [
 {
 "id": "50695e7f-3334-4124-a46e-1b3819412e26",
@@ -20,7 +17,7 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "WqzqjezKh8VtxdqA",
+"id": null,
 "name": "OpenAI account"
 }
 },
@@ -86,7 +83,7 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "WqzqjezKh8VtxdqA",
+"id": null,
 "name": "OpenAI account"
 }
 },
@@ -123,7 +120,6 @@
 880,
 380
 ],
-"webhookId": "b0e681ae-e00d-450c-9300-2c2a4a0876df",
 "parameters": {
 "public": true,
 "options": {}
@@ -194,8 +190,8 @@
 },
 "credentials": {
 "postgres": {
-"id": "pdoWsjndlIgtlZYV",
-"name": "Coffee Sales Postgres"
+"id": null,
+"name": "Postgres account"
 }
 },
 "typeVersion": 1.7
@@ -277,7 +273,7 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "WqzqjezKh8VtxdqA",
+"id": null,
 "name": "OpenAI account"
 }
 },
@@ -337,7 +333,7 @@
 "color": 7,
 "width": 680,
 "height": 720,
-"content": "## Demo\n![Demo SQL Agent](https://media.licdn.com/dms/image/v2/D4E22AQERT4FEXEUncw/feedshare-shrink_800/feedshare-shrink_800/0/1731433289953?e=1741824000&v=beta&t=e6xUqjcsSq5U_NELeD-nn1mFROGYZLazkYC0eELTv5Y)"
+"content": "## Test the chart\nAsk a question about a small sample dataset. Check the returned values against the query result before sharing the chart."
 },
 "typeVersion": 1
 },
@@ -529,5 +525,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

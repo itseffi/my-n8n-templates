@@ -1,11 +1,5 @@
 {
-"id": "PGLFPj5y01s26rE1",
-"meta": {
-"instanceId": "b68f2515130d1ee83f4af1a6f2ca359fc9bb8cdbe875ca10b6f944f99aa931b5",
-"templateCredsSetupCompleted": true
-},
 "name": "My workflow 6",
-"tags": [],
 "nodes": [
 {
 "id": "82670f40-2e3b-4e02-ae52-f2c918c3aa1c",
@@ -77,9 +71,8 @@
 -20,
 -380
 ],
-"webhookId": "1bd05fcf-8286-491f-ae13-f0e6bff4aca6",
 "parameters": {
-"path": "1bd05fcf-8286-491f-ae13-f0e6bff4aca6",
+"path": "REPLACE_ME_WEBHOOK_PATH",
 "options": {
 "responseCode": {
 "values": {
@@ -196,7 +189,6 @@
 1120,
 -460
 ],
-"webhookId": "a37abc2a-6e8c-4c00-8543-3f313b300df6",
 "parameters": {
 "text": "={{ $json.text }}",
 "select": "channel",
@@ -249,7 +241,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "de554ae6-98d5-4841-9ed6-cb68d2c1bc7f",
 "connections": {
 "Switch": {
 "main": [

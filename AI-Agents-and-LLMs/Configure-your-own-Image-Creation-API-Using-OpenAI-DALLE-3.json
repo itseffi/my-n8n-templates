@@ -1,10 +1,5 @@
 {
-"id": "wDD4XugmHIvx3KMT",
-"meta": {
-"instanceId": "149cdf730f0c143663259ddc6124c9c26e824d8d2d059973b871074cf4bda531"
-},
 "name": "Image Generation API",
-"tags": [],
 "nodes": [
 {
 "id": "d743f947-ad45-4e59-97d4-79b98eaddedb",
@@ -14,9 +9,8 @@
 260,
 -20
 ],
-"webhookId": "970dd3c6-de83-46fd-9038-33c470571390",
 "parameters": {
-"path": "970dd3c6-de83-46fd-9038-33c470571390",
+"path": "REPLACE_ME_WEBHOOK_PATH",
 "options": {},
 "responseMode": "responseNode"
 },
@@ -117,7 +111,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "19f7e652-5417-4b02-a1f5-8796bbac25c3",
 "connections": {
 "OpenAI": {
 "main": [

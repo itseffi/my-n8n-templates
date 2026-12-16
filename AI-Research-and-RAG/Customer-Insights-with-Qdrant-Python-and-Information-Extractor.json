@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "408f9fb9940c3cb18ffdef0e0150fe342d6e655c3a9fac21f0f644e8bedabcd9"
-},
+"name": "Customer Insights with Qdrant Python and Information Extractor",
 "nodes": [
 {
 "id": "63501cc8-77c9-4037-9f70-da23b6d20b03",
@@ -218,8 +216,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -267,8 +265,8 @@
 },
 "credentials": {
 "qdrantApi": {
-"id": "NyinAS3Pgfik66w5",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 4.2
@@ -301,8 +299,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -395,8 +393,8 @@
 },
 "credentials": {
 "qdrantApi": {
-"id": "NyinAS3Pgfik66w5",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 4.2
@@ -527,7 +525,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "XHvC7jIRR8A2TlUl",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -553,8 +551,8 @@
 },
 "credentials": {
 "qdrantApi": {
-"id": "NyinAS3Pgfik66w5",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 4.2
@@ -700,13 +698,13 @@
 "qdrantCollection": {
 "__rl": true,
 "mode": "id",
-"value": "=trustpilot_reviews"
+"value": "REPLACE_ME_QDRANT_COLLECTION"
 }
 },
 "credentials": {
 "qdrantApi": {
-"id": "NyinAS3Pgfik66w5",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 1
@@ -1146,5 +1144,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

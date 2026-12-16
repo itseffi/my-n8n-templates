@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "03e9d14e9196363fe7191ce21dc0bb17387a6e755dcc9acc4f5904752919dca8"
-},
+"name": "Enhance Security Operations with the Qualys Slack Shortcut Bot",
 "nodes": [
 {
 "id": "adfda9cb-1d77-4c54-b3ea-e7bf438a48af",
@@ -36,7 +34,7 @@
 ],
 "parameters": {
 "options": {},
-"workflowId": "icSLX102kSS9zNdK"
+"workflowId": "REPLACE_ME_SUBWORKFLOW_ID"
 },
 "typeVersion": 1
 },
@@ -91,7 +89,7 @@
 ],
 "parameters": {
 "options": {},
-"workflowId": "pYPh5FlGZgb36xZO"
+"workflowId": "REPLACE_ME_SUBWORKFLOW_ID_2"
 },
 "typeVersion": 1
 },
@@ -118,8 +116,8 @@
 },
 "credentials": {
 "slackApi": {
-"id": "DZJDes1ZtGpqClNk",
-"name": "Qualys Slack App"
+"id": null,
+"name": "Slack account"
 }
 },
 "typeVersion": 4.2
@@ -147,8 +145,8 @@
 },
 "credentials": {
 "slackApi": {
-"id": "DZJDes1ZtGpqClNk",
-"name": "Qualys Slack App"
+"id": null,
+"name": "Slack account"
 }
 },
 "typeVersion": 4.2
@@ -451,9 +449,8 @@
 520,
 640
 ],
-"webhookId": "4f86c00d-ceb4-4890-84c5-850f8e5dec05",
 "parameters": {
-"path": "4f86c00d-ceb4-4890-84c5-850f8e5dec05",
+"path": "REPLACE_ME_WEBHOOK_PATH",
 "options": {},
 "httpMethod": "POST",
 "responseMode": "responseNode"
@@ -693,5 +690,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

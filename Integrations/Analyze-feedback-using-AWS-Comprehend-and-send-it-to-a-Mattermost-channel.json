@@ -1,4 +1,5 @@
 {
+"name": "Analyze feedback using AWS Comprehend and send it to a Mattermost channel",
 "nodes": [
 {
 "name": "Mattermost",
@@ -9,12 +10,15 @@
 ],
 "parameters": {
 "message": "=You got new feedback with a score of {{$json[\"SentimentScore\"][\"Negative\"]}}. Here is what it says:{{$node[\"Typeform Trigger\"].json[\"What did you think about the event?\"]}}",
-"channelId": "h7cxrd1cefr13x689enzyw7xhc",
+"channelId": "REPLACE_ME_MATTERMOST_CHANNEL_ID",
 "attachments": [],
 "otherOptions": {}
 },
 "credentials": {
-"mattermostApi": "Mattermost Credentials"
+"mattermostApi": {
+"id": null,
+"name": "Mattermost account"
+}
 },
 "typeVersion": 1
 },
@@ -60,7 +64,10 @@
 "operation": "detectSentiment"
 },
 "credentials": {
-"aws": "AWS Comprehend Credentials"
+"aws": {
+"id": null,
+"name": "AWS account"
+}
 },
 "typeVersion": 1
 },
@@ -71,12 +78,14 @@
 200,
 400
 ],
-"webhookId": "ad8a87ef-d293-4e48-8d36-838d69ebce0f",
 "parameters": {
-"formId": "DuJHEGW5"
+"formId": "REPLACE_ME_FORM_ID"
 },
 "credentials": {
-"typeformApi": "typeform"
+"typeformApi": {
+"id": null,
+"name": "Typeform account"
+}
 },
 "typeVersion": 1
 }
@@ -122,5 +131,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

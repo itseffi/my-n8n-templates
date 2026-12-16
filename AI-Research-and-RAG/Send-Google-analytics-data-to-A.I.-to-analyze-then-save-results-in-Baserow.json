@@ -1,11 +1,5 @@
 {
-"id": "K3uf8aY8wipScEay",
-"meta": {
-"instanceId": "558d88703fb65b2d0e44613bc35916258b0f0bf983c5d4730c00c424b77ca36a",
-"templateCredsSetupCompleted": true
-},
 "name": "Google analytics template",
-"tags": [],
 "nodes": [
 {
 "id": "6a9fc442-d0a3-48be-8dff-94f8d9cd5cf1",
@@ -47,7 +41,7 @@
 ],
 "parameters": {
 "width": 714.172987012987,
-"content": "## Send Google analytics to A.I. and save results to baserow\n\nThis workflow will check for country views, page engagement and google search console results. It will take this week's data and compare it to last week's data.\n\n[You can read more about this workflow here](https://rumjahn.com/how-i-used-a-i-to-be-an-seo-expert-and-analyzed-my-google-analytics-data-in-n8n-and-make-com/)"
+"content": "## Send Google analytics to A.I. and save results to baserow\n\nThis workflow will check for country views, page engagement and google search console results. It will take this week's data and compare it to last week's data."
 },
 "typeVersion": 1
 },
@@ -115,7 +109,7 @@
 },
 "credentials": {
 "googleAnalyticsOAuth2": {
-"id": "b1GX8VBMKCUNweV1",
+"id": null,
 "name": "Google Analytics account"
 }
 },
@@ -262,7 +256,7 @@
 },
 "credentials": {
 "googleAnalyticsOAuth2": {
-"id": "b1GX8VBMKCUNweV1",
+"id": null,
 "name": "Google Analytics account"
 }
 },
@@ -335,7 +329,7 @@
 },
 "credentials": {
 "googleAnalyticsOAuth2": {
-"id": "b1GX8VBMKCUNweV1",
+"id": null,
 "name": "Google Analytics account"
 }
 },
@@ -426,7 +420,7 @@
 },
 "credentials": {
 "googleAnalyticsOAuth2": {
-"id": "b1GX8VBMKCUNweV1",
+"id": null,
 "name": "Google Analytics account"
 }
 },
@@ -592,33 +586,33 @@
 460
 ],
 "parameters": {
-"tableId": 601,
+"tableId": "REPLACE_ME_BASEROW_TABLE_ID",
 "fieldsUi": {
 "fieldValues": [
 {
-"fieldId": 5833,
+"fieldId": "REPLACE_ME_BASEROW_FIELD_ID_1",
 "fieldValue": "Name of your blog"
 },
 {
-"fieldId": 5831,
+"fieldId": "REPLACE_ME_BASEROW_FIELD_ID_2",
 "fieldValue": "={{ $('Send page data to A.I.').item.json.choices[0].message.content }}"
 },
 {
-"fieldId": 5830,
+"fieldId": "REPLACE_ME_BASEROW_FIELD_ID_3",
 "fieldValue": "={{ $('Send page Search data to A.I.').item.json.choices[0].message.content }}"
 },
 {
-"fieldId": 5832,
+"fieldId": "REPLACE_ME_BASEROW_FIELD_ID_4",
 "fieldValue": "={{ $json.choices[0].message.content }}"
 },
 {
-"fieldId": 5829,
+"fieldId": "REPLACE_ME_BASEROW_FIELD_ID_5",
 "fieldValue": "={{ DateTime.now() }}"
 }
 ]
 },
 "operation": "create",
-"databaseId": 121
+"databaseId": "REPLACE_ME_BASEROW_DATABASE_ID"
 },
 "typeVersion": 1
 },
@@ -660,7 +654,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "ac4b5eac-1c84-49ce-9ff7-794f857265b4",
 "connections": {
 "Parse GA data": {
 "main": [

@@ -1,4 +1,5 @@
 {
+"name": "Compose reply draft in Gmail with OpenAI Assistant",
 "nodes": [
 {
 "id": "a99b3164-fe36-4dde-9525-110c1ae08afb",
@@ -34,7 +35,7 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "uBcIMfsTtKjexw7I",
+"id": null,
 "name": "Gmail account"
 }
 },
@@ -55,7 +56,7 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "uBcIMfsTtKjexw7I",
+"id": null,
 "name": "Gmail account"
 }
 },
@@ -308,7 +309,7 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "uBcIMfsTtKjexw7I",
+"id": null,
 "name": "Gmail account"
 }
 },
@@ -330,13 +331,13 @@
 "assistantId": {
 "__rl": true,
 "mode": "list",
-"value": "asst_kmKeAtwF2rv0vgF0ujY4jlp6",
-"cachedResultName": "Customer assistant"
+"value": "REPLACE_ME_OPENAI_ASSISTANT_ID",
+"cachedResultName": "REPLACE_ME_OPENAI_ASSISTANT_ID"
 }
 },
 "credentials": {
 "openAiApi": {
-"id": "jazew1WAaSRrjcHp",
+"id": null,
 "name": "OpenAI account"
 }
 },
@@ -373,7 +374,7 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "uBcIMfsTtKjexw7I",
+"id": null,
 "name": "Gmail account"
 }
 },
@@ -408,7 +409,7 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "uBcIMfsTtKjexw7I",
+"id": null,
 "name": "Gmail account"
 }
 },

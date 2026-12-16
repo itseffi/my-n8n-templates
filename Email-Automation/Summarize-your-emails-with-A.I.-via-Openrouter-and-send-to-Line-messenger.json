@@ -1,11 +1,5 @@
 {
-"id": "QnVdtKiTf3nbrNkh",
-"meta": {
-"instanceId": "558d88703fb65b2d0e44613bc35916258b0f0bf983c5d4730c00c424b77ca36a",
-"templateCredsSetupCompleted": true
-},
 "name": "Summarize emails with A.I. then send to messenger",
-"tags": [],
 "nodes": [
 {
 "id": "50e12e63-df28-45ac-9208-48cbf5116d09",
@@ -21,7 +15,7 @@
 },
 "credentials": {
 "imap": {
-"id": "gXtdakU9M02LBQc3",
+"id": null,
 "name": "IMAP account"
 }
 },
@@ -47,8 +41,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "WY7UkF14ksPKq3S8",
-"name": "Header Auth account 2"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2,
@@ -74,8 +68,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "SzcKjO9Nn9vZPL2H",
-"name": "Header Auth account 5"
+"id": null,
+"name": "Header auth account 2"
 }
 },
 "typeVersion": 4.2
@@ -91,7 +85,7 @@
 "parameters": {
 "width": 361,
 "height": 90,
-"content": "## Summarize emails with A.I.\nYou can find out more about the [use case](https://rumjahn.com/how-a-i-saved-my-kids-school-life-and-my-marriage/)"
+"content": "## Summarize emails with A.I."
 },
 "typeVersion": 1
 },
@@ -149,7 +143,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "81216e6a-2bd8-4215-8a96-376ee520469d",
 "connections": {
 "Read emails (IMAP)": {
 "main": [

@@ -1,11 +1,5 @@
 {
-"id": "eZT6SZ4Kvmq5TzyQ",
-"meta": {
-"instanceId": "558d88703fb65b2d0e44613bc35916258b0f0bf983c5d4730c00c424b77ca36a",
-"templateCredsSetupCompleted": true
-},
 "name": "Umami analytics template",
-"tags": [],
 "nodes": [
 {
 "id": "8a54ac1c-a072-42e6-a3ba-8cde33475eb5",
@@ -49,15 +43,15 @@
 260
 ],
 "parameters": {
-"url": "=https://umami.mydomain.com/api/websites/86d4095c-a2a8-4fc8-9521-103e858e2b41/event-data/stats?startAt={{ DateTime.now().minus({ days: 7 }).toMillis() }}&endAt={{ DateTime.now().toMillis() }}&unit=hour&timezone=Asia%2FHong_Kong",
+"url": "=REPLACE_ME_UMAMI_BASE_URL/api/websites/REPLACE_ME_UMAMI_SITE_ID/event-data/stats?startAt={{ DateTime.now().minus({ days: 7 }).toMillis() }}&endAt={{ DateTime.now().toMillis() }}&unit=hour&timezone=Asia%2FHong_Kong",
 "options": {},
 "authentication": "genericCredentialType",
 "genericAuthType": "httpHeaderAuth"
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "FKsKXvQUlaX5qt9n",
-"name": "Header Auth account 3"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -72,7 +66,7 @@
 ],
 "parameters": {
 "width": 504.88636363636317,
-"content": "## Send data from Umami to A.I. and then save to Baserow\n\nYou can find out more about the stats available in the [Umami API](https://umami.is/docs/api/website-stats-api)\n\nRead the [case study here](https://rumjahn.com/how-to-analyze-umami-data-using-n8n-and-a-i-to-improve-seo-and-uncover-hidden-insights-for-better-content-optimization/).\n\n"
+"content": "## Send data from Umami to A.I. and then save to Baserow\n\nYou can find out more about the stats available in the [Umami API](https://umami.is/docs/api/website-stats-api)\n\nSet the same Umami base URL and website ID in all three analytics requests. Confirm the host before connecting the header credential."
 },
 "typeVersion": 1
 },
@@ -189,8 +183,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "WY7UkF14ksPKq3S8",
-"name": "Header Auth account 2"
+"id": null,
+"name": "Header auth account 2"
 }
 },
 "typeVersion": 4.2
@@ -204,15 +198,15 @@
 260
 ],
 "parameters": {
-"url": "=https://umami.rumjahn.synology.me/api/websites/f375d28c-1949-4597-8871-f1b942e3aa24/metrics?startAt={{Date.now() - (7 * 24 * 60 * 60 * 1000)}}&endAt={{Date.now()}}&type=url&tz=America/Los_Angeles",
+"url": "=REPLACE_ME_UMAMI_BASE_URL/api/websites/REPLACE_ME_UMAMI_SITE_ID/metrics?startAt={{Date.now() - (7 * 24 * 60 * 60 * 1000)}}&endAt={{Date.now()}}&type=url&tz=America/Los_Angeles",
 "options": {},
 "authentication": "genericCredentialType",
 "genericAuthType": "httpHeaderAuth"
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "FKsKXvQUlaX5qt9n",
-"name": "Header Auth account 3"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4
@@ -239,15 +233,15 @@
 260
 ],
 "parameters": {
-"url": "=https://umami.rumjahn.synology.me/api/websites/f375d28c-1949-4597-8871-f1b942e3aa24/metrics?startAt={{Date.now() - (14 * 24 * 60 * 60 * 1000)}}&endAt={{Date.now() - (7 * 24 * 60 * 60 * 1000)}}&type=url&tz=America/Los_Angeles",
+"url": "=REPLACE_ME_UMAMI_BASE_URL/api/websites/REPLACE_ME_UMAMI_SITE_ID/metrics?startAt={{Date.now() - (14 * 24 * 60 * 60 * 1000)}}&endAt={{Date.now() - (7 * 24 * 60 * 60 * 1000)}}&type=url&tz=America/Los_Angeles",
 "options": {},
 "authentication": "genericCredentialType",
 "genericAuthType": "httpHeaderAuth"
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "FKsKXvQUlaX5qt9n",
-"name": "Header Auth account 3"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4
@@ -285,8 +279,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "WY7UkF14ksPKq3S8",
-"name": "Header Auth account 2"
+"id": null,
+"name": "Header auth account 2"
 }
 },
 "typeVersion": 4.2
@@ -300,33 +294,33 @@
 260
 ],
 "parameters": {
-"tableId": 607,
+"tableId": "REPLACE_ME_BASEROW_TABLE_ID",
 "fieldsUi": {
 "fieldValues": [
 {
-"fieldId": 5870,
+"fieldId": "REPLACE_ME_BASEROW_FIELD_ID_1",
 "fieldValue": "={{ $json.choices[0].message.content }}"
 },
 {
-"fieldId": 5869,
+"fieldId": "REPLACE_ME_BASEROW_FIELD_ID_2",
 "fieldValue": "={{ $('Send data to A.I.').first().json.choices[0].message.content }}"
 },
 {
-"fieldId": 5868,
+"fieldId": "REPLACE_ME_BASEROW_FIELD_ID_3",
 "fieldValue": "={{ DateTime.now().toFormat('yyyy-MM-dd') }}"
 },
 {
-"fieldId": 5871,
+"fieldId": "REPLACE_ME_BASEROW_FIELD_ID_4",
 "fieldValue": "Name of your blog"
 }
 ]
 },
 "operation": "create",
-"databaseId": 121
+"databaseId": "REPLACE_ME_BASEROW_DATABASE_ID"
 },
 "credentials": {
 "baserowApi": {
-"id": "8w0zXhycIfCAgja3",
+"id": null,
 "name": "Baserow account"
 }
 },
@@ -338,7 +332,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "e28e067d-9245-4879-9321-4d21925f951e",
 "connections": {
 "Parse Umami": {
 "main": [

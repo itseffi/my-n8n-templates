@@ -1,17 +1,5 @@
 {
-"id": "G8jRDBvwsMkkMiLN",
-"meta": {
-"instanceId": "205b3bc06c96f2dc835b4f00e1cbf9a937a74eeb3b47c99d0c30b0586dbf85aa"
-},
 "name": "[3/3] Anomaly detection tool (crops dataset)",
-"tags": [
-{
-"id": "spMntyrlE9ydvWFA",
-"name": "anomaly-detection",
-"createdAt": "2024-12-08T22:05:15.945Z",
-"updatedAt": "2024-12-09T12:50:19.287Z"
-}
-],
 "nodes": [
 {
 "id": "e01bafec-eb24-44c7-b3c4-a60f91666350",
@@ -49,8 +37,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "Vb0RNVDnIHmgnZOP",
-"name": "Voyage API"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -75,8 +63,8 @@
 },
 "credentials": {
 "qdrantApi": {
-"id": "it3j3hP9FICqhgX6",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 4.2
@@ -132,7 +120,7 @@
 "id": "a994ce37-2530-4030-acfb-ec777a7ddb05",
 "name": "qdrantCloudURL",
 "type": "string",
-"value": "https://152bc6e2-832a-415c-a1aa-fb529f8baf8d.eu-central-1-0.aws.cloud.qdrant.io"
+"value": "REPLACE_ME_QDRANT_BASE_URL"
 },
 {
 "id": "12f0a9e6-686d-416e-a61b-72d034ec21ba",
@@ -210,8 +198,8 @@
 },
 "credentials": {
 "qdrantApi": {
-"id": "it3j3hP9FICqhgX6",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 4.2
@@ -236,8 +224,8 @@
 },
 "credentials": {
 "qdrantApi": {
-"id": "it3j3hP9FICqhgX6",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 4.2
@@ -353,21 +341,10 @@
 }
 ],
 "active": false,
-"pinData": {
-"Execute Workflow Trigger": [
-{
-"json": {
-"query": {
-"imageURL": "REPLACE_ME_SAMPLE_IMAGE_URL"
-}
-}
-}
-]
-},
+"pinData": {},
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "f67b764b-9e1a-4db0-b9f2-490077a62f74",
 "connections": {
 "Embed image": {
 "main": [

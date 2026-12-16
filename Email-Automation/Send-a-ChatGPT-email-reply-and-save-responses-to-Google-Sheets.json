@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "a2434c94d549548a685cca39cc4614698e94f527bcea84eefa363f1037ae14cd"
-},
+"name": "Send a ChatGPT email reply and save responses to Google Sheets",
 "nodes": [
 {
 "id": "88c0f64c-a7cd-4f35-96dd-9eee4b1d6a1a",
@@ -19,8 +17,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "27",
-"name": "[UPDATE ME]"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -47,8 +45,8 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "26",
-"name": "[UPDATE ME]"
+"id": null,
+"name": "Gmail account"
 }
 },
 "typeVersion": 1
@@ -157,8 +155,8 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "26",
-"name": "[UPDATE ME]"
+"id": null,
+"name": "Gmail account"
 }
 },
 "typeVersion": 2
@@ -301,8 +299,8 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "7",
-"name": "[UPDATE ME]"
+"id": null,
+"name": "Google Sheets account"
 }
 },
 "typeVersion": 3
@@ -347,8 +345,8 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "7",
-"name": "[UPDATE ME]"
+"id": null,
+"name": "Google Sheets account"
 }
 },
 "typeVersion": 3
@@ -406,8 +404,8 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "7",
-"name": "[UPDATE ME]"
+"id": null,
+"name": "Google Sheets account"
 }
 },
 "typeVersion": 3,
@@ -491,9 +489,8 @@
 -2460,
 2940
 ],
-"webhookId": "e2aa55fb-618a-4478-805d-d6da46b908d1",
 "parameters": {
-"path": "e2aa55fb-618a-4478-805d-d6da46b908d1",
+"path": "REPLACE_ME_WEBHOOK_PATH",
 "options": {},
 "responseMode": "responseNode"
 },
@@ -533,8 +530,8 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "7",
-"name": "[UPDATE ME]"
+"id": null,
+"name": "Google Sheets account"
 }
 },
 "typeVersion": 3
@@ -1333,5 +1330,6 @@ null,
 ]
 ]
 }
-}
+},
+"active": false
 }

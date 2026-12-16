@@ -1,10 +1,5 @@
 {
-"id": "XSyVFC1tsGSxNwX9",
-"meta": {
-"instanceId": "60ad864624415060d2d0a0e71acd8b3b40e4ee2e9ef4b439d9937d3d33537a96"
-},
 "name": "Complete Youtube",
-"tags": [],
 "nodes": [
 {
 "id": "fd74706b-609b-4723-b4a4-067e1b064194",
@@ -29,7 +24,6 @@
 80,
 60
 ],
-"webhookId": "ff9622a4-a6ec-4396-b9de-c95bd834c23c",
 "parameters": {
 "options": {}
 },
@@ -48,8 +42,8 @@
 "workflowId": {
 "__rl": true,
 "mode": "list",
-"value": "N9DveO781xbNf8qs",
-"cachedResultName": "Youtube Search Workflow"
+"value": "REPLACE_ME_SUBWORKFLOW_ID",
+"cachedResultName": "REPLACE_ME_SUBWORKFLOW_ID"
 },
 "description": "Call this tool to search for trending videos based on a query.",
 "jsonSchemaExample": "{\n\t\"search_term\": \"some_value\"\n}",
@@ -151,7 +145,7 @@
 },
 "credentials": {
 "youTubeOAuth2Api": {
-"id": "dCyrga3t1tlgQQy0",
+"id": null,
 "name": "YouTube account"
 }
 },
@@ -347,7 +341,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "cea84238-2b82-4a32-85dd-0c71ad685d47",
 "connections": {
 "openai_llm": {
 "ai_languageModel": [

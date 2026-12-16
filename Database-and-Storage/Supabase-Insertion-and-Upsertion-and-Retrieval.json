@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "1a23006df50de49624f69e85993be557d137b6efe723a867a7d68a84e0b32704"
-},
+"name": "Supabase Insertion and Upsertion and Retrieval",
 "nodes": [
 {
 "id": "54065cc9-047c-4741-95f6-cec3e352abd7",
@@ -183,7 +181,6 @@
 3480,
 -1860
 ],
-"webhookId": "d7431c58-89aa-4d70-b5bd-044be981b3a9",
 "parameters": {
 "public": true,
 "options": {
@@ -208,8 +205,8 @@
 "tableName": {
 "__rl": true,
 "mode": "list",
-"value": "Kadampa",
-"cachedResultName": "Kadampa"
+"value": "REPLACE_ME_SUPABASE_TABLE",
+"cachedResultName": "REPLACE_ME_SUPABASE_TABLE"
 }
 },
 "typeVersion": 1
@@ -284,8 +281,8 @@
 "tableName": {
 "__rl": true,
 "mode": "list",
-"value": "Kadampa",
-"cachedResultName": "Kadampa"
+"value": "REPLACE_ME_SUPABASE_TABLE",
+"cachedResultName": "REPLACE_ME_SUPABASE_TABLE"
 }
 },
 "typeVersion": 1
@@ -338,8 +335,8 @@
 "tableName": {
 "__rl": true,
 "mode": "list",
-"value": "n8n",
-"cachedResultName": "n8n"
+"value": "REPLACE_ME_SUPABASE_TABLE_2",
+"cachedResultName": "REPLACE_ME_SUPABASE_TABLE_2"
 }
 },
 "typeVersion": 1
@@ -479,5 +476,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

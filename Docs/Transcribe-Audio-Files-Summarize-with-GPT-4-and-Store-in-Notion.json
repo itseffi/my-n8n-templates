@@ -1,10 +1,5 @@
 {
-"id": "TWcBOEMLFs7e6KjP",
-"meta": {
-"instanceId": "c95a2bbed4422e86c4fa3e73b42c7571c9c1b1107f8abf6b7e8c8144a55fa53c"
-},
 "name": "Whisper Transkription copy",
-"tags": [],
 "nodes": [
 {
 "id": "4bb98287-b0fc-4b34-8cf0-f0870cf313e6",
@@ -34,7 +29,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "LtLwYGZCoaOB8E9U",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -62,7 +57,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "LtLwYGZCoaOB8E9U",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -100,7 +95,7 @@
 },
 "credentials": {
 "notionApi": {
-"id": "08otOcEFX7w46Izd",
+"id": null,
 "name": "Notion account"
 }
 },
@@ -121,8 +116,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "GnQ1CTauQezTY52n",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -203,8 +198,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "GnQ1CTauQezTY52n",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -215,7 +210,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "4956315f-d688-4080-9eed-dc6e1ef31403",
 "connections": {
 "OpenAI": {
 "main": [

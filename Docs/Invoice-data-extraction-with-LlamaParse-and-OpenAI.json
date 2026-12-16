@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "26ba763460b97c249b82942b23b6384876dfeb9327513332e743c5f6219c2b8e"
-},
+"name": "Invoice data extraction with LlamaParse and OpenAI",
 "nodes": [
 {
 "id": "7076854e-c7e8-45b5-9e5e-16678bffa254",
@@ -24,8 +22,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -80,8 +78,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "pZ4YmwFIkyGnbUC7",
-"name": "LlamaIndex API"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -98,7 +96,7 @@
 "color": 7,
 "width": 785.9525375246163,
 "height": 623.4951418211454,
-"content": "## 2. Advanced PDF Processing with LlamaParse\n[Read more about using HTTP Requests](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/)\n\nLlamaIndex's LlamaCloud is a cloud-based service that allows you to upload,\nparse, and index document. LlamaParse is a tool offered by LlamaCloud\nto parse for complex PDFs with embedded objects ie PDF Tables and figures.\n\nAt time of writing, you can parse 1000 pdfs/day with LlamaCloud's free plan\nby signing up at [https://cloud.llamaindex.ai/](https://cloud.llamaindex.ai/?ref=n8n.io)."
+"content": "## 2. Advanced PDF Processing with LlamaParse\n[Read more about using HTTP Requests](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/)\n\nLlamaIndex's LlamaCloud is a cloud-based service that allows you to upload,\nparse, and index document. LlamaParse is a tool offered by LlamaCloud\nto parse for complex PDFs with embedded objects ie PDF Tables and figures.\n\nAt time of writing, you can parse 1000 pdfs/day with LlamaCloud's free plan\nby signing up at [https://cloud.llamaindex.ai/](https://cloud.llamaindex.ai/)."
 },
 "typeVersion": 1
 },
@@ -129,7 +127,7 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "Sf5Gfl9NiFTNXFWb",
+"id": null,
 "name": "Gmail account"
 }
 },
@@ -309,7 +307,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "XHvC7jIRR8A2TlUl",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -340,8 +338,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "pZ4YmwFIkyGnbUC7",
-"name": "LlamaIndex API"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -354,7 +352,6 @@
 2120,
 560
 ],
-"webhookId": "17a96ed6-b5ff-47bb-a8a2-39c1eb40185a",
 "parameters": {
 "amount": 1
 },
@@ -564,14 +561,14 @@
 ],
 "parameters": {
 "labelIds": [
-"Label_5511644430826409825"
+"REPLACE_ME_GMAIL_LABEL_ID"
 ],
 "messageId": "={{ $('Receiving Invoices').item.json.id }}",
 "operation": "addLabels"
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "Sf5Gfl9NiFTNXFWb",
+"id": null,
 "name": "Gmail account"
 }
 },
@@ -597,8 +594,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "pZ4YmwFIkyGnbUC7",
-"name": "LlamaIndex API"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -705,7 +702,7 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "Sf5Gfl9NiFTNXFWb",
+"id": null,
 "name": "Gmail account"
 }
 },
@@ -986,5 +983,6 @@ null,
 ]
 ]
 }
-}
+},
+"active": false
 }

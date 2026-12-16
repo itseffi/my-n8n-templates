@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "cb484ba7b742928a2048bf8829668bed5b5ad9787579adea888f05980292a4a7"
-},
+"name": "Reddit AI digest",
 "nodes": [
 {
 "id": "d9bae984-2ce7-4f6b-ab53-527ac9dfea3d",
@@ -442,5 +440,6 @@ null,
 ]
 ]
 }
-}
+},
+"active": false
 }

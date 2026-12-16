@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "26ba763460b97c249b82942b23b6384876dfeb9327513332e743c5f6219c2b8e"
-},
+"name": "Breakdown Documents into Study Notes using Templating MistralAI and Qdrant",
 "nodes": [
 {
 "id": "a3af309b-d24c-42fe-8bcd-f330927c7a3c",
@@ -79,7 +77,7 @@
 },
 "credentials": {
 "mistralCloudApi": {
-"id": "EIl2QxhXAS9Hkg37",
+"id": null,
 "name": "Mistral Cloud account"
 }
 },
@@ -99,7 +97,7 @@
 },
 "credentials": {
 "mistralCloudApi": {
-"id": "EIl2QxhXAS9Hkg37",
+"id": null,
 "name": "Mistral Cloud account"
 }
 },
@@ -119,7 +117,7 @@
 },
 "credentials": {
 "mistralCloudApi": {
-"id": "EIl2QxhXAS9Hkg37",
+"id": null,
 "name": "Mistral Cloud account"
 }
 },
@@ -276,7 +274,7 @@
 },
 "credentials": {
 "mistralCloudApi": {
-"id": "EIl2QxhXAS9Hkg37",
+"id": null,
 "name": "Mistral Cloud account"
 }
 },
@@ -294,14 +292,14 @@
 "qdrantCollection": {
 "__rl": true,
 "mode": "list",
-"value": "storynotes",
-"cachedResultName": "storynotes"
+"value": "REPLACE_ME_QDRANT_COLLECTION",
+"cachedResultName": "REPLACE_ME_QDRANT_COLLECTION"
 }
 },
 "credentials": {
 "qdrantApi": {
-"id": "NyinAS3Pgfik66w5",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 1
@@ -319,7 +317,7 @@
 },
 "credentials": {
 "mistralCloudApi": {
-"id": "EIl2QxhXAS9Hkg37",
+"id": null,
 "name": "Mistral Cloud account"
 }
 },
@@ -373,7 +371,7 @@
 },
 "credentials": {
 "mistralCloudApi": {
-"id": "EIl2QxhXAS9Hkg37",
+"id": null,
 "name": "Mistral Cloud account"
 }
 },
@@ -401,7 +399,6 @@
 3880,
 1060
 ],
-"webhookId": "ec58ab18-03c5-4b58-bc2e-24415a236c72",
 "parameters": {},
 "typeVersion": 1.1
 },
@@ -789,14 +786,14 @@
 "qdrantCollection": {
 "__rl": true,
 "mode": "list",
-"value": "storynotes",
-"cachedResultName": "storynotes"
+"value": "REPLACE_ME_QDRANT_COLLECTION",
+"cachedResultName": "REPLACE_ME_QDRANT_COLLECTION"
 }
 },
 "credentials": {
 "qdrantApi": {
-"id": "NyinAS3Pgfik66w5",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 1
@@ -1256,5 +1253,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

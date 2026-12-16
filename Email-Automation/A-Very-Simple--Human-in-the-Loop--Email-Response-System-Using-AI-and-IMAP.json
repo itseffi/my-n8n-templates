@@ -1,11 +1,5 @@
 {
-"id": "Nvn78tMRNnKji7Fg",
-"meta": {
-"instanceId": "a4bfc93e975ca233ac45ed7c9227d84cf5a2329310525917adaf3312e10d5462",
-"templateCredsSetupCompleted": true
-},
 "name": "Very simple Human in the loop system email with AI e IMAP",
-"tags": [],
 "nodes": [
 {
 "id": "271bb16f-9b62-41d9-ab76-114cd7ba915a",
@@ -20,7 +14,7 @@
 },
 "credentials": {
 "imap": {
-"id": "k31W9oGddl9pMDy4",
+"id": null,
 "name": "IMAP account"
 }
 },
@@ -48,7 +42,6 @@
 920,
 1320
 ],
-"webhookId": "a79ae1b4-648c-4cb4-b6cd-04ea3c1d9314",
 "parameters": {
 "html": "={{ $('Set Email text').item.json.email }}",
 "options": {},
@@ -58,7 +51,7 @@
 },
 "credentials": {
 "smtp": {
-"id": "hRjP3XbDiIQqvi7x",
+"id": null,
 "name": "SMTP account"
 }
 },
@@ -123,8 +116,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "CDX6QM4gLYanh0P4",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.2
@@ -195,7 +188,6 @@
 380,
 1340
 ],
-"webhookId": "4f9f06e7-9b2b-4896-9b51-245972341d12",
 "parameters": {
 "message": "=<h3>MESSAGE</h3>\n{{ $('Email Trigger (IMAP)').item.json.textHtml }}\n\n<h3>AI RESPONSE</h3>\n{{ $json.email }}",
 "options": {},
@@ -206,7 +198,7 @@
 },
 "credentials": {
 "smtp": {
-"id": "hRjP3XbDiIQqvi7x",
+"id": null,
 "name": "SMTP account"
 }
 },
@@ -231,8 +223,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "97Cz4cqyiy1RdcQL",
-"name": "DeepSeek"
+"id": null,
+"name": "OpenAI account 2"
 }
 },
 "typeVersion": 1.2
@@ -330,7 +322,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "47e79286-00f4-48e8-a0d1-e0f56d9ba0d5",
 "connections": {
 "OpenAI": {
 "ai_languageModel": [

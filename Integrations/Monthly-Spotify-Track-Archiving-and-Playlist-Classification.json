@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "8e95de061dd3893a50b8b4c150c8084a7848fb1df63f53533941b7c91a8ab996"
-},
+"name": "Monthly Spotify Track Archiving and Playlist Classification",
 "nodes": [
 {
 "id": "6325369f-5881-4e4e-b71b-510a64b236ef",
@@ -56,7 +54,7 @@
 },
 "credentials": {
 "spotifyOAuth2Api": {
-"id": "S9iODAILG9yn19ta",
+"id": null,
 "name": "Spotify account"
 }
 },
@@ -92,7 +90,7 @@
 },
 "credentials": {
 "anthropicApi": {
-"id": "SsGpCc91NlFBaH2I",
+"id": null,
 "name": "Anthropic account"
 }
 },
@@ -112,7 +110,7 @@
 },
 "credentials": {
 "spotifyOAuth2Api": {
-"id": "S9iODAILG9yn19ta",
+"id": null,
 "name": "Spotify account"
 }
 },
@@ -132,7 +130,7 @@
 },
 "credentials": {
 "spotifyOAuth2Api": {
-"id": "S9iODAILG9yn19ta",
+"id": null,
 "name": "Spotify account"
 }
 },
@@ -323,7 +321,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "8UJ5YBcPU0IOkjEd",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -438,7 +436,7 @@
 },
 "credentials": {
 "spotifyOAuth2Api": {
-"id": "S9iODAILG9yn19ta",
+"id": null,
 "name": "Spotify account"
 }
 },
@@ -539,7 +537,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "8UJ5YBcPU0IOkjEd",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -829,7 +827,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "8UJ5YBcPU0IOkjEd",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -899,7 +897,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "8UJ5YBcPU0IOkjEd",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -1365,5 +1363,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

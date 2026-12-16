@@ -1,10 +1,5 @@
 {
-"id": "nJwkSOrJIFvutw1n",
-"meta": {
-"instanceId": "08daa2aa5b6032ff63690600b74f68f5b0f34a3b100102e019b35c4419168977"
-},
 "name": "Flux Dev Image Generation Fal.ai",
-"tags": [],
 "nodes": [
 {
 "id": "00f3a7d9-9931-40a4-8eb5-5b9086d6995c",
@@ -26,8 +21,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "lNxvZHlUafPAHBYN",
-"name": "Fal Flux Header Auth account"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -48,8 +43,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "lNxvZHlUafPAHBYN",
-"name": "Fal Flux Header Auth account"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -93,7 +88,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "CFiX9XTXGg4hGaGV",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -133,7 +128,6 @@
 640,
 0
 ],
-"webhookId": "61a8626c-e281-4d4b-abb0-b9d87d1b4e7c",
 "parameters": {
 "amount": 3
 },
@@ -155,8 +149,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "lNxvZHlUafPAHBYN",
-"name": "Fal Flux Header Auth account"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -278,7 +272,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "82877b10-5bbc-4c59-828b-4abc3ad53a5f",
 "connections": {
 "Fal Flux": {
 "main": [

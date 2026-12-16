@@ -1,11 +1,5 @@
 {
-"id": "BMI5WkmyU8nZqfII",
-"meta": {
-"instanceId": "e03b0f22ca12c92061d789d5980a9bc31d9d7e7dd7513ac93c09ac5a0d147623",
-"templateCredsSetupCompleted": true
-},
 "name": "modelo do chatbot",
-"tags": [],
 "nodes": [
 {
 "id": "c6e454af-70a1-4c65-8450-8159f7fc738b",
@@ -123,14 +117,14 @@
 "assistantId": {
 "__rl": true,
 "mode": "list",
-"value": "asst_numdCoMZPQ6GwfiJg5drg9hr",
-"cachedResultName": "Chat IA - Testes - Dezembro - APIS"
+"value": "REPLACE_ME_OPENAI_ASSISTANT_ID",
+"cachedResultName": "REPLACE_ME_OPENAI_ASSISTANT_ID"
 }
 },
 "credentials": {
 "openAiApi": {
-"id": "FW1FWHcMcwemQ1kZ",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.4
@@ -143,7 +137,6 @@
 -20,
 560
 ],
-"webhookId": "1f83e8ac-d465-454a-8327-cef7f0149cb1",
 "parameters": {
 "public": true,
 "options": {},
@@ -167,7 +160,7 @@
 },
 "credentials": {
 "postgres": {
-"id": "M1cYa0bOSX1nfczy",
+"id": null,
 "name": "Postgres account"
 }
 },
@@ -189,7 +182,7 @@
 },
 "credentials": {
 "postgres": {
-"id": "M1cYa0bOSX1nfczy",
+"id": null,
 "name": "Postgres account"
 }
 },
@@ -214,8 +207,8 @@
 },
 "credentials": {
 "mySql": {
-"id": "lkGJt8aNB0azyaGy",
-"name": "MySQL account 2"
+"id": null,
+"name": "MySQL account"
 }
 },
 "typeVersion": 2.4
@@ -229,7 +222,7 @@
 600
 ],
 "parameters": {
-"url": "https://quotation.joov.com.br/widget/info?modalidade={modalidade}&estado=SP&cidade={city}&operadora={operadora}",
+"url": "REPLACE_ME_KNOWLEDGE_BASE_URL/widget/info?modalidade={modalidade}&estado=SP&cidade={city}&operadora={operadora}",
 "toolDescription": "Here you will find the knowlegde base of my shop and bla bla bla Use this when they ask for price, whatever i want."
 },
 "typeVersion": 1.1
@@ -243,12 +236,12 @@
 600
 ],
 "parameters": {
-"url": "https://integracao-sed-alb-323570099.us-east-1.elb.amazonaws.com/findByNameAndBirthDate",
+"url": "REPLACE_ME_EXTERNAL_API_URL",
 "method": "POST",
 "jsonBody": "={\n \"name\": \"{{json.name}}\",\n \"birthdate\": \"{{json.birthdate }}\"\n}",
 "sendBody": true,
 "specifyBody": "json",
-"toolDescription": "Pegue o nome completo em camel case, exemplo: Fernanda Melo, e a data de nacimento nesse formato: 1990-03-28"
+"toolDescription": "Pegue o nome completo em camel case, exemplo: Nome Sobrenome, e a data de nacimento nesse formato: 1990-03-28"
 },
 "typeVersion": 1.1
 },
@@ -284,14 +277,14 @@
 "assistantId": {
 "__rl": true,
 "mode": "list",
-"value": "asst_x2qfc7EuoPv7XGOL84ClEZ3L",
-"cachedResultName": "PINE"
+"value": "REPLACE_ME_OPENAI_ASSISTANT_ID_2",
+"cachedResultName": "REPLACE_ME_OPENAI_ASSISTANT_ID_2"
 }
 },
 "credentials": {
 "openAiApi": {
-"id": "FW1FWHcMcwemQ1kZ",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.4
@@ -302,7 +295,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "d1dc3988-6677-47c9-b91a-6875c7b6151d",
 "connections": {
 "If": {
 "main": [

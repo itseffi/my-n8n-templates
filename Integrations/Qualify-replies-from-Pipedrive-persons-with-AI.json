@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "0bd9e607aabfd58640f9f5a370e768a7755e93315179f5bcc6d1f8f114b3567a"
-},
+"name": "Qualify replies from Pipedrive persons with AI",
 "nodes": [
 {
 "id": "97b36168-7fa8-4a97-a6cc-c42496918c4c",
@@ -22,7 +20,7 @@
 },
 "credentials": {
 "pipedriveApi": {
-"id": "MdJQDtRDHnpwuVYP",
+"id": null,
 "name": "Pipedrive account"
 }
 },
@@ -64,7 +62,7 @@
 },
 "credentials": {
 "pipedriveApi": {
-"id": "MdJQDtRDHnpwuVYP",
+"id": null,
 "name": "Pipedrive account"
 }
 },
@@ -92,8 +90,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "qPBzqgpCRxncJ90K",
-"name": "OpenAi account 2"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -133,7 +131,7 @@
 },
 "credentials": {
 "pipedriveApi": {
-"id": "MdJQDtRDHnpwuVYP",
+"id": null,
 "name": "Pipedrive account"
 }
 },
@@ -338,5 +336,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

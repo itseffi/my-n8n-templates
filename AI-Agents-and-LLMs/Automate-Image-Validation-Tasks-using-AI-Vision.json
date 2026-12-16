@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "408f9fb9940c3cb18ffdef0e0150fe342d6e655c3a9fac21f0f644e8bedabcd9"
-},
+"name": "Automate Image Validation Tasks using AI Vision",
 "nodes": [
 {
 "id": "6c78b4c7-993b-410d-93e7-e11b3052e53b",
@@ -84,7 +82,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "yOwz41gMQclOadgu",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -194,8 +192,8 @@
 },
 "credentials": {
 "googlePalmApi": {
-"id": "dSxo6ns5wn658r8N",
-"name": "Google Gemini(PaLM) Api account"
+"id": null,
+"name": "Google Gemini account"
 }
 },
 "typeVersion": 1
@@ -280,5 +278,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

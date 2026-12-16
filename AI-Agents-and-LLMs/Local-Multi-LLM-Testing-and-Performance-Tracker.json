@@ -1,24 +1,5 @@
 {
-"id": "WulUYgcXvako9hBy",
-"meta": {
-"instanceId": "d6b86682c7e02b79169c1a61ad0484dcda5bc8b0ea70f1a95dac239c2abfd057",
-"templateCredsSetupCompleted": true
-},
 "name": "Testing Mulitple Local LLM with LM Studio",
-"tags": [
-{
-"id": "RkTiZTdbLvr6uzSg",
-"name": "Training",
-"createdAt": "2024-06-18T16:09:35.806Z",
-"updatedAt": "2024-06-18T16:09:35.806Z"
-},
-{
-"id": "W3xdiSeIujD7XgBA",
-"name": "Template",
-"createdAt": "2024-06-18T22:15:34.874Z",
-"updatedAt": "2024-06-18T22:15:34.874Z"
-}
-],
 "nodes": [
 {
 "id": "08c457ef-5c1f-46d8-a53e-f492b11c83f9",
@@ -46,7 +27,7 @@
 180
 ],
 "parameters": {
-"url": "http://192.168.1.179:1234/v1/models",
+"url": "REPLACE_ME_LM_STUDIO_BASE_URL/v1/models",
 "options": {
 "timeout": 10000,
 "allowUnauthorizedCerts": false
@@ -65,7 +46,7 @@
 "parameters": {
 "width": 377.6129032258063,
 "height": 264.22580645161304,
-"content": "## ⚙️ 2. Update Local IP\nUpdate the **'Base URL'** `http://192.168.1.1:1234/v1/models` in the workflow to match the IP of your LM Studio server. (Running LM Server)[https://lmstudio.ai/docs/basics/server]\n\nThis node will query the LM Studio server to retrieve a list of all loaded model IDs at the time of the query. If you change or add models to LM Studio, you’ll need to rerun this node to get an updated list of active LLMs.\n"
+"content": "## ⚙️ 2. Update Local IP\nUpdate the **'Base URL'** `REPLACE_ME_LM_STUDIO_BASE_URL/v1/models` in the workflow to match the IP of your LM Studio server. (Running LM Server)[https://lmstudio.ai/docs/basics/server]\n\nThis node will query the LM Studio server to retrieve a list of all loaded model IDs at the time of the query. If you change or add models to LM Studio, you’ll need to rerun this node to get an updated list of active LLMs.\n"
 },
 "typeVersion": 1
 },
@@ -77,7 +58,6 @@
 -300,
 180
 ],
-"webhookId": "39c3c6d5-ea06-4faa-b0e3-4e77a05b0297",
 "parameters": {
 "options": {}
 },
@@ -187,7 +167,7 @@
 "model": "={{ $node['Extract Model IDsto Run Separately'].json.id }}",
 "options": {
 "topP": 1,
-"baseURL": "http://192.168.1.179:1234/v1",
+"baseURL": "REPLACE_ME_LM_STUDIO_BASE_URL/v1",
 "timeout": 250000,
 "temperature": 1,
 "presencePenalty": 0
@@ -195,8 +175,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "LBE5CXY4yeWrZCsy",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -363,7 +343,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "DMnEU30APvssJZwc",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -549,7 +529,6 @@
 "executionOrder": "v1",
 "saveManualExecutions": true
 },
-"versionId": "a80bee71-8e21-40ff-8803-42d38f316bfb",
 "connections": {
 "Get Models": {
 "main": [

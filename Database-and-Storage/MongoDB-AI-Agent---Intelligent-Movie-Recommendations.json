@@ -1,11 +1,5 @@
 {
-"id": "22PddLUgcjSJbT1w",
-"meta": {
-"instanceId": "fa7d5e2425ec76075df7100dbafffed91cc6f71f12fe92614bf78af63c54a61d",
-"templateCredsSetupCompleted": true
-},
 "name": "MongoDB Agent",
-"tags": [],
 "nodes": [
 {
 "id": "d8c07efe-eca0-48cb-80e6-ea8117073c5f",
@@ -20,8 +14,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "TreGPMKr9hrtCvVp",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -43,7 +37,7 @@
 },
 "credentials": {
 "mongoDb": {
-"id": "8xGgiXzf2o0L4a0y",
+"id": null,
 "name": "MongoDB account"
 }
 },
@@ -70,7 +64,6 @@
 1160,
 400
 ],
-"webhookId": "0730df2d-2f90-45e0-83dc-609668260fda",
 "parameters": {
 "mode": "webhook",
 "public": true,
@@ -93,8 +86,8 @@
 "workflowId": {
 "__rl": true,
 "mode": "list",
-"value": "6QuKnOrpusQVu66Q",
-"cachedResultName": "insertMongoDB"
+"value": "REPLACE_ME_SUBWORKFLOW_ID",
+"cachedResultName": "REPLACE_ME_SUBWORKFLOW_ID"
 },
 "description": "=Use this tool only to add favorites with the structure of {\"title\" : \"recieved title\" }"
 },
@@ -144,12 +137,11 @@
 "typeVersion": 1
 }
 ],
-"active": true,
+"active": false,
 "pinData": {},
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "879aab24-6346-435f-8fd4-3fca856ba64c",
 "connections": {
 "insertFavorite": {
 "ai_tool": [

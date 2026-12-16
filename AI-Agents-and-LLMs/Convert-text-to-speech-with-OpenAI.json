@@ -1,10 +1,5 @@
 {
-"id": "6Yzmlp5xF6oHo1VW",
-"meta": {
-"instanceId": "173f55e6572798fa42ea9c5c92623a3c3308080d3fcd2bd784d26d855b1ce820"
-},
 "name": "Text to Speech (OpenAI)",
-"tags": [],
 "nodes": [
 {
 "id": "938fedbd-e34c-40af-af2f-b9c669e1a6e9",
@@ -45,7 +40,7 @@
 "method": "POST",
 "options": {},
 "sendBody": true,
-"sendHeaders": true,
+"sendHeaders": false,
 "authentication": "predefinedCredentialType",
 "bodyParameters": {
 "parameters": [
@@ -63,20 +58,12 @@
 }
 ]
 },
-"headerParameters": {
-"parameters": [
-{
-"name": "Authorization",
-"value": "Bearer $OPENAI_API_KEY"
-}
-]
-},
 "nodeCredentialType": "openAiApi"
 },
 "credentials": {
 "openAiApi": {
-"id": "VokTSv2Eg5m5aDg7",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 4.1
@@ -164,7 +151,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "19d67805-e208-4f0e-af44-c304e66e8ce8",
 "connections": {
 "Set input text and TTS voice": {
 "main": [

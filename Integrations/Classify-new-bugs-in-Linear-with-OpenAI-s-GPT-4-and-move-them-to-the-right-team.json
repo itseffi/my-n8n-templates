@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "cb484ba7b742928a2048bf8829668bed5b5ad9787579adea888f05980292a4a7"
-},
+"name": "Classify new bugs in Linear with OpenAI s GPT 4 and move them to the right team",
 "nodes": [
 {
 "id": "8920dc6e-b2fb-4446-8cb3-f3f6d626dcb3",
@@ -11,9 +9,8 @@
 420,
 360
 ],
-"webhookId": "a02faf62-684f-44bb-809f-e962c9ede70d",
 "parameters": {
-"teamId": "7a330c36-4b39-4bf1-922e-b4ceeb91850a",
+"teamId": "REPLACE_ME_TEAM_ID",
 "resources": [
 "issue"
 ],
@@ -21,8 +18,8 @@
 },
 "credentials": {
 "linearOAuth2Api": {
-"id": "02MqKUMdPxr9t3mX",
-"name": "Linear Credentials"
+"id": null,
+"name": "Linear account"
 }
 },
 "typeVersion": 1
@@ -110,8 +107,8 @@
 },
 "credentials": {
 "linearApi": {
-"id": "oYIZvhmcNt5JWTCP",
-"name": "Linear API Key"
+"id": null,
+"name": "Linear account 2"
 }
 },
 "typeVersion": 1
@@ -142,8 +139,8 @@
 },
 "credentials": {
 "linearOAuth2Api": {
-"id": "02MqKUMdPxr9t3mX",
-"name": "Linear Credentials"
+"id": null,
+"name": "Linear account"
 }
 },
 "typeVersion": 3
@@ -193,7 +190,7 @@
 "id": "d672cb59-72be-4fc8-9327-2623795f225d",
 "name": "slackChannel",
 "type": "string",
-"value": "#yourChannelName"
+"value": "REPLACE_ME_SLACK_CHANNEL_NAME"
 }
 ]
 }
@@ -268,8 +265,8 @@
 },
 "credentials": {
 "slackApi": {
-"id": "376",
-"name": "Idea Bot"
+"id": null,
+"name": "Slack account"
 }
 },
 "typeVersion": 2.1
@@ -333,105 +330,14 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "VQtv7frm7eLiEDnd",
-"name": "OpenAi account 7"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
 }
 ],
-"pinData": {
-"Linear Trigger": [
-{
-"url": "REPLACE_ME_SAMPLE_ISSUE_URL",
-"data": {
-"id": "94a4b770-3c80-4099-9376-ffe951f633db",
-"url": "REPLACE_ME_SAMPLE_ISSUE_URL",
-"team": {
-"id": "7a330c36-4b39-4bf1-922e-b4ceeb91850a",
-"key": "N8N",
-"name": "Engineering"
-},
-"state": {
-"id": "6b9a8eec-82dc-453a-878b-50f4c98d3e53",
-"name": "Triage",
-"type": "triage",
-"color": "#FC7840"
-},
-"title": "cannot scroll the canvas after duplicating or pausing a note",
-"labels": [
-{
-"id": "f2b6e3e9-b42d-4106-821c-6a08dcb489a9",
-"name": "type/bug",
-"color": "#eb5757"
-}
-],
-"number": 6945,
-"teamId": "7a330c36-4b39-4bf1-922e-b4ceeb91850a",
-"cycleId": null,
-"dueDate": null,
-"stateId": "6b9a8eec-82dc-453a-878b-50f4c98d3e53",
-"trashed": null,
-"botActor": {
-"name": "Unknown",
-"type": "apiKey"
-},
-"estimate": null,
-"labelIds": [
-"f2b6e3e9-b42d-4106-821c-6a08dcb489a9"
-],
-"parentId": null,
-"priority": 0,
-"createdAt": "2023-09-12T12:51:41.696Z",
-"creatorId": "49ae7598-ae5d-42e6-8a03-9f6038a0d37a",
-"projectId": null,
-"sortOrder": -154747,
-"startedAt": null,
-"triagedAt": null,
-"updatedAt": "2024-02-29T16:00:27.794Z",
-"archivedAt": null,
-"assigneeId": null,
-"boardOrder": 0,
-"canceledAt": null,
-"identifier": "N8N-6945",
-"completedAt": null,
-"description": "## Description\n\nAfter using the canvas for a while I always had issues where the scrolling would stop working. I finally found a way to reproduce the issue reliably.\n\n## Expected\n\nI would like to always be able to scroll the canvas using CMD + click\n\n## Actual\n\nSometimes when using the app the scrolling stops working and you have to refresh to get it back to work.\n\n## Steps or workflow to reproduce (with screenshots/recordings)\n\n**n8n version:** \\[Deployment type\\] \\[version\\]\n\n1. Add any nodes to the canvas\n2. Click either the Duplicate or Pause buttons that appear when hovering over a node\n3. Try scrolling using CMD/CTRL + Click. Scrolling should no longer work while it should still work\n\nCreated by REPLACE_ME_REPORTER_NAME",
-"snoozedById": null,
-"autoClosedAt": null,
-"slaStartedAt": null,
-"priorityLabel": "No priority",
-"slaBreachesAt": null,
-"subscriberIds": [
-"49ae7598-ae5d-42e6-8a03-9f6038a0d37a"
-],
-"autoArchivedAt": null,
-"snoozedUntilAt": null,
-"descriptionData": "{\"type\":\"doc\",\"content\":[{\"type\":\"heading\",\"attrs\":{\"level\":2,\"id\":\"d836020f-77f5-4ae0-9d6e-a69bd4567656\"},\"content\":[{\"type\":\"text\",\"text\":\"Description\"}]},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"After using the canvas for a while I always had issues where the scrolling would stop working. I finally found a way to reproduce the issue reliably.\"}]},{\"type\":\"heading\",\"attrs\":{\"level\":2,\"id\":\"4125614d-17b0-4530-bfc0-384d43bf80f9\"},\"content\":[{\"type\":\"text\",\"text\":\"Expected\"}]},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"I would like to always be able to scroll the canvas using CMD + click\"}]},{\"type\":\"heading\",\"attrs\":{\"level\":2,\"id\":\"3e8caaae-c152-46c1-a604-f0f9c75fb8c9\"},\"content\":[{\"type\":\"text\",\"text\":\"Actual\"}]},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"Sometimes when using the app the scrolling stops working and you have to refresh to get it back to work.\"}]},{\"type\":\"heading\",\"attrs\":{\"level\":2,\"id\":\"73e4d549-a030-4b0c-b7d8-bcfa69d1b832\"},\"content\":[{\"type\":\"text\",\"text\":\"Steps or workflow to reproduce (with screenshots/recordings)\"}]},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"n8n version:\",\"marks\":[{\"type\":\"strong\",\"attrs\":{}}]},{\"type\":\"text\",\"text\":\" [Deployment type] [version]\"}]},{\"type\":\"ordered_list\",\"attrs\":{\"order\":1},\"content\":[{\"type\":\"list_item\",\"content\":[{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"Add any nodes to the canvas\"}]}]},{\"type\":\"list_item\",\"content\":[{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"Click either the Duplicate or Pause buttons that appear when hovering over a node\"}]}]},{\"type\":\"list_item\",\"content\":[{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"Try scrolling using CMD/CTRL + Click. Scrolling should no longer work while it should still work\"}]}]}]},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"Created by REPLACE_ME_REPORTER_NAME\"}]}]}",
-"startedTriageAt": "2023-09-12T12:51:41.825Z",
-"subIssueSortOrder": null,
-"projectMilestoneId": null,
-"previousIdentifiers": [],
-"externalUserCreatorId": null,
-"lastAppliedTemplateId": null
-},
-"type": "Issue",
-"actor": {
-"id": "49ae7598-ae5d-42e6-8a03-9f6038a0d37a",
-"name": "Linear User"
-},
-"action": "update",
-"createdAt": "2024-02-29T16:00:27.794Z",
-"webhookId": "2120ca07-c896-413a-ab8d-a270e14c1d9e",
-"updatedFrom": {
-"updatedAt": "2024-02-29T16:00:27.794Z",
-"description": "## Description\n\nAfter using the canvas for a while I always had issues where the scrolling would stop working. I finally found a way to reproduce the issue reliably.\n\n## Expected\n\nI would like to always be able to scroll the canvas using CMD + click\n\n## Actual\n\nSometimes when using the app the scrolling stops working and you have to refresh to get it back to work.\n\n## Steps or workflow to reproduce (with screenshots/recordings)\n\n**n8n version:** \\[Deployment type\\] \\[version\\]\n\n1. Add any nodes to the canvas\n2. Click either the Duplicate or Pause buttons that appear when hovering over a node\n3. Try scrolling using CMD/CTRL + Click. Scrolling should no longer work while it should still work\n\nCreated by: REPLACE_ME_REPORTER_NAME",
-"descriptionData": "{\"type\":\"doc\",\"content\":[{\"type\":\"heading\",\"attrs\":{\"id\":\"d836020f-77f5-4ae0-9d6e-a69bd4567656\",\"level\":2},\"content\":[{\"text\":\"Description\",\"type\":\"text\"}]},{\"type\":\"paragraph\",\"content\":[{\"text\":\"After using the canvas for a while I always had issues where the scrolling would stop working. I finally found a way to reproduce the issue reliably.\",\"type\":\"text\"}]},{\"type\":\"heading\",\"attrs\":{\"id\":\"4125614d-17b0-4530-bfc0-384d43bf80f9\",\"level\":2},\"content\":[{\"text\":\"Expected\",\"type\":\"text\"}]},{\"type\":\"paragraph\",\"content\":[{\"text\":\"I would like to always be able to scroll the canvas using CMD + click\",\"type\":\"text\"}]},{\"type\":\"heading\",\"attrs\":{\"id\":\"3e8caaae-c152-46c1-a604-f0f9c75fb8c9\",\"level\":2},\"content\":[{\"text\":\"Actual\",\"type\":\"text\"}]},{\"type\":\"paragraph\",\"content\":[{\"text\":\"Sometimes when using the app the scrolling stops working and you have to refresh to get it back to work.\",\"type\":\"text\"}]},{\"type\":\"heading\",\"attrs\":{\"id\":\"73e4d549-a030-4b0c-b7d8-bcfa69d1b832\",\"level\":2},\"content\":[{\"text\":\"Steps or workflow to reproduce (with screenshots/recordings)\",\"type\":\"text\"}]},{\"type\":\"paragraph\",\"content\":[{\"text\":\"n8n version:\",\"type\":\"text\",\"marks\":[{\"type\":\"strong\",\"attrs\":{}}]},{\"text\":\" [Deployment type] [version]\",\"type\":\"text\"}]},{\"type\":\"ordered_list\",\"attrs\":{\"order\":1},\"content\":[{\"type\":\"list_item\",\"content\":[{\"type\":\"paragraph\",\"content\":[{\"text\":\"Add any nodes to the canvas\",\"type\":\"text\"}]}]},{\"type\":\"list_item\",\"content\":[{\"type\":\"paragraph\",\"content\":[{\"text\":\"Click either the Duplicate or Pause buttons that appear when hovering over a node\",\"type\":\"text\"}]}]},{\"type\":\"list_item\",\"content\":[{\"type\":\"paragraph\",\"content\":[{\"text\":\"Try scrolling using CMD/CTRL + Click. Scrolling should no longer work while it should still work\",\"type\":\"text\"}]}]}]},{\"type\":\"paragraph\",\"content\":[{\"text\":\"Created by: REPLACE_ME_REPORTER_NAME\",\"type\":\"text\"}]}]}"
-},
-"organizationId": "1c35bbc6-9cd4-427e-8bc5-e5d370a9869f",
-"webhookTimestamp": 1709222430026
-}
-]
-},
+"pinData": {},
 "connections": {
 "OpenAI": {
 "main": [
@@ -533,5 +439,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

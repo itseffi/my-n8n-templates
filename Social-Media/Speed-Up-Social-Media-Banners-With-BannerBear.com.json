@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "26ba763460b97c249b82942b23b6384876dfeb9327513332e743c5f6219c2b8e"
-},
+"name": "Speed Up Social Media Banners With BannerBear.com",
 "nodes": [
 {
 "id": "81ea4c6a-d603-4688-8b72-d9c79faf7adf",
@@ -11,9 +9,8 @@
 1272,
 455
 ],
-"webhookId": "d280e773-3bd8-44ce-a147-8b404251fce9",
 "parameters": {
-"path": "d280e773-3bd8-44ce-a147-8b404251fce9",
+"path": "REPLACE_ME_FORM_PATH",
 "options": {},
 "formTitle": "BannerBear Clone",
 "formFields": {
@@ -67,7 +64,7 @@
 480
 ],
 "parameters": {
-"url": "https://api.cloudinary.com/v1_1/daglih2g8/image/upload",
+"url": "https://api.cloudinary.com/v1_1/REPLACE_ME_CLOUDINARY_CLOUD_NAME/image/upload",
 "method": "POST",
 "options": {},
 "sendBody": true,
@@ -88,15 +85,15 @@
 "parameters": [
 {
 "name": "upload_preset",
-"value": "n8n-workflows-preset"
+"value": "REPLACE_ME_CLOUDINARY_UPLOAD_PRESET"
 }
 ]
 }
 },
 "credentials": {
 "httpQueryAuth": {
-"id": "sT9jeKzZiLJ3bVPz",
-"name": "Cloudinary API"
+"id": null,
+"name": "Query auth account"
 }
 },
 "typeVersion": 4.2
@@ -139,7 +136,7 @@
 },
 "credentials": {
 "bannerbearApi": {
-"id": "jXg71GVWN3F4PvI8",
+"id": null,
 "name": "Bannerbear account"
 }
 },
@@ -161,7 +158,7 @@
 "id": "8c526649-b8a8-4b9f-a805-41de053bb642",
 "name": "template_id",
 "type": "string",
-"value": "={{ {\n'AI Meetup Template': 'lzw71BD6VNLgD0eYkn',\n'n8n Meetup Template': 'n1MJGd52o696D7LaPV'\n}[$json.Template] ?? '' }}"
+"value": "={{ {\n'AI Meetup Template': 'REPLACE_ME_BANNER_TEMPLATE_ID',\n'n8n Meetup Template': 'REPLACE_ME_BANNER_TEMPLATE_ID_2'\n}[$json.Template] ?? '' }}"
 },
 {
 "id": "f5a3c285-719b-4a12-a669-47a63a880ac4",
@@ -379,7 +376,7 @@
 },
 "credentials": {
 "discordBotApi": {
-"id": "YUwD52E3oHsSUWdW",
+"id": null,
 "name": "Discord Bot account"
 }
 },
@@ -403,8 +400,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.3
@@ -478,5 +475,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

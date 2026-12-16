@@ -1,10 +1,5 @@
 {
-"id": "xM8Z5vZVNTNjCySL",
-"meta": {
-"instanceId": "b8ef33547995f2a520f12118ac1f7819ea58faa7a1096148cac519fa08be8e99"
-},
 "name": "News Extraction",
-"tags": [],
 "nodes": [
 {
 "id": "97711d12-20de-40aa-b994-d2b10f20a5e5",
@@ -55,8 +50,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "0Vdk5RlVe7AoUdAM",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -83,8 +78,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "0Vdk5RlVe7AoUdAM",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -563,7 +558,7 @@
 560
 ],
 "parameters": {
-"table": "mhbalmu9aaqcun6",
+"table": "REPLACE_ME_NOCODB_TABLE_ID",
 "fieldsUi": {
 "fieldValues": [
 {
@@ -593,13 +588,13 @@
 ]
 },
 "operation": "create",
-"projectId": "prqu4e8bjj4bv1j",
+"projectId": "REPLACE_ME_PROJECT_ID",
 "authentication": "nocoDbApiToken"
 },
 "credentials": {
 "nocoDbApiToken": {
-"id": "gjNns0VJMS3P2RQ3",
-"name": "NocoDB Token account"
+"id": null,
+"name": "NocoDB account"
 }
 },
 "typeVersion": 2
@@ -672,7 +667,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "ff89d802-3bcf-4b34-9cd9-776b1f3b5eab",
 "connections": {
 "Merge": {
 "main": [

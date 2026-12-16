@@ -1,4 +1,5 @@
 {
+"name": "Learn Anything from HN Get Top Resource Recommendations from Hacker News",
 "nodes": [
 {
 "id": "41183066-0045-4a75-ba23-42f4efcfeccc",
@@ -14,8 +15,8 @@
 },
 "credentials": {
 "googlePalmApi": {
-"id": "Hx1fn2jrUvojSKye",
-"name": "Google Gemini(PaLM) Api account"
+"id": null,
+"name": "Google Gemini account"
 }
 },
 "typeVersion": 1
@@ -110,7 +111,6 @@
 -340,
 560
 ],
-"webhookId": "4524d82f-86a6-4fab-ba09-1d24001e15f3",
 "parameters": {
 "options": {
 "path": "learn",
@@ -131,7 +131,7 @@
 {
 "fieldType": "email",
 "fieldLabel": "What's your email ?",
-"placeholder": "john.doe@example.com",
+"placeholder": "contact@example.invalid",
 "requiredField": true
 }
 ]
@@ -157,7 +157,7 @@
 },
 "credentials": {
 "smtp": {
-"id": "knhWxmnfY16ZQwBm",
+"id": null,
 "name": "SMTP account"
 }
 },
@@ -291,5 +291,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

@@ -1,17 +1,5 @@
 {
-"id": "pPtCy6qPfEv1qNRn",
-"meta": {
-"instanceId": "205b3bc06c96f2dc835b4f00e1cbf9a937a74eeb3b47c99d0c30b0586dbf85aa"
-},
 "name": "[1/3 - anomaly detection] [1/2 - KNN classification] Batch upload dataset to Qdrant (crops dataset)",
-"tags": [
-{
-"id": "n3zAUYFhdqtjhcLf",
-"name": "qdrant",
-"createdAt": "2024-12-10T11:56:59.987Z",
-"updatedAt": "2024-12-10T11:56:59.987Z"
-}
-],
 "nodes": [
 {
 "id": "53831410-b4f3-4374-8bdd-c2a33cd873cb",
@@ -35,7 +23,7 @@
 "parameters": {
 "resource": "object",
 "returnAll": true,
-"bucketName": "n8n-qdrant-demo",
+"bucketName": "REPLACE_ME_BUCKET_NAME",
 "listFilters": {
 "prefix": "agricultural-crops"
 },
@@ -43,7 +31,7 @@
 },
 "credentials": {
 "googleCloudStorageOAuth2Api": {
-"id": "fn0sr7grtfprVQvL",
+"id": null,
 "name": "Google Cloud Storage account"
 }
 },
@@ -94,7 +82,7 @@
 "id": "58b7384d-fd0c-44aa-9f8e-0306a99be431",
 "name": "qdrantCloudURL",
 "type": "string",
-"value": "=https://152bc6e2-832a-415c-a1aa-fb529f8baf8d.eu-central-1-0.aws.cloud.qdrant.io"
+"value": "REPLACE_ME_QDRANT_BASE_URL"
 },
 {
 "id": "e34c4d88-b102-43cc-a09e-e0553f2da23a",
@@ -139,8 +127,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "Vb0RNVDnIHmgnZOP",
-"name": "Voyage API"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -165,8 +153,8 @@
 },
 "credentials": {
 "qdrantApi": {
-"id": "it3j3hP9FICqhgX6",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 4.2
@@ -187,8 +175,8 @@
 },
 "credentials": {
 "qdrantApi": {
-"id": "it3j3hP9FICqhgX6",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 4.2
@@ -248,8 +236,8 @@
 },
 "credentials": {
 "qdrantApi": {
-"id": "it3j3hP9FICqhgX6",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 4.2
@@ -337,8 +325,8 @@
 },
 "credentials": {
 "qdrantApi": {
-"id": "it3j3hP9FICqhgX6",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 4.2
@@ -538,7 +526,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "27776c4a-3bf9-4704-9c13-345b75ffacc0",
 "connections": {
 "Embed crop image": {
 "main": [

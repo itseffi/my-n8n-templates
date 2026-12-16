@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "82a17fa4a0b8e81bf77e5ab999d980f392150f2a9541fde626dc5f74857b1f54"
-},
+"name": "AI Customer feedback sentiment analysis",
 "nodes": [
 {
 "id": "4ea39a4f-d8c1-438f-9738-bfbb906a3d7a",
@@ -191,7 +189,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "3",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -226,8 +224,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "s2iucY0IctjYNbrb",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -240,7 +238,6 @@
 860,
 1340
 ],
-"webhookId": "e7bf682e-48e8-40de-9815-cd180cdd1480",
 "parameters": {
 "options": {
 "formSubmittedText": "Your response has been recorded"
@@ -324,5 +321,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

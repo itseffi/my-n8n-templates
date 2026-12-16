@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "26ba763460b97c249b82942b23b6384876dfeb9327513332e743c5f6219c2b8e"
-},
+"name": "Introduction to the HTTP Tool",
 "nodes": [
 {
 "id": "abccacce-bbdc-428e-94e0-19996c5bfe02",
@@ -32,8 +30,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -67,8 +65,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -219,8 +217,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "OUOnyTkL9vHZNorB",
-"name": "Firecrawl API"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 1
@@ -325,5 +323,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

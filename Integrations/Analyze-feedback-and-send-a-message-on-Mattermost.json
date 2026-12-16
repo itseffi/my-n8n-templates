@@ -1,5 +1,4 @@
 {
-"id": "133",
 "name": "Analyze the sentiment of feedback and send a message on Mattermost",
 "nodes": [
 {
@@ -9,12 +8,14 @@
 510,
 260
 ],
-"webhookId": "ad8a87ef-d293-4e48-8d36-838d69ebce0f",
 "parameters": {
 "formId": ""
 },
 "credentials": {
-"typeformApi": "typeform"
+"typeformApi": {
+"id": null,
+"name": "Typeform account"
+}
 },
 "typeVersion": 1
 },
@@ -30,7 +31,10 @@
 "options": {}
 },
 "credentials": {
-"googleCloudNaturalLanguageOAuth2Api": "cloud"
+"googleCloudNaturalLanguageOAuth2Api": {
+"id": null,
+"name": "Google Cloud Natural Language account"
+}
 },
 "typeVersion": 1
 },
@@ -61,12 +65,15 @@
 ],
 "parameters": {
 "message": "=You got a new feedback with a score of {{$node[\"Google Cloud Natural Language\"].json[\"documentSentiment\"][\"score\"]}}. Here is what it says:{{$node[\"Typeform Trigger\"].json[\"What did you think about the event?\"]}}",
-"channelId": "4h1bz64cyifwxnzojkzh8hxh4a",
+"channelId": "REPLACE_ME_MATTERMOST_CHANNEL_ID",
 "attachments": [],
 "otherOptions": {}
 },
 "credentials": {
-"mattermostApi": "mattermost"
+"mattermostApi": {
+"id": null,
+"name": "Mattermost account"
+}
 },
 "typeVersion": 1
 },

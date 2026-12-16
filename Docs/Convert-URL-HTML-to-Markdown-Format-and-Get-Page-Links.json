@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "6b6a2db47bdf8371d21090c511052883cc9a3f6af5d0d9d567c702d74a18820e"
-},
+"name": "Convert URL HTML to Markdown Format and Get Page Links",
 "nodes": [
 {
 "id": "f4570aad-db25-4dcd-8589-b1c8335935de",
@@ -22,7 +20,6 @@
 940,
 3620
 ],
-"webhookId": "f10708f0-38c6-4c75-b635-37222d5b183a",
 "parameters": {
 "amount": 45
 },
@@ -259,7 +256,7 @@
 "id": "71c5a0d4-540e-4766-ae99-bdc427019dac",
 "name": "Retrieve Page Markdown and Links",
 "type": "n8n-nodes-base.httpRequest",
-"notes": "curl -X POST https://api.firecrawl.dev/v1/scrape \\\n -H 'Content-Type: application/json' \\\n -H 'Authorization: Bearer YOUR_API_KEY' \\\n -d '{\n \"url\": \"https://docs.firecrawl.dev\",\n \"formats\" : [\"markdown\", \"html\"]\n }'\n",
+"notes": "Connect a Firecrawl Header Auth credential. Request Markdown and HTML for the selected page.",
 "position": [
 960,
 3820
@@ -285,8 +282,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "nbamiF1MDku2NNz7",
-"name": "Firecrawl Bearer"
+"id": null,
+"name": "Header auth account"
 }
 },
 "retryOnFail": true,
@@ -423,5 +420,6 @@ null,
 ]
 ]
 }
-}
+},
+"active": false
 }

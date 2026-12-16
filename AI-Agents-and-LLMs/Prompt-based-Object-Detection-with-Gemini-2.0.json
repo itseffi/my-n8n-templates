@@ -1,4 +1,5 @@
 {
+"name": "Prompt based Object Detection with Gemini 2.0",
 "nodes": [
 {
 "id": "bae5d407-9210-4bd0-99a3-3637ee893065",
@@ -80,8 +81,8 @@
 },
 "credentials": {
 "googlePalmApi": {
-"id": "dSxo6ns5wn658r8N",
-"name": "Google Gemini(PaLM) Api account"
+"id": null,
+"name": "Google Gemini account"
 }
 },
 "typeVersion": 4.2
@@ -363,5 +364,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

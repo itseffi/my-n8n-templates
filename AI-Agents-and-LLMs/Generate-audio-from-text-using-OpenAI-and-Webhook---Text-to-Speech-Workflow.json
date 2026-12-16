@@ -1,11 +1,5 @@
 {
-"id": "OVSyGmI6YFviPu8Q",
-"meta": {
-"instanceId": "fb261afc5089eae952e09babdadd9983000b3d863639802f6ded8c5be2e40067",
-"templateCredsSetupCompleted": true
-},
 "name": "Generate audio from text using OpenAI - text-to-speech Workflow",
-"tags": [],
 "nodes": [
 {
 "id": "c40966a4-1709-4998-ae95-b067ce3496c9",
@@ -60,7 +54,6 @@
 480,
 200
 ],
-"webhookId": "28feeb38-ef2d-4a2e-bd7c-25a524068e25",
 "parameters": {
 "path": "generate_audio",
 "options": {},
@@ -85,8 +78,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "2Cije3KX7OIVwn9B",
-"name": "n8n OpenAI"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.3
@@ -97,7 +90,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "84f1b893-e1a3-40c3-83b0-7cd637b353c4",
 "connections": {
 "OpenAI": {
 "main": [

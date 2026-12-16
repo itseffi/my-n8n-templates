@@ -1,11 +1,5 @@
 {
-"id": "bV0JTA5NtRZxiD1q",
-"meta": {
-"instanceId": "98bf0d6aef1dd8b7a752798121440fb171bf7686b95727fd617f43452393daa3",
-"templateCredsSetupCompleted": true
-},
 "name": "Telegram-bot AI Da Nang",
-"tags": [],
 "nodes": [
 {
 "id": "ae5f9ca6-6bba-4fe8-b955-6c615d8a522f",
@@ -15,14 +9,13 @@
 -1780,
 -260
 ],
-"webhookId": "26ea953e-93d9-463e-ad90-95ea8ccb449f",
 "parameters": {
 "chatId": "={{ $('telegramInput').item.json.message.chat.id }}",
 "operation": "sendChatAction"
 },
 "credentials": {
 "telegramApi": {
-"id": "V3EtQBeqEvnOtl9p",
+"id": null,
 "name": "Telegram account"
 }
 },
@@ -108,8 +101,8 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "XeXufn5uZvHp3lcX",
-"name": "Google Sheets account 2"
+"id": null,
+"name": "Google Sheets account"
 }
 },
 "typeVersion": 4.5
@@ -222,7 +215,6 @@
 -1960,
 -260
 ],
-"webhookId": "f56e8e22-975e-4f9a-a6f9-253ebc63668d",
 "parameters": {
 "updates": [
 "message"
@@ -231,7 +223,7 @@
 },
 "credentials": {
 "telegramApi": {
-"id": "V3EtQBeqEvnOtl9p",
+"id": null,
 "name": "Telegram account"
 }
 },
@@ -245,7 +237,6 @@
 -1960,
 -520
 ],
-"webhookId": "f4ab7d4a-5cdd-425a-bbbb-e3bb94719266",
 "parameters": {
 "options": {}
 },
@@ -324,7 +315,6 @@
 500,
 -280
 ],
-"webhookId": "ff71ba7e-affa-4952-90a5-6bb7f37a5598",
 "parameters": {
 "text": "={{ $json.responseMessage }}",
 "chatId": "={{ $('Settings').first().json.chatId }}",
@@ -332,7 +322,7 @@
 },
 "credentials": {
 "telegramApi": {
-"id": "V3EtQBeqEvnOtl9p",
+"id": null,
 "name": "Telegram account"
 }
 },
@@ -362,7 +352,7 @@
 },
 "credentials": {
 "openRouterApi": {
-"id": "bs7tPtvgDTJNGAFJ",
+"id": null,
 "name": "OpenRouter account"
 }
 },
@@ -511,12 +501,11 @@
 "typeVersion": 1
 }
 ],
-"active": true,
+"active": false,
 "pinData": {},
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "9078c996-e932-40c0-882e-1eb261ca1535",
 "connections": {
 "LLM": {
 "ai_languageModel": [

@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "62b3b6db4f4d3641a1fa1da6dfb9699a19380a1f60cbc18fc75d6d145f35552b"
-},
+"name": "Ask questions about a PDF using AI",
 "nodes": [
 {
 "id": "40bb5497-d1d2-4eb7-b683-78b88c8d9230",
@@ -22,7 +20,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "20",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -55,8 +53,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "JCgD7807AQpe8Xge",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -145,8 +143,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "JCgD7807AQpe8Xge",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -164,8 +162,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "JCgD7807AQpe8Xge",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -194,14 +192,14 @@
 "pineconeIndex": {
 "__rl": true,
 "mode": "list",
-"value": "test-index",
-"cachedResultName": "test-index"
+"value": "REPLACE_ME_PINECONE_INDEX",
+"cachedResultName": "REPLACE_ME_PINECONE_INDEX"
 }
 },
 "credentials": {
 "pineconeApi": {
-"id": "Pp5aPt4JWBkDOGqZ",
-"name": "PineconeApi account"
+"id": null,
+"name": "Pinecone account"
 }
 },
 "typeVersion": 1
@@ -222,14 +220,14 @@
 "pineconeIndex": {
 "__rl": true,
 "mode": "list",
-"value": "test-index",
-"cachedResultName": "test-index"
+"value": "REPLACE_ME_PINECONE_INDEX",
+"cachedResultName": "REPLACE_ME_PINECONE_INDEX"
 }
 },
 "credentials": {
 "pineconeApi": {
-"id": "Pp5aPt4JWBkDOGqZ",
-"name": "PineconeApi account"
+"id": null,
+"name": "Pinecone account"
 }
 },
 "typeVersion": 1
@@ -242,7 +240,6 @@
 1360,
 521
 ],
-"webhookId": "e259b6fe-b2a9-4dbc-98a4-9a160e7ac10c",
 "parameters": {},
 "typeVersion": 1
 },
@@ -404,5 +401,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

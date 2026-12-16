@@ -1,4 +1,5 @@
 {
+"name": "AI Powered Web Scraping with Jina Google Sheets and OpenAI the EASY way",
 "nodes": [
 {
 "id": "c3ef40df-084e-435c-9a11-3aa0a2f94f36",
@@ -110,7 +111,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "GHRceL2SKjXxz0Dx",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -129,7 +130,7 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "5oYe8Cxj7liOPAKk",
+"id": null,
 "name": "OpenAI account"
 }
 },
@@ -171,8 +172,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "ALBmOXmADcPmyHr1",
-"name": "jina"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.1
@@ -251,5 +252,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

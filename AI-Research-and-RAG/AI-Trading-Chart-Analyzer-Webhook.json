@@ -1,10 +1,5 @@
 {
-"id": "Q8On8rR6BkmPzDUd",
-"meta": {
-"instanceId": "f57770b08f6a574802832e927ed1b0063c627ffc5b95965abf0d4a7396150138"
-},
 "name": "chrome extension backend with AI",
-"tags": [],
 "nodes": [
 {
 "id": "0f38fe62-36d9-43da-a992-a3981377e89e",
@@ -14,9 +9,8 @@
 -220,
 -20
 ],
-"webhookId": "e9a97dd5-f1e7-4d5b-a6f1-be5f0c9eb96c",
 "parameters": {
-"path": "e9a97dd5-f1e7-4d5b-a6f1-be5f0c9eb96c",
+"path": "REPLACE_ME_WEBHOOK_PATH",
 "options": {},
 "httpMethod": "POST",
 "responseMode": "responseNode"
@@ -46,8 +40,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8MS1muoK4z86fxUs",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.7
@@ -98,12 +92,11 @@
 "typeVersion": 1
 }
 ],
-"active": true,
+"active": false,
 "pinData": {},
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "caf32442-e9c5-466a-8888-9abd2c1b3449",
 "connections": {
 "OpenAI": {
 "main": [

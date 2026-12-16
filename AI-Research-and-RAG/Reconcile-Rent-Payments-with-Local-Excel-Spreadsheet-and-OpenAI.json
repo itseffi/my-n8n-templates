@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "26ba763460b97c249b82942b23b6384876dfeb9327513332e743c5f6219c2b8e"
-},
+"name": "Reconcile Rent Payments with Local Excel Spreadsheet and OpenAI",
 "nodes": [
 {
 "id": "bebbf9cf-8103-4694-a3be-ae3ee1e9ebaf",
@@ -220,8 +218,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -390,5 +388,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

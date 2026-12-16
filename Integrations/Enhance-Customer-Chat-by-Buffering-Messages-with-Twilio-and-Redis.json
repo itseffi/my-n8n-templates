@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "26ba763460b97c249b82942b23b6384876dfeb9327513332e743c5f6219c2b8e"
-},
+"name": "Enhance Customer Chat by Buffering Messages with Twilio and Redis",
 "nodes": [
 {
 "id": "d61d8ff3-532a-4b0d-a5a7-e02d2e79ddce",
@@ -16,8 +14,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -49,7 +47,7 @@
 },
 "credentials": {
 "redis": {
-"id": "zU4DA70qSDrZM1El",
+"id": null,
 "name": "Redis account"
 }
 },
@@ -109,7 +107,6 @@
 940,
 360
 ],
-"webhookId": "0ca3da0e-e4e1-4e94-8380-06207bf9b429",
 "parameters": {
 "updates": [
 "com.twilio.messaging.inbound-message.received"
@@ -117,7 +114,7 @@
 },
 "credentials": {
 "twilioApi": {
-"id": "TJv4H4lXxPCLZT50",
+"id": null,
 "name": "Twilio account"
 }
 },
@@ -140,7 +137,7 @@
 },
 "credentials": {
 "redis": {
-"id": "zU4DA70qSDrZM1El",
+"id": null,
 "name": "Redis account"
 }
 },
@@ -179,7 +176,7 @@
 },
 "credentials": {
 "twilioApi": {
-"id": "TJv4H4lXxPCLZT50",
+"id": null,
 "name": "Twilio account"
 }
 },
@@ -193,7 +190,6 @@
 1340,
 360
 ],
-"webhookId": "d486979c-8074-4ecb-958e-fcb24455086b",
 "parameters": {},
 "typeVersion": 1.1
 },
@@ -453,5 +449,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

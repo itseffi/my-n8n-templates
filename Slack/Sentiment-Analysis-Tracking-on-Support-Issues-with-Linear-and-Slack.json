@@ -1,4 +1,5 @@
 {
+"name": "Sentiment Analysis Tracking on Support Issues with Linear and Slack",
 "nodes": [
 {
 "id": "82fd6023-2cc3-416e-83b7-fda24d07d77a",
@@ -27,8 +28,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -135,7 +136,7 @@
 },
 "credentials": {
 "airtableTokenApi": {
-"id": "Und0frCQ6SNVX3VV",
+"id": null,
 "name": "Airtable Personal Access Token account"
 }
 },
@@ -342,7 +343,7 @@
 },
 "credentials": {
 "airtableTokenApi": {
-"id": "Und0frCQ6SNVX3VV",
+"id": null,
 "name": "Airtable Personal Access Token account"
 }
 },
@@ -380,7 +381,7 @@
 },
 "credentials": {
 "airtableTokenApi": {
-"id": "Und0frCQ6SNVX3VV",
+"id": null,
 "name": "Airtable Personal Access Token account"
 }
 },
@@ -446,8 +447,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "XME2Ubkuy9hpPEM5",
-"name": "Linear.app (heightio)"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 1
@@ -495,7 +496,6 @@
 2480,
 -40
 ],
-"webhookId": "612f1001-3fcc-480b-a835-05f9e2d56a5f",
 "parameters": {
 "text": "={{ $('Deduplicate Notifications').all().length }} Issues have transitions to Negative Sentiment",
 "select": "channel",
@@ -511,7 +511,7 @@
 },
 "credentials": {
 "slackApi": {
-"id": "VfK3js0YdqBdQLGP",
+"id": null,
 "name": "Slack account"
 }
 },
@@ -744,5 +744,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

@@ -1,11 +1,5 @@
 {
-"id": "s8YgrWCxnGJxbctt",
-"meta": {
-"instanceId": "2b1c62c6d8c9216d51c1f40c64044e24b558ea8311c19d032d1278472159cfec",
-"templateId": "1750"
-},
 "name": "Google Doc Summarizer to Google Sheets",
-"tags": [],
 "nodes": [
 {
 "id": "9098b59a-68b1-48bd-9b52-41a971e689b3",
@@ -22,8 +16,8 @@
 },
 "credentials": {
 "googleApi": {
-"id": "Xx4ObVZ3yYoA5XCx",
-"name": "Google Drive account"
+"id": null,
+"name": "Google service account"
 }
 },
 "typeVersion": 2
@@ -115,7 +109,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "A2b2I9leWjfYSzSW",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -166,8 +160,8 @@
 },
 "credentials": {
 "googleApi": {
-"id": "Xx4ObVZ3yYoA5XCx",
-"name": "Google Drive account"
+"id": null,
+"name": "Google service account"
 }
 },
 "notesInFlow": true,
@@ -247,8 +241,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "aMNetdb7Sh3K62cJ",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.7
@@ -285,12 +279,11 @@
 "typeVersion": 1
 }
 ],
-"active": true,
+"active": false,
 "pinData": {},
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "e3318ab1-ef09-4207-9419-411208c35aab",
 "connections": {
 "Wikipedia": {
 "ai_tool": [

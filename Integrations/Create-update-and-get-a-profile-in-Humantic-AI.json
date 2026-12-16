@@ -1,5 +1,4 @@
 {
-"id": "127",
 "name": "Create, update, and get a profile in Humantic AI",
 "nodes": [
 {
@@ -23,7 +22,10 @@
 "userId": "REPLACE_ME_LINKEDIN_PROFILE_URL"
 },
 "credentials": {
-"humanticAiApi": "humantic"
+"humanticAiApi": {
+"id": null,
+"name": "Humantic AI account"
+}
 },
 "typeVersion": 1
 },
@@ -54,7 +56,10 @@
 "sendResume": true
 },
 "credentials": {
-"humanticAiApi": "humantic"
+"humanticAiApi": {
+"id": null,
+"name": "Humantic AI account"
+}
 },
 "typeVersion": 1
 },
@@ -75,7 +80,10 @@
 "operation": "get"
 },
 "credentials": {
-"humanticAiApi": "humantic"
+"humanticAiApi": {
+"id": null,
+"name": "Humantic AI account"
+}
 },
 "typeVersion": 1
 }

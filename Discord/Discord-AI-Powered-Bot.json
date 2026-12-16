@@ -1,10 +1,5 @@
 {
-"id": "180",
-"meta": {
-"instanceId": "fb924c73af8f703905bc09c9ee8076f48c17b596ed05b18c0ff86915ef8a7c4a"
-},
 "name": "Discord AI bot",
-"tags": [],
 "nodes": [
 {
 "id": "6f188270-2c08-491f-bf52-c4a152b33aa0",
@@ -25,9 +20,8 @@
 1220,
 580
 ],
-"webhookId": "d0cdd428-be96-4821-85bc-65342cf928d0",
 "parameters": {
-"path": "d0cdd428-be96-4821-85bc-65342cf928d0",
+"path": "REPLACE_ME_WEBHOOK_PATH",
 "options": {},
 "httpMethod": "POST"
 },
@@ -73,8 +67,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "63",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -141,7 +135,7 @@
 "parameters": {
 "text": "={{ $json.gpt_reply.instruction }}",
 "options": {},
-"webhookUri": "https://discord.com/api/webhooks/<YOUR WEBHOOK HERE>"
+"webhookUri": "REPLACE_ME_DISCORD_WEBHOOK_URL"
 },
 "typeVersion": 1
 },
@@ -156,7 +150,7 @@
 "parameters": {
 "text": "={{ $json.gpt_reply.instruction }}",
 "options": {},
-"webhookUri": "https://discord.com/api/webhooks/<YOUR WEBHOOK HERE>"
+"webhookUri": "REPLACE_ME_DISCORD_WEBHOOK_URL"
 },
 "typeVersion": 1
 },
@@ -171,7 +165,7 @@
 "parameters": {
 "text": "={{ $json.gpt_reply.instruction }}",
 "options": {},
-"webhookUri": "https://discord.com/api/webhooks/<YOUR WEBHOOK HERE>"
+"webhookUri": "REPLACE_ME_DISCORD_WEBHOOK_URL"
 },
 "typeVersion": 1
 }
@@ -183,7 +177,6 @@
 "saveManualExecutions": true,
 "saveDataSuccessExecution": "all"
 },
-"versionId": "8871171e-7e18-49ee-a570-facbe97afb79",
 "connections": {
 "Webhook": {
 "main": [

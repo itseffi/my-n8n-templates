@@ -1,4 +1,5 @@
 {
+"name": "Social Media Analysis and Automated Email Generation",
 "nodes": [
 {
 "id": "a768bce6-ae26-464c-95fc-009edea4f94d",
@@ -79,8 +80,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "nhoVFnkO31mejJrI",
-"name": "RapidAPI Key"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -119,8 +120,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "nhoVFnkO31mejJrI",
-"name": "RapidAPI Key"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -159,8 +160,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "nhoVFnkO31mejJrI",
-"name": "RapidAPI Key"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -205,8 +206,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "yepsCCAriRlCkICW",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -263,7 +264,7 @@
 },
 "credentials": {
 "smtp": {
-"id": "yrsGGdbYvSB8u7sx",
+"id": null,
 "name": "SMTP account"
 }
 },
@@ -322,7 +323,7 @@
 },
 "credentials": {
 "googleSheetsTriggerOAuth2Api": {
-"id": "LBJHhfLqklwl9les",
+"id": null,
 "name": "Google Sheets Trigger account"
 }
 },
@@ -423,7 +424,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "gdLmm513ROUyH6oU",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -685,5 +686,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

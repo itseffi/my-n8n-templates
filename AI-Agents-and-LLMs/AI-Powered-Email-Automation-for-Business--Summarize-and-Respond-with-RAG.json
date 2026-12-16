@@ -1,11 +1,5 @@
 {
-"id": "q8IFGLeOCGSfoWZu",
-"meta": {
-"instanceId": "a4bfc93e975ca233ac45ed7c9227d84cf5a2329310525917adaf3312e10d5462",
-"templateCredsSetupCompleted": true
-},
 "name": "Email AI Auto-responder. Summerize and send email",
-"tags": [],
 "nodes": [
 {
 "id": "59885699-0f6c-4522-acff-9e28b2a07b82",
@@ -20,7 +14,7 @@
 },
 "credentials": {
 "imap": {
-"id": "k31W9oGddl9pMDy4",
+"id": null,
 "name": "IMAP account"
 }
 },
@@ -59,8 +53,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "XJTqRiKFJpFs5MuX",
-"name": "OpenRouter account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.2
@@ -82,7 +76,7 @@
 },
 "credentials": {
 "smtp": {
-"id": "hRjP3XbDiIQqvi7x",
+"id": null,
 "name": "SMTP account"
 }
 },
@@ -104,14 +98,14 @@
 "qdrantCollection": {
 "__rl": true,
 "mode": "id",
-"value": "=COLLECTION"
+"value": "REPLACE_ME_QDRANT_COLLECTION"
 },
 "includeDocumentMetadata": false
 },
 "credentials": {
 "qdrantApi": {
-"id": "iyQ6MQiVaF3VMBmt",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 1
@@ -129,8 +123,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "CDX6QM4gLYanh0P4",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account 2"
 }
 },
 "typeVersion": 1.2
@@ -263,8 +257,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "qhny6r5ql9wwotpn",
-"name": "Qdrant API (Hetzner)"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -298,8 +292,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "qhny6r5ql9wwotpn",
-"name": "Qdrant API (Hetzner)"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -331,7 +325,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "HEy5EuZkgPZVEa9w",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -362,7 +356,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "HEy5EuZkgPZVEa9w",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -426,13 +420,13 @@
 "qdrantCollection": {
 "__rl": true,
 "mode": "id",
-"value": "=COLLECTION"
+"value": "REPLACE_ME_QDRANT_COLLECTION"
 }
 },
 "credentials": {
 "qdrantApi": {
-"id": "iyQ6MQiVaF3VMBmt",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 1
@@ -450,8 +444,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "CDX6QM4gLYanh0P4",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account 2"
 }
 },
 "typeVersion": 1.1
@@ -502,8 +496,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "CDX6QM4gLYanh0P4",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account 2"
 }
 },
 "typeVersion": 1.2
@@ -527,8 +521,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "XJTqRiKFJpFs5MuX",
-"name": "OpenRouter account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.2
@@ -567,63 +561,18 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "CDX6QM4gLYanh0P4",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account 2"
 }
 },
 "typeVersion": 1.2
 }
 ],
 "active": false,
-"pinData": {
-"Email Trigger (IMAP)": [
-{
-"json": {
-"to": "recipient@example.invalid",
-"date": "Wed, 5 Feb 2025 13:38:51 +0100",
-"from": "Example Sender <sender@example.invalid>",
-"subject": "Richiesta di informazioni aziendali",
-"metadata": {
-"x-gm-gg": "",
-"arc-seal": "",
-"received": "",
-"message-id": "",
-"x-received": "",
-"return-path": "",
-"content-type": "multipart/alternative; boundary=\"000000000000742c2a062d646a8f\"",
-"delivered-to": "",
-"mime-version": "1.0",
-"received-spf": "",
-"x-message-id": "",
-"x-gm-features": "",
-"x-original-to": "",
-"dkim-signature": "",
-"x-gm-message-state": "",
-"x-google-smtp-source": "",
-"arc-message-signature": "",
-"authentication-results": "",
-"x-google-dkim-signature": "",
-"arc-authentication-results": ""
-},
-"textHtml": "<div dir=\"ltr\">mi chiamo REPLACE_ME_CUSTOMER_NAME e sto scrivendo per richiedere alcune informazioni riguardanti il vostro negozio di tecnologia. Sto valutando diverse opzioni per [motivo della richiesta, ad esempio: acquistare un nuovo dispositivo, richiedere assistenza tecnica, o esplorare servizi aziendali] e sarei grato se poteste fornirmi alcuni dettagli utili.<br><br>In particolare, avrei bisogno di sapere:<br><br>Gli orari di apertura del vostro negozio, inclusi eventuali giorni di chiusura o orari ridotti durante i festivi.<br><br>Se offrite servizi di assistenza tecnica per dispositivi elettronici e, in caso affermativo, quali tipologie di dispositivi supportate (es. smartphone, computer, tablet).<br><br>Se disponete di un catalogo prodotti aggiornato o un sito web dove posso consultare lâofferta disponibile.<br><br>Se effettuate consegne a domicilio o se Ã¨ possibile prenotare prodotti online per il ritiro in negozio.<br><br>Se offrite sconti o promozioni per studenti, aziende o clienti abituali.<br><br>Se organizzate eventi o workshop legati alla tecnologia, come corsi di formazione o presentazioni di nuovi prodotti.<br><br>Inoltre, sarei interessato a sapere se il vostro negozio aderisce a programmi di riciclo di dispositivi elettronici o se offrite servizi di smaltimento ecologico per apparecchiature obsolete.<br><br>Se possibile, gradirei ricevere anche informazioni sui metodi di pagamento accettati (es. carte di credito, PayPal, finanziamenti) e se Ã¨ possibile richiedere un preventivo personalizzato per acquisti di grandi dimensioni.<br><br>Resto a disposizione per eventuali chiarimenti o per fornire ulteriori dettagli sulle mie esigenze. Vi ringrazio in anticipo per il tempo dedicato alla mia richiesta e attendo con interesse una vostra risposta.<br><br>Cordiali saluti,</div>\r\n",
-"textPlain": "mi chiamo REPLACE_ME_CUSTOMER_NAME e sto scrivendo per richiedere alcune informazioni\r\nriguardanti il vostro negozio di tecnologia. Sto valutando diverse opzioni\r\nper [motivo della richiesta, ad esempio: acquistare un nuovo dispositivo,\r\nrichiedere assistenza tecnica, o esplorare servizi aziendali] e sarei grato\r\nse poteste fornirmi alcuni dettagli utili.\r\n\r\nIn particolare, avrei bisogno di sapere:\r\n\r\nGli orari di apertura del vostro negozio, inclusi eventuali giorni di\r\nchiusura o orari ridotti durante i festivi.\r\n\r\nSe offrite servizi di assistenza tecnica per dispositivi elettronici e, in\r\ncaso affermativo, quali tipologie di dispositivi supportate (es.\r\nsmartphone, computer, tablet).\r\n\r\nSe disponete di un catalogo prodotti aggiornato o un sito web dove posso\r\nconsultare lâofferta disponibile.\r\n\r\nSe effettuate consegne a domicilio o se Ã¨ possibile prenotare prodotti\r\nonline per il ritiro in negozio.\r\n\r\nSe offrite sconti o promozioni per studenti, aziende o clienti abituali.\r\n\r\nSe organizzate eventi o workshop legati alla tecnologia, come corsi di\r\nformazione o presentazioni di nuovi prodotti.\r\n\r\nInoltre, sarei interessato a sapere se il vostro negozio aderisce a\r\nprogrammi di riciclo di dispositivi elettronici o se offrite servizi di\r\nsmaltimento ecologico per apparecchiature obsolete.\r\n\r\nSe possibile, gradirei ricevere anche informazioni sui metodi di pagamento\r\naccettati (es. carte di credito, PayPal, finanziamenti) e se Ã¨ possibile\r\nrichiedere un preventivo personalizzato per acquisti di grandi dimensioni.\r\n\r\nResto a disposizione per eventuali chiarimenti o per fornire ulteriori\r\ndettagli sulle mie esigenze. Vi ringrazio in anticipo per il tempo dedicato\r\nalla mia richiesta e attendo con interesse una vostra risposta.\r\n\r\nCordiali saluti,\r\n"
-}
-}
-],
-"Email Summarization Chain": [
-{
-"json": {
-"response": {
-"text": "REPLACE_ME_CUSTOMER_NAME contatta il negozio di tecnologia per richiedere informazioni in merito a: orari di apertura (compresi festivi e chiusure), assistenza tecnica (specificando dispositivi supportati come smartphone, computer, tablet), disponibilità di catalogo aggiornato/sito web, opzioni di consegna a domicilio o ritiro in negozio, sconti per studenti/aziende/clienti abituali, eventi/workshop tematici, programmi di riciclo/smaltimento ecologico, metodi di pagamento accettati (carte, PayPal, finanziamenti) e preventivi personalizzati per acquisti consistenti. Si rende disponibile per ulteriori chiarimenti e ringrazia per la risposta. (99 parole)"
-}
-}
-}
-]
-},
+"pinData": {},
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "eee08614-3096-477a-b462-859782a74188",
 "connections": {
 "OpenAI": {
 "ai_languageModel": [

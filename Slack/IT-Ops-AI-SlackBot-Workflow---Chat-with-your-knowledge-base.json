@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "cb484ba7b742928a2048bf8829668bed5b5ad9787579adea888f05980292a4a7"
-},
+"name": "IT Ops AI SlackBot Workflow Chat with your knowledge base",
 "nodes": [
 {
 "id": "96ef3bfe-a493-4377-b090-6b2d02d87480",
@@ -42,8 +40,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "QpFZ2EiM3WGl6Zr3",
-"name": "Marketing OpenAI"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -135,8 +133,8 @@
 },
 "credentials": {
 "slackApi": {
-"id": "OfRxDxHFIqk1q44a",
-"name": "helphub n8n labs auth"
+"id": null,
+"name": "Slack account"
 }
 },
 "typeVersion": 2.1
@@ -161,8 +159,8 @@
 },
 "credentials": {
 "slackApi": {
-"id": "OfRxDxHFIqk1q44a",
-"name": "helphub n8n labs auth"
+"id": null,
+"name": "Slack account"
 }
 },
 "typeVersion": 2.1
@@ -195,8 +193,8 @@
 },
 "credentials": {
 "slackApi": {
-"id": "OfRxDxHFIqk1q44a",
-"name": "helphub n8n labs auth"
+"id": null,
+"name": "Slack account"
 }
 },
 "typeVersion": 2.1
@@ -352,9 +350,8 @@
 1200,
 800
 ],
-"webhookId": "44c26a10-d54a-46ce-a522-5d83e8a854be",
 "parameters": {
-"path": "44c26a10-d54a-46ce-a522-5d83e8a854be",
+"path": "REPLACE_ME_WEBHOOK_PATH",
 "options": {},
 "httpMethod": "POST",
 "responseMode": "responseNode"
@@ -374,8 +371,8 @@
 "workflowId": {
 "__rl": true,
 "mode": "list",
-"value": "Pxzc65WaCPn2yB5I",
-"cachedResultName": "KB Tool - Confluence KB"
+"value": "REPLACE_ME_SUBWORKFLOW_ID",
+"cachedResultName": "REPLACE_ME_SUBWORKFLOW_ID"
 },
 "description": "Call this tool to search n8n-labs confluence knowledge base. The input should be the user prompt reduced into 1 to 3 keywords to use for a KB search. These words should be words that are most likely to be contained in the text of a KB article that is helpful based on the user prompt. The words should be the only response and they should just be separated by a space."
 },
@@ -509,5 +506,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "26ba763460b97c249b82942b23b6384876dfeb9327513332e743c5f6219c2b8e"
-},
+"name": "Generating Image Embeddings via Textual Summarisation",
 "nodes": [
 {
 "id": "141638a4-b340-473f-a800-be7dbdcff131",
@@ -34,7 +32,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "yOwz41gMQclOadgu",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -282,8 +280,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -338,8 +336,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.3
@@ -371,8 +369,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -521,5 +519,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

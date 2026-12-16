@@ -1,12 +1,5 @@
 {
-"id": "H7porcmXYj7StO23",
-"meta": {
-"instanceId": "35409808e3cc9dd8ecfa6f7b93ae931f074920a2f681e667da8974c0ecf81c52",
-"templateId": "2537",
-"templateCredsSetupCompleted": true
-},
 "name": "Generate Instagram Content from Top Trends with AI Image Generation",
-"tags": [],
 "nodes": [
 {
 "id": "8c49be2b-6320-4eb0-8303-6448ced34636",
@@ -91,7 +84,7 @@
 },
 "credentials": {
 "telegramApi": {
-"id": "GcIVVl98RcazYBaB",
+"id": null,
 "name": "Telegram account"
 }
 },
@@ -112,7 +105,7 @@
 },
 "credentials": {
 "telegramApi": {
-"id": "GcIVVl98RcazYBaB",
+"id": null,
 "name": "Telegram account"
 }
 },
@@ -133,7 +126,7 @@
 },
 "credentials": {
 "telegramApi": {
-"id": "GcIVVl98RcazYBaB",
+"id": null,
 "name": "Telegram account"
 }
 },
@@ -493,7 +486,7 @@
 },
 "credentials": {
 "postgres": {
-"id": "sBHQ2psBsfnHkFrZ",
+"id": null,
 "name": "Postgres account"
 }
 },
@@ -577,7 +570,7 @@
 },
 "credentials": {
 "telegramApi": {
-"id": "GcIVVl98RcazYBaB",
+"id": null,
 "name": "Telegram account"
 }
 },
@@ -709,7 +702,7 @@
 },
 "credentials": {
 "postgres": {
-"id": "sBHQ2psBsfnHkFrZ",
+"id": null,
 "name": "Postgres account"
 }
 },
@@ -738,8 +731,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "1TwEayhZUT90fq8N",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.8
@@ -770,8 +763,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "1TwEayhZUT90fq8N",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.8
@@ -822,7 +815,7 @@
 },
 "credentials": {
 "facebookGraphApi": {
-"id": "ZFxxxLfZ25M7Va6r",
+"id": null,
 "name": "Facebook Graph account"
 }
 },
@@ -857,7 +850,7 @@
 },
 "credentials": {
 "facebookGraphApi": {
-"id": "ZFxxxLfZ25M7Va6r",
+"id": null,
 "name": "Facebook Graph account"
 }
 },
@@ -889,7 +882,7 @@
 },
 "credentials": {
 "facebookGraphApi": {
-"id": "ZFxxxLfZ25M7Va6r",
+"id": null,
 "name": "Facebook Graph account"
 }
 },
@@ -924,7 +917,7 @@
 },
 "credentials": {
 "facebookGraphApi": {
-"id": "ZFxxxLfZ25M7Va6r",
+"id": null,
 "name": "Facebook Graph account"
 }
 },
@@ -1136,7 +1129,6 @@
 "callerPolicy": "workflowsFromSameOwner",
 "executionOrder": "v1"
 },
-"versionId": "cc50f9e8-373b-433a-af43-824a264e762a",
 "connections": {
 "Telegram": {
 "main": [

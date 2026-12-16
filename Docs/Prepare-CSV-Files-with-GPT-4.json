@@ -1,10 +1,5 @@
 {
-"id": "6FSx5OMVxp8Ldg8A",
-"meta": {
-"instanceId": "fb924c73af8f703905bc09c9ee8076f48c17b596ed05b18c0ff86915ef8a7c4a"
-},
 "name": "Prepare CSV files with GPT-4",
-"tags": [],
 "nodes": [
 {
 "id": "5b43e57d-1fe1-4ea6-bf3d-661f7e5fc4b0",
@@ -30,7 +25,7 @@
 "prompt": {
 "messages": [
 {
-"content": "=please create a list of 10 random users. Return back ONLY a JSON array. Character names of famous fiction characters. Make Names and Surnames start with the same letter. Name and Surname can be from different characters. If subscribed is false then make date_subscribed empty. If date_subscribed is not empty then make it random and no later then 2023-10-01. Make JSON in a single line, avoid line breaks. Here's an example: [{\"user_name\": \"Jack Jones\", \"user_email\":\"example-1@example.invalid\",\"subscribed\": true, \"date_subscribed\":\"2023-10-01\" },{\"user_name\": \"Martin Moor\", \"user_email\":\"example-2@example.invalid\",\"subscribed\": false, \"date_subscribed\":\"\" }]"
+"content": "=please create a list of 10 random users. Return back ONLY a JSON array. Character names of famous fiction characters. Make Names and Surnames start with the same letter. Name and Surname can be from different characters. If subscribed is false then make date_subscribed empty. If date_subscribed is not empty then make it random and no later then 2023-10-01. Make JSON in a single line, avoid line breaks. Here's an example: [{\"user_name\": \"Sample Sender\", \"user_email\":\"example-1@example.invalid\",\"subscribed\": true, \"date_subscribed\":\"2023-10-01\" },{\"user_name\": \"Test Traveller\", \"user_email\":\"example-2@example.invalid\",\"subscribed\": false, \"date_subscribed\":\"\" }]"
 }
 ]
 },
@@ -43,8 +38,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "63",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -205,53 +200,10 @@
 }
 ],
 "active": false,
-"pinData": {
-"OpenAI": [
-{
-"json": {
-"index": 0,
-"message": {
-"role": "assistant",
-"content": "[{\"user_name\": \"Harry Holmes\", \"user_email\": \"example-3@example.invalid\", \"subscribed\": true, \"date_subscribed\": \"2022-08-15\"}, {\"user_name\": \"Frodo Fawkes\", \"user_email\": \"example-4@example.invalid\", \"subscribed\": false, \"date_subscribed\": \"\"}, {\"user_name\": \"Luke Longbottom\", \"user_email\": \"example-5@example.invalid\", \"subscribed\": true, \"date_subscribed\": \"2023-09-25\"}, {\"user_name\": \"Perry Potter\", \"user_email\": \"example-6@example.invalid\", \"subscribed\": false, \"date_subscribed\": \"\"}, {\"user_name\": \"James Joyce\", \"user_email\": \"example-7@example.invalid\", \"subscribed\": true, \"date_subscribed\": \"2023-06-12\"}, {\"user_name\": \"Bilbo Baggins\", \"user_email\": \"example-8@example.invalid\", \"subscribed\": true, \"date_subscribed\": \"2023-03-12\"}, {\"user_name\": \"Tom Tompkins\", \"user_email\": \"example-9@example.invalid\", \"subscribed\": false, \"date_subscribed\": \"\"}, {\"user_name\": \"Ronald Reagan\", \"user_email\": \"example-10@example.invalid\", \"subscribed\": true, \"date_subscribed\": \"2023-01-05\"}, {\"user_name\": \"Mary Morstan\", \"user_email\": \"example-11@example.invalid\", \"subscribed\": false, \"date_subscribed\": \"\"}, {\"user_name\": \"Arthur Arthur\", \"user_email\": \"example-12@example.invalid\", \"subscribed\": true, \"date_subscribed\": \"2023-04-17\"}]"
-},
-"finish_reason": "stop"
-},
-"pairedItem": {
-"item": 0
-}
-},
-{
-"json": {
-"index": 1,
-"message": {
-"role": "assistant",
-"content": "[{\"user_name\": \"Harry Holmes\", \"user_email\":\"example-13@example.invalid\", \"subscribed\": true, \"date_subscribed\":\"2021-12-15\"}, {\"user_name\": \"James Jasper\", \"user_email\":\"example-14@example.invalid\", \"subscribed\": false, \"date_subscribed\":\"\"}, {\"user_name\": \"Frodo Fenton\", \"user_email\":\"example-15@example.invalid\", \"subscribed\": true, \"date_subscribed\":\"2022-07-09\"}, {\"user_name\": \"Katniss Kennedy\", \"user_email\":\"example-16@example.invalid\", \"subscribed\": false, \"date_subscribed\":\"\"}, {\"user_name\": \"Bilbo Brandy\", \"user_email\":\"example-17@example.invalid\",\"subscribed\": true, \"date_subscribed\":\"2022-02-20\"}, {\"user_name\": \"Percy Pepper\", \"user_email\":\"example-18@example.invalid\", \"subscribed\": false, \"date_subscribed\":\"\"}, {\"user_name\": \"Samwise Sprint\", \"user_email\":\"example-19@example.invalid\", \"subscribed\": true, \"date_subscribed\":\"2021-06-01\"}, {\"user_name\": \"Gandalf Gatsby\", \"user_email\":\"example-20@example.invalid\", \"subscribed\": true, \"date_subscribed\":\"2023-01-22\"}, {\"user_name\": \"Dumbledore Dane\", \"user_email\":\"example-21@example.invalid\",\"subscribed\": false, \"date_subscribed\":\"\"}, {\"user_name\": \"Tommy Torrance\", \"user_email\":\"example-22@example.invalid\", \"subscribed\": true, \"date_subscribed\":\"2023-08-15\"}]"
-},
-"finish_reason": "stop"
-},
-"pairedItem": {
-"item": 0
-}
-},
-{
-"json": {
-"index": 2,
-"message": {
-"role": "assistant",
-"content": "[{\"user_name\": \"Harry Holmes\", \"user_email\":\"example-23@example.invalid\", \"subscribed\": true, \"date_subscribed\":\"2023-01-09\"}, {\"user_name\": \"Sam Spade\", \"user_email\":\"example-24@example.invalid\", \"subscribed\": false, \"date_subscribed\":\"\"}, {\"user_name\": \"Tom Sawyer\", \"user_email\":\"example-25@example.invalid\", \"subscribed\": true, \"date_subscribed\":\"2022-12-12\"}, {\"user_name\": \"Frodo Fawkes\", \"user_email\":\"example-26@example.invalid\", \"subscribed\": true, \"date_subscribed\":\"2023-09-30\"}, {\"user_name\": \"Bruce Bond\", \"user_email\":\"example-27@example.invalid\", \"subscribed\": true, \"date_subscribed\":\"2023-08-15\"}, {\"user_name\": \"Peter Pan\", \"user_email\":\"example-28@example.invalid\", \"subscribed\": false, \"date_subscribed\":\"\"}, {\"user_name\": \"Hermione Holmes\", \"user_email\":\"example-29@example.invalid\", \"subscribed\": true, \"date_subscribed\":\"2023-02-21\"}, {\"user_name\": \"Walter White\", \"user_email\":\"example-30@example.invalid\", \"subscribed\": false, \"date_subscribed\":\"\"}, {\"user_name\": \"Tony Twist\", \"user_email\":\"example-31@example.invalid\", \"subscribed\": true, \"date_subscribed\":\"2023-04-27\"}, {\"user_name\": \"Ron Ranger\", \"user_email\":\"example-32@example.invalid\", \"subscribed\": true, \"date_subscribed\":\"2023-07-13\"}]"
-},
-"finish_reason": "stop"
-},
-"pairedItem": {
-"item": 0
-}
-}
-]
-},
+"pinData": {},
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "91f77342-1d0f-4033-b09a-3e3c8791107e",
 "connections": {
 "OpenAI": {
 "main": [

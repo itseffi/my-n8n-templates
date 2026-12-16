@@ -1,11 +1,5 @@
 {
-"id": "sUIPemKdKqmUQFt6",
-"meta": {
-"instanceId": "558d88703fb65b2d0e44613bc35916258b0f0bf983c5d4730c00c424b77ca36a",
-"templateCredsSetupCompleted": true
-},
 "name": "Extract text from PDF and image using Vertex AI (Gemini) into CSV",
-"tags": [],
 "nodes": [
 {
 "id": "f60ef5f9-bc08-4cc9-804e-697ae6f88b9b",
@@ -21,8 +15,8 @@
 },
 "credentials": {
 "googlePalmApi": {
-"id": "hmNTKSKfppgtDbM5",
-"name": "Google Gemini(PaLM) Api account"
+"id": null,
+"name": "Google Gemini account"
 }
 },
 "typeVersion": 1
@@ -56,8 +50,8 @@
 },
 "credentials": {
 "googleApi": {
-"id": "axkK6IN61bEAT6GM",
-"name": "Google Service Account account"
+"id": null,
+"name": "Google service account"
 }
 },
 "typeVersion": 1
@@ -109,8 +103,8 @@
 },
 "credentials": {
 "googleApi": {
-"id": "axkK6IN61bEAT6GM",
-"name": "Google Service Account account"
+"id": null,
+"name": "Google service account"
 }
 },
 "executeOnce": true,
@@ -136,8 +130,8 @@
 },
 "credentials": {
 "googleApi": {
-"id": "axkK6IN61bEAT6GM",
-"name": "Google Service Account account"
+"id": null,
+"name": "Google service account"
 }
 },
 "executeOnce": true,
@@ -179,8 +173,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "WY7UkF14ksPKq3S8",
-"name": "Header Auth account 2"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2,
@@ -226,8 +220,8 @@
 },
 "credentials": {
 "googleApi": {
-"id": "axkK6IN61bEAT6GM",
-"name": "Google Service Account account"
+"id": null,
+"name": "Google service account"
 }
 },
 "typeVersion": 3
@@ -272,8 +266,8 @@
 },
 "credentials": {
 "googleApi": {
-"id": "axkK6IN61bEAT6GM",
-"name": "Google Service Account account"
+"id": null,
+"name": "Google service account"
 }
 },
 "typeVersion": 3
@@ -289,7 +283,7 @@
 "parameters": {
 "width": 589.0376569037658,
 "height": 163.2468619246862,
-"content": "## How to extract PDF and image text into CSV using n8n (without manual data entry)\n\nThis workflow will extract text data from PDF and images, then store it as CSV.\n\n[💡 You can read more about this workflow here](https://rumjahn.com/how-to-create-an-a-i-agent-to-analyze-matomo-analytics-using-n8n-for-free/)"
+"content": "## How to extract PDF and image text into CSV using n8n (without manual data entry)\n\nThis workflow will extract text data from PDF and images, then store it as CSV."
 },
 "typeVersion": 1
 },
@@ -372,7 +366,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "80635382-3d1c-4e46-a753-84b033cfc3a7",
 "connections": {
 "Download PDF": {
 "main": [

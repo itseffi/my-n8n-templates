@@ -1,24 +1,5 @@
 {
-"id": "5NAbfX550LJsfz6f",
-"meta": {
-"instanceId": "00493e38fecfc163cb182114bc2fab90114038eb9aad665a7a752d076920d3d5",
-"templateCredsSetupCompleted": true
-},
 "name": "Make OpenAI Citation for File Retrieval RAG",
-"tags": [
-{
-"id": "urxRtGxxLObZWPvX",
-"name": "sample",
-"createdAt": "2024-09-13T02:43:13.014Z",
-"updatedAt": "2024-09-13T02:43:13.014Z"
-},
-{
-"id": "nMXS3c9l1WqDwWF5",
-"name": "assist",
-"createdAt": "2024-12-23T16:09:38.737Z",
-"updatedAt": "2024-12-23T16:09:38.737Z"
-}
-],
 "nodes": [
 {
 "id": "b9033511-3421-467a-9bfa-73af01b99c4f",
@@ -87,7 +68,6 @@
 260,
 -520
 ],
-"webhookId": "8ccaa299-6f99-427b-9356-e783893a3d0c",
 "parameters": {
 "options": {}
 },
@@ -110,13 +90,13 @@
 "assistantId": {
 "__rl": true,
 "mode": "list",
-"value": "asst_QAfdobVCVCMJz8LmaEC7nlId",
-"cachedResultName": "Teste"
+"value": "REPLACE_ME_OPENAI_ASSISTANT_ID",
+"cachedResultName": "REPLACE_ME_OPENAI_ASSISTANT_ID"
 }
 },
 "credentials": {
 "openAiApi": {
-"id": "UfNrqPCRlD8FD9mk",
+"id": null,
 "name": "OpenAI account"
 }
 },
@@ -161,7 +141,7 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "UfNrqPCRlD8FD9mk",
+"id": null,
 "name": "OpenAI account"
 }
 },
@@ -252,7 +232,7 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "UfNrqPCRlD8FD9mk",
+"id": null,
 "name": "OpenAI account"
 }
 },
@@ -375,7 +355,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "0e621a5a-d99d-4db3-9ae4-ea98c31467e9",
 "connections": {
 "Aggregate": {
 "main": [

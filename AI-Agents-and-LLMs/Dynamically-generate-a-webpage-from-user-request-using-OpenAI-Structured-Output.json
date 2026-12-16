@@ -1,11 +1,5 @@
 {
-"id": "eXiaTDyKfXpMeyLh",
-"meta": {
-"instanceId": "f4f5d195bb2162a0972f737368404b18be694648d365d6c6771d7b4909d28167",
-"templateCredsSetupCompleted": true
-},
 "name": "Dynamically generate HTML page from user request using OpenAI Structured Output",
-"tags": [],
 "nodes": [
 {
 "id": "b1d9659f-4cd0-4f87-844d-32b2af1dcf13",
@@ -60,7 +54,7 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "WqzqjezKh8VtxdqA",
+"id": null,
 "name": "OpenAI account"
 }
 },
@@ -99,7 +93,7 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "WqzqjezKh8VtxdqA",
+"id": null,
 "name": "OpenAI account"
 }
 },
@@ -158,9 +152,8 @@
 820,
 380
 ],
-"webhookId": "d962c916-6369-431a-9d80-af6e6a50fdf5",
 "parameters": {
-"path": "d962c916-6369-431a-9d80-af6e6a50fdf5",
+"path": "REPLACE_ME_WEBHOOK_PATH",
 "options": {
 "allowedOrigins": "*"
 },
@@ -169,12 +162,11 @@
 "typeVersion": 2
 }
 ],
-"active": true,
+"active": false,
 "pinData": {},
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "d2307a2a-5427-4769-94a6-10eab703a788",
 "connections": {
 "Webhook": {
 "main": [

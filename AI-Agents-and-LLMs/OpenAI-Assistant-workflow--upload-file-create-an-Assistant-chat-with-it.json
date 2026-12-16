@@ -1,10 +1,5 @@
 {
-"id": "InzSAe2cnTJImvLm",
-"meta": {
-"instanceId": "fb924c73af8f703905bc09c9ee8076f48c17b596ed05b18c0ff86915ef8a7c4a"
-},
 "name": "OpenAI Assistant workflow: uploa file, create an Assistant, chat with it!",
-"tags": [],
 "nodes": [
 {
 "id": "fc64b8c8-3457-4a96-8321-094accb71c56",
@@ -60,8 +55,8 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "YE26UaQZAjczvc92",
-"name": "Google Drive account 4"
+"id": null,
+"name": "Google Drive account"
 }
 },
 "typeVersion": 3
@@ -74,7 +69,6 @@
 1720,
 60
 ],
-"webhookId": "df35ed8a-c0da-4d4c-a8f3-3e039c4e7e3d",
 "parameters": {},
 "typeVersion": 1
 },
@@ -139,14 +133,14 @@
 "assistantId": {
 "__rl": true,
 "mode": "list",
-"value": "asst_Mb6Frb3v7R91kNuEEMXzBETs",
-"cachedResultName": "Summer Eclectic Marathon Festival Assistant"
+"value": "REPLACE_ME_OPENAI_ASSISTANT_ID",
+"cachedResultName": "REPLACE_ME_OPENAI_ASSISTANT_ID"
 }
 },
 "credentials": {
 "openAiApi": {
-"id": "rveqdSfp7pCRON1T",
-"name": "OpenAI Account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -167,8 +161,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "rveqdSfp7pCRON1T",
-"name": "OpenAI Account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -203,8 +197,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "rveqdSfp7pCRON1T",
-"name": "OpenAI Account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -215,7 +209,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "9c2ae3c3-6a2b-48c4-8ba8-5e3a53139946",
 "connections": {
 "Get File": {
 "main": [

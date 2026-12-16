@@ -1,11 +1,5 @@
 {
-"id": "Xk0W98z9DVrNHeku",
-"meta": {
-"instanceId": "b9faf72fe0d7c3be94b3ebff0778790b50b135c336412d28fd4fca2cbbf8d1f5",
-"templateCredsSetupCompleted": true
-},
 "name": "AI-Powered Information Monitoring with OpenAI, Google Sheets, Jina AI and Slack",
-"tags": [],
 "nodes": [
 {
 "id": "704de862-43e5-4322-ae35-45b505e68bb6",
@@ -20,8 +14,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "",
-"name": "OpenAi Connection"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.1
@@ -171,8 +165,8 @@
 },
 "credentials": {
 "googleApi": {
-"id": "",
-"name": "Google Sheets account"
+"id": null,
+"name": "Google service account"
 }
 },
 "executeOnce": true,
@@ -234,7 +228,6 @@
 4940,
 -120
 ],
-"webhookId": "",
 "parameters": {
 "text": "={{ $json.text }}",
 "select": "channel",
@@ -249,8 +242,8 @@
 },
 "credentials": {
 "slackOAuth2Api": {
-"id": "",
-"name": "slack-topic-monitoring"
+"id": null,
+"name": "Slack account"
 }
 },
 "typeVersion": 2.3
@@ -409,8 +402,8 @@
 },
 "credentials": {
 "googleApi": {
-"id": "",
-"name": "Google Sheets account"
+"id": null,
+"name": "Google service account"
 }
 },
 "executeOnce": true,
@@ -528,8 +521,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "",
-"name": "OpenAi Connection"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.1
@@ -671,8 +664,8 @@
 },
 "credentials": {
 "googleApi": {
-"id": "",
-"name": "Google Sheets account"
+"id": null,
+"name": "Google service account"
 }
 },
 "typeVersion": 4.5
@@ -767,8 +760,8 @@
 },
 "credentials": {
 "googleApi": {
-"id": "",
-"name": "Google Sheets account"
+"id": null,
+"name": "Google service account"
 }
 },
 "typeVersion": 4.5
@@ -832,7 +825,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "dcc84e7c-aa42-4d0f-8522-84fdf8bea0bc",
 "connections": {
 "If": {
 "main": [

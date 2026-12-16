@@ -1,12 +1,5 @@
 {
-"id": "jhNsy4dPQYw9QDaa",
-"meta": {
-"instanceId": "1acdaec6c8e84424b4715cf41a9f7ec057947452db21cd2e22afbc454c8711cd",
-"templateId": "2683",
-"templateCredsSetupCompleted": true
-},
 "name": "Zoom AI Meeting Assistant",
-"tags": [],
 "nodes": [
 {
 "id": "9b4b21aa-c746-4b94-a4dd-12736a7d4098",
@@ -22,8 +15,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "EjchNb5GBqYh0Cqn",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -70,7 +63,7 @@
 },
 "credentials": {
 "zoomOAuth2Api": {
-"id": "MmccxSST1g202tG2",
+"id": null,
 "name": "Zoom account"
 }
 },
@@ -129,7 +122,7 @@
 },
 "credentials": {
 "zoomOAuth2Api": {
-"id": "MmccxSST1g202tG2",
+"id": null,
 "name": "Zoom account"
 }
 },
@@ -188,7 +181,7 @@
 },
 "credentials": {
 "zoomOAuth2Api": {
-"id": "MmccxSST1g202tG2",
+"id": null,
 "name": "Zoom account"
 }
 },
@@ -220,8 +213,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "EjchNb5GBqYh0Cqn",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.8
@@ -291,7 +284,7 @@
 },
 "credentials": {
 "smtp": {
-"id": "OFGEnOq5l8U8Lb3U",
+"id": null,
 "name": "SMTP account"
 }
 },
@@ -311,8 +304,8 @@
 "workflowId": {
 "__rl": true,
 "mode": "list",
-"value": "zSKQLEObdU9RiThI",
-"cachedResultName": "create_task"
+"value": "REPLACE_ME_SUBWORKFLOW_ID",
+"cachedResultName": "REPLACE_ME_SUBWORKFLOW_ID"
 },
 "description": "=Use this tool to create a task. \nFor task creation use only action items for me REPLACE_ME_PARTICIPANT_NAME, don't use action items for other participants.",
 "inputSchema": "{\n \"type\": \"object\",\n \"properties\": {\n \"items\": {\n \"type\": \"array\",\n \"description\": \"An array of tasks\",\n \"items\": {\n \"type\": \"object\",\n \"properties\": {\n \"name\": {\n \"type\": \"string\",\n \"description\": \"The name of the task\"\n },\n \"description\": {\n \"type\": \"string\",\n \"description\": \"A detailed description of the task\"\n },\n \"due_date\": {\n \"type\": \"string\",\n \"description\": \"Due Date\"\n },\n \"priority\": {\n \"type\": \"string\",\n \"description\": \"Priority. . Please capitalize first letter\"\n },\n \"project_name\": {\n \"type\": \"string\",\n \"description\": \"Name of the project. Word 'Project' shouldn't be included\"\n }\n },\n \"required\": [\n \"name\",\n \"description\",\n \"due_date\",\n \"priority\"\n ],\n \"additionalProperties\": false\n }\n }\n },\n \"required\": [\n \"items\"\n ],\n \"additionalProperties\": false\n}",
@@ -351,8 +344,8 @@
 "calendarId": {
 "__rl": true,
 "mode": "list",
-"value": "AQMkADAwATNiZmYAZC1jYjE5LWExMzQtMDACLTAwCgBGAAAD1gD8iHcpKEiYQc0w4fCLUgcA-79r8r8ac0aInYGVxRUqCwAAAgEGAAAA-79r8r8ac0aInYGVxRUqCwAAAkH-AAAA",
-"cachedResultName": "Calendar"
+"value": "REPLACE_ME_CALENDAR_ID",
+"cachedResultName": "REPLACE_ME_CALENDAR_ID"
 },
 "endDateTime": "={{ $fromAI(\"end_date_time\",\"Date and time of meeting end\",\"string\") }}",
 "startDateTime": "={{ $fromAI(\"start_date_time\",\"Date and time of meeting start\",\"string\") }}",
@@ -364,7 +357,7 @@
 },
 "credentials": {
 "microsoftOutlookOAuth2Api": {
-"id": "DNMkqql32uwVETij",
+"id": null,
 "name": "Microsoft Outlook account"
 }
 },
@@ -438,11 +431,11 @@
 980
 ],
 "parameters": {
-"list": "901207046581",
+"list": "REPLACE_ME_CLICKUP_LIST_ID",
 "name": "={{ $json.name }}",
-"team": "9012366821",
-"space": "90122025710",
-"folder": "90123813376",
+"team": "REPLACE_ME_CLICKUP_TEAM_ID",
+"space": "REPLACE_ME_CLICKUP_SPACE_ID",
+"folder": "REPLACE_ME_CLICKUP_FOLDER_ID",
 "authentication": "oAuth2",
 "additionalFields": {
 "content": "={{ $json.description }}",
@@ -451,7 +444,7 @@
 },
 "credentials": {
 "clickUpOAuth2Api": {
-"id": "KYxmoCCdfSkwWlXE",
+"id": null,
 "name": "ClickUp account"
 }
 },
@@ -504,7 +497,7 @@
 },
 "credentials": {
 "zoomOAuth2Api": {
-"id": "MmccxSST1g202tG2",
+"id": null,
 "name": "Zoom account"
 }
 },
@@ -512,27 +505,8 @@
 }
 ],
 "active": false,
-"pinData": {
-"Execute Workflow Trigger": [
-{
-"json": {
-"query": {
-"items": [
-{
-"name": "Partner abtelefonieren",
-"due_date": "2025-01-06",
-"priority": "High",
-"description": "Am 6. Januar alle Partner anrufen, um zu klären, ob Interesse an einer weiteren Kooperation besteht und wie diese dargestellt werden kann.",
-"project_name": "Partnerkooperationen"
-}
-]
-}
-}
-}
-]
-},
+"pinData": {},
 "settings": {},
-"versionId": "7dd6e3c4-87d1-4d88-ab7c-10e041e64674",
 "connections": {
 "Split Out": {
 "main": [

@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "26ba763460b97c249b82942b23b6384876dfeb9327513332e743c5f6219c2b8e"
-},
+"name": "Actioning Your Meeting Next Steps using Transcripts and AI",
 "nodes": [
 {
 "id": "bec5c6c1-52d4-4665-b814-56a6bb82ea6b",
@@ -18,8 +16,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -49,8 +47,8 @@
 },
 "credentials": {
 "googleOAuth2Api": {
-"id": "kgVOfvlBIWTWXthG",
-"name": "Google Meets Oauth2 API"
+"id": null,
+"name": "Google account"
 }
 },
 "typeVersion": 4.2
@@ -71,8 +69,8 @@
 },
 "credentials": {
 "googleOAuth2Api": {
-"id": "kgVOfvlBIWTWXthG",
-"name": "Google Meets Oauth2 API"
+"id": null,
+"name": "Google account"
 }
 },
 "typeVersion": 4.2
@@ -102,7 +100,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "yOwz41gMQclOadgu",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -154,7 +152,7 @@
 },
 "credentials": {
 "googleCalendarOAuth2Api": {
-"id": "kWMxmDbMDDJoYFVK",
+"id": null,
 "name": "Google Calendar account"
 }
 },
@@ -354,7 +352,7 @@
 },
 "credentials": {
 "googleCalendarOAuth2Api": {
-"id": "kWMxmDbMDDJoYFVK",
+"id": null,
 "name": "Google Calendar account"
 }
 },
@@ -449,7 +447,7 @@
 },
 "credentials": {
 "googleCalendarOAuth2Api": {
-"id": "kWMxmDbMDDJoYFVK",
+"id": null,
 "name": "Google Calendar account"
 }
 },
@@ -758,5 +756,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

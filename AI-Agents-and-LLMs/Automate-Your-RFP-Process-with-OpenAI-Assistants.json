@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "26ba763460b97c249b82942b23b6384876dfeb9327513332e743c5f6219c2b8e"
-},
+"name": "Automate Your RFP Process with OpenAI Assistants",
 "nodes": [
 {
 "id": "51dbe3b4-42f6-43c9-85dc-42ae49be6ba9",
@@ -100,11 +98,11 @@
 ],
 "parameters": {
 "title": "={{ $json.doc_filename }}",
-"folderId": "=1y0I8MH32maIWCJh767mRE_NMHC6A3bUu"
+"folderId": "REPLACE_ME_DRIVE_FOLDER_ID"
 },
 "credentials": {
 "googleDocsOAuth2Api": {
-"id": "V0G0vi1DRj7Cqbp9",
+"id": null,
 "name": "Google Docs account"
 }
 },
@@ -155,8 +153,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -206,13 +204,13 @@
 "channelId": {
 "__rl": true,
 "mode": "name",
-"value": "RFP-channel"
+"value": "REPLACE_ME_SLACK_CHANNEL_NAME"
 },
 "otherOptions": {}
 },
 "credentials": {
 "slackApi": {
-"id": "VfK3js0YdqBdQLGP",
+"id": null,
 "name": "Slack account"
 }
 },
@@ -235,7 +233,7 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "Sf5Gfl9NiFTNXFWb",
+"id": null,
 "name": "Gmail account"
 }
 },
@@ -263,7 +261,7 @@
 },
 "credentials": {
 "googleDocsOAuth2Api": {
-"id": "V0G0vi1DRj7Cqbp9",
+"id": null,
 "name": "Google Docs account"
 }
 },
@@ -306,7 +304,7 @@
 },
 "credentials": {
 "googleDocsOAuth2Api": {
-"id": "V0G0vi1DRj7Cqbp9",
+"id": null,
 "name": "Google Docs account"
 }
 },
@@ -358,14 +356,14 @@
 "assistantId": {
 "__rl": true,
 "mode": "list",
-"value": "asst_QBI5lLKOsjktr3DRB4MwrgZd",
-"cachedResultName": "Nexus Digital Solutions Bot"
+"value": "REPLACE_ME_OPENAI_ASSISTANT_ID",
+"cachedResultName": "REPLACE_ME_OPENAI_ASSISTANT_ID"
 }
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.3
@@ -378,9 +376,8 @@
 823,
 278
 ],
-"webhookId": "35e874df-2904-494e-a9f5-5a3f20f517f8",
 "parameters": {
-"path": "35e874df-2904-494e-a9f5-5a3f20f517f8",
+"path": "REPLACE_ME_WEBHOOK_PATH",
 "options": {},
 "httpMethod": "POST"
 },
@@ -413,7 +410,7 @@
 "color": 5,
 "width": 529.9947173986736,
 "height": 157.64231937074243,
-"content": "### Example Webhook Request\ncurl --location 'https://<n8n_webhook_url>' \\\n--form 'id=\"RFP001\"' \\\n--form 'title=\"BlueChip Travel and StarBus Web Services\"' \\\n--form 'reply_to=\"jim@example.com\"' \\\n--form 'data=@\"k9pnbALxX/RFP Questionnaire.pdf\"'\n"
+"content": "### Example Webhook Request\ncurl --location 'https://<n8n_webhook_url>' \\\n--form 'id=\"RFP001\"' \\\n--form 'title=\"BlueChip Travel and StarBus Web Services\"' \\\n--form 'reply_to=\"reply-to@example.invalid\"' \\\n--form 'data=@\"k9pnbALxX/RFP Questionnaire.pdf\"'\n"
 },
 "typeVersion": 1
 }
@@ -559,5 +556,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

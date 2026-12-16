@@ -1,8 +1,5 @@
 {
-"meta": {
-"instanceId": "cb484ba7b742928a2048bf8829668bed5b5ad9787579adea888f05980292a4a7",
-"templateId": "1960"
-},
+"name": "Chat with PDF docs using AI quoting sources",
 "nodes": [
 {
 "id": "296a935f-bd02-44bc-9e1e-3e4d6a307e38",
@@ -28,8 +25,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "VQtv7frm7eLiEDnd",
-"name": "OpenAi account 7"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -147,8 +144,8 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "176",
-"name": "Google Drive Account"
+"id": null,
+"name": "Google Drive account"
 }
 },
 "typeVersion": 3
@@ -161,7 +158,6 @@
 260,
 960
 ],
-"webhookId": "1727c687-aed0-49cf-96af-e7796819fbb3",
 "parameters": {},
 "typeVersion": 1
 },
@@ -191,8 +187,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "VQtv7frm7eLiEDnd",
-"name": "OpenAi account 7"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -210,8 +206,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "VQtv7frm7eLiEDnd",
-"name": "OpenAi account 7"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -363,14 +359,14 @@
 "pineconeIndex": {
 "__rl": true,
 "mode": "list",
-"value": "test-index",
-"cachedResultName": "test-index"
+"value": "REPLACE_ME_PINECONE_INDEX",
+"cachedResultName": "REPLACE_ME_PINECONE_INDEX"
 }
 },
 "credentials": {
 "pineconeApi": {
-"id": "eDN8BmzFKMhUNsia",
-"name": "Pinecone Account"
+"id": null,
+"name": "Pinecone account"
 }
 },
 "typeVersion": 1
@@ -389,14 +385,14 @@
 "pineconeIndex": {
 "__rl": true,
 "mode": "list",
-"value": "test-index",
-"cachedResultName": "test-index"
+"value": "REPLACE_ME_PINECONE_INDEX",
+"cachedResultName": "REPLACE_ME_PINECONE_INDEX"
 }
 },
 "credentials": {
 "pineconeApi": {
-"id": "eDN8BmzFKMhUNsia",
-"name": "Pinecone Account"
+"id": null,
+"name": "Pinecone account"
 }
 },
 "typeVersion": 1
@@ -594,5 +590,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

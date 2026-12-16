@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "04ab549d8bbb435ec33b81e4e29965c46cf6f0f9e7afe631018b5e34c8eead58"
-},
+"name": "create e mail responses with fastmail and OpenAI",
 "nodes": [
 {
 "id": "082d1828-72b1-48c0-8426-c8051c29f0db",
@@ -19,8 +17,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "3IRsYkeB2ofrwQjv",
-"name": "Fastmail"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -59,8 +57,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "3IRsYkeB2ofrwQjv",
-"name": "Fastmail"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -96,8 +94,8 @@
 },
 "credentials": {
 "imap": {
-"id": "vFzz9hU9rTHVHs3I",
-"name": "IMAP"
+"id": null,
+"name": "IMAP account"
 }
 },
 "typeVersion": 2
@@ -175,8 +173,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "iW0ItIt1ZxCQrBqk",
-"name": "OpenAI"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.5
@@ -249,8 +247,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "3IRsYkeB2ofrwQjv",
-"name": "Fastmail"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -430,5 +428,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

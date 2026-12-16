@@ -1,4 +1,5 @@
 {
+"name": "AI Powered YouTube Video Summarization and Analysis",
 "nodes": [
 {
 "id": "9320d08a-4868-4103-abdf-3f8f54a7a0a0",
@@ -8,7 +9,6 @@
 0,
 0
 ],
-"webhookId": "9024e29e-9080-4cf5-9a6b-0d918468f195",
 "parameters": {
 "path": "ytube",
 "options": {},
@@ -322,5 +322,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

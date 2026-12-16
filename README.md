@@ -13,11 +13,11 @@ A collection of [n8n](https://n8n.io) automation templates for various platforms
    - Click **Import from File**
    - Select any `.json` file from this repository
 
-3. **Connect your accounts**. Select your own credentials in each node. Names such as `OpenAI account` are labels. Check every selection, especially when two accounts use the same service.
+3. **Connect your accounts**. The exports are inactive. Credential IDs are cleared. Check request URLs before selecting your own credentials in each node, including embedded workflows. Names such as `OpenAI account` are labels. Check every selection, especially when two accounts use the same service.
 
 4. **Replace the setup values**. Search the JSON for `REPLACE_ME_` and `@example.invalid` before importing, or edit the corresponding fields in n8n. These are literal placeholders. They do not read environment variables. Keep credentials and secrets out of exported files.
 
-5. **Test a copy**. Keep the workflow inactive. Review pinned data, webhooks, sub-workflows, recipient lists and write destinations. Use a test account and a single sample record before enabling any schedule or production trigger.
+5. **Test a copy**. Keep the workflow inactive. Capture fresh test data. Review webhooks, sub-workflows, recipient lists and write destinations. Use a test account and a single sample record before enabling any schedule or production trigger.
 
 ### What to configure
 
@@ -30,6 +30,35 @@ A collection of [n8n](https://n8n.io) automation templates for various platforms
 | Templates with saved examples | Replace sample files and capture a fresh test event if pinned data is missing. A note or screenshot is optional. A source file used by a node must be supplied. |
 
 In **AI Product Image Generator**, select an OpenAI credential in `HTTP Request1`. In **Venafi Cloud Slack Cert Bot**, select a VirusTotal credential in `VirusTotal HTTP Request`. In **Bitrix24**, configure your own application client ID and resolve the client secret privately at runtime. Capture a new test event for Bitrix24 or LINE. For the real-time meeting agent, configure your own transcription callback URL.
+
+### Before connecting a service
+
+- For a base URL, include the scheme and omit the trailing slash. Check each resulting URL, especially for custom HTTP requests. Replace generated webhook paths with unique paths and update callers to use the new URLs. Reconnect sub-workflows on your instance.
+- In Baserow, select the database, table and corresponding columns. In the Supabase insertion template, confirm whether updates should target the same table as inserts. The export keeps two distinct selections.
+- Set the Siri Email Agent signature in the instructions and sample messages. For YouTube video summarization, the transcript step requires the `n8n-nodes-youtube-transcription` community package or a compatible replacement.
+
+| Requests | Credential to select in n8n |
+| --- | --- |
+| LINE, Pinterest, Tavily, URLbox | Header Auth with `Authorization` and the service's bearer token, including the `Bearer ` prefix |
+| Brave Search | Header Auth with `X-Subscription-Token` |
+| Photoroom | Header Auth with `x-api-key` |
+| ScrapingBee | Query Auth with `api_key` |
+
+Create separate credentials for different services even if their generic labels match. Save values in credentials, never in the shared JSON.
+
+### Workflows requiring private configuration
+
+- **WooCommerce support agent** • Configure the store and chat webhook. Resolve the same private encryption key in the backend and all three email encryption and decryption nodes. Generate a new test ciphertext with that key.
+- **WordPress publishing from Google Sheets** • Set the host without a scheme and the username in `Settings`. In `CreatePost` replace the quoted password marker with a private runtime expression supported by your deployment. Verify with a test site first. This workflow publishes posts.
+- **Gmail spending history** • For protected PDFs only, set the Password option privately in both `Extract invoice` and `Extract payment`.
+
+The WordPress and WooCommerce steps stop if the key or password marker is still present. If your deployment cannot provide values privately, leave those steps disabled until you can use a credential-backed integration. Never commit a filled-in export.
+
+### What the collection contains
+
+The 229 files include one duplicate. The [file named for Hugging Face paper summaries](AI-Research-and-RAG/Automated-Hugging-Face-Paper-Summary-Fetching-and-Categorization-Workflow.json) contains the same crop anomaly workflow as the [anomaly detection tool](AI-Research-and-RAG/Vector-Database-as-a-Big-Data-Analysis-Tool-for-AI-Agents-3-3---anomaly.json). Both paths remain available for existing links. Import only one of them for anomaly detection.
+
+Run `python3 scripts/check_templates.py` from the repository root to check JSON structure, connection targets, credential references, selected authentication fields, pinned data and embedded workflows. The check runs locally without executing workflows. It cannot verify your service permissions or every possible secret in custom code.
 
 This collection includes adapted community workflows. Check the original source and reuse terms before redistributing a template.
 

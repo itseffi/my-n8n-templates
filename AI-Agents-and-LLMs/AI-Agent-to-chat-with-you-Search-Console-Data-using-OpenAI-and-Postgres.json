@@ -1,11 +1,5 @@
 {
-"id": "PoiRk5w0xd1ysq4U",
-"meta": {
-"instanceId": "b9faf72fe0d7c3be94b3ebff0778790b50b135c336412d28fd4fca2cbbf8d1f5",
-"templateCredsSetupCompleted": true
-},
 "name": "AI Agent to chat with you Search Console Data, using OpenAI and Postgres",
-"tags": [],
 "nodes": [
 {
 "id": "9ee6710b-19b7-4bfd-ac2d-0fe1e2561f1d",
@@ -20,8 +14,8 @@
 },
 "credentials": {
 "postgres": {
-"id": "",
-"name": "Postgres"
+"id": null,
+"name": "Postgres account"
 }
 },
 "typeVersion": 1.1
@@ -42,8 +36,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "",
-"name": "OpenAi"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -107,9 +101,8 @@
 500,
 -20
 ],
-"webhookId": "a6820b65-76cf-402b-a934-0f836dee6ba0",
 "parameters": {
-"path": "a6820b65-76cf-402b-a934-0f836dee6ba0/chat",
+"path": "REPLACE_ME_WEBHOOK_PATH",
 "options": {},
 "httpMethod": "POST",
 "responseMode": "responseNode",
@@ -117,8 +110,8 @@
 },
 "credentials": {
 "httpBasicAuth": {
-"id": "",
-"name": "basic-auth"
+"id": null,
+"name": "Basic auth account"
 }
 },
 "typeVersion": 2
@@ -180,9 +173,8 @@
 "name": "SearchConsoleRequestTool",
 "workflowId": {
 "__rl": true,
-"mode": "list",
-"value": "PoiRk5w0xd1ysq4U",
-"cachedResultName": "My workflow 10"
+"mode": "id",
+"value": "={{ $workflow.id }}"
 },
 "description": "Call this tool when you need to get the website_list or custom_insights",
 "jsonSchemaExample": ""
@@ -501,8 +493,8 @@
 },
 "credentials": {
 "oAuth2Api": {
-"id": "",
-"name": "search-console"
+"id": null,
+"name": "OAuth 2 account"
 }
 },
 "typeVersion": 4.2
@@ -564,8 +556,8 @@
 },
 "credentials": {
 "oAuth2Api": {
-"id": "",
-"name": "search-console"
+"id": null,
+"name": "OAuth 2 account"
 }
 },
 "typeVersion": 4.2
@@ -666,12 +658,11 @@
 "typeVersion": 1.6
 }
 ],
-"active": true,
+"active": false,
 "pinData": {},
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "abda3766-7d18-46fb-83e7-c2343ff26385",
 "connections": {
 "Switch": {
 "main": [

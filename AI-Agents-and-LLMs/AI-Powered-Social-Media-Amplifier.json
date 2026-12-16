@@ -1,11 +1,5 @@
 {
-"id": "ZeSJSbwXI593H1Qj",
-"meta": {
-"instanceId": "8e1a7e3413df437923cda0e92c098469371d84f7001856e525beaff17be8b941",
-"templateCredsSetupCompleted": true
-},
 "name": "Social Media AI Agent - Telegram",
-"tags": [],
 "nodes": [
 {
 "id": "814303e0-5fe9-474e-a4ed-e4a728fd4acf",
@@ -282,7 +276,7 @@
 },
 "credentials": {
 "airtableTokenApi": {
-"id": "BxLldDZTAZvuWVbr",
+"id": null,
 "name": "Airtable Personal Access Token account"
 }
 },
@@ -303,7 +297,7 @@
 },
 "credentials": {
 "linkedInOAuth2Api": {
-"id": "S7G2oyLAmzhWuYFQ",
+"id": null,
 "name": "LinkedIn account"
 }
 },
@@ -458,7 +452,7 @@
 },
 "credentials": {
 "airtableTokenApi": {
-"id": "BxLldDZTAZvuWVbr",
+"id": null,
 "name": "Airtable Personal Access Token account"
 }
 },
@@ -499,7 +493,7 @@
 },
 "credentials": {
 "airtableTokenApi": {
-"id": "BxLldDZTAZvuWVbr",
+"id": null,
 "name": "Airtable Personal Access Token account"
 }
 },
@@ -611,7 +605,7 @@
 },
 "credentials": {
 "airtableTokenApi": {
-"id": "BxLldDZTAZvuWVbr",
+"id": null,
 "name": "Airtable Personal Access Token account"
 }
 },
@@ -632,7 +626,7 @@
 },
 "credentials": {
 "XOAuth2Api": {
-"id": "YQyS9lQTpZtZkefS",
+"id": null,
 "name": "X account"
 }
 },
@@ -717,8 +711,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "IfJo4dG8AUORk6f0",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.7,
@@ -802,7 +796,7 @@
 },
 "credentials": {
 "telegramApi": {
-"id": "1RZApQ3BwJxFn9jp",
+"id": null,
 "name": "Telegram account"
 }
 },
@@ -832,7 +826,6 @@
 880,
 1660
 ],
-"webhookId": "0c7ee388-30cf-4a99-9bb0-0fd85171c794",
 "parameters": {
 "unit": "minutes"
 },
@@ -870,30 +863,11 @@
 "typeVersion": 1
 }
 ],
-"active": true,
-"pinData": {
-"Schedule Trigger": [
-{
-"json": {
-"Hour": "18",
-"Year": "2024",
-"Month": "December",
-"Minute": "00",
-"Second": "17",
-"Timezone": "America/New_York (UTC-05:00)",
-"timestamp": "2024-12-27T18:00:17.035-05:00",
-"Day of week": "Friday",
-"Day of month": "27",
-"Readable date": "December 27th 2024, 6:00:17 pm",
-"Readable time": "6:00:17 pm"
-}
-}
-]
-},
+"active": false,
+"pinData": {},
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "4c28d47d-811e-4b89-adeb-47da12abd378",
 "connections": {
 "X": {
 "main": [

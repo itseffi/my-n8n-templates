@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "26ba763460b97c249b82942b23b6384876dfeb9327513332e743c5f6219c2b8e"
-},
+"name": "Organise Your Local File Directories With AI",
 "nodes": [
 {
 "id": "c92e3d01-4385-4e99-a9a7-77279b3d9cb3",
@@ -79,7 +77,7 @@
 },
 "credentials": {
 "mistralCloudApi": {
-"id": "EIl2QxhXAS9Hkg37",
+"id": null,
 "name": "Mistral Cloud account"
 }
 },
@@ -402,5 +400,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

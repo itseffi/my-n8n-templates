@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "cb484ba7b742928a2048bf8829668bed5b5ad9787579adea888f05980292a4a7"
-},
+"name": "Chat with OpenAI Assistant by adding a memory",
 "nodes": [
 {
 "id": "087ae6e2-b333-4a30-9010-c78050203961",
@@ -14,12 +12,12 @@
 "parameters": {
 "text": "=## Our Previous Conversation:\n{{ $json[\"messages\"].map(m => `\nHuman: ${m.human}\nAI Assistant: ${m.ai}\n`) }}\n## Current message:\n{{ $('Chat Trigger').item.json.chatInput }}",
 "options": {},
-"assistantId": "asst_HDSAnzsp4WqY4UC1iI9auH5z"
+"assistantId": "REPLACE_ME_OPENAI_ASSISTANT_ID"
 },
 "credentials": {
 "openAiApi": {
-"id": "VQtv7frm7eLiEDnd",
-"name": "OpenAi account 7"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -129,7 +127,6 @@
 460,
 460
 ],
-"webhookId": "1f83e8ac-d465-454a-8327-cef7f0149cb1",
 "parameters": {
 "public": true,
 "options": {
@@ -331,5 +328,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

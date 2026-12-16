@@ -1,4 +1,5 @@
 {
+"name": "API Schema Extractor",
 "nodes": [
 {
 "id": "2498bb93-176f-458c-acee-f541859df770",
@@ -542,7 +543,6 @@
 3780,
 3160
 ],
-"webhookId": "e9ad3ef0-7403-4e65-b0a4-4afdfb0cbc6d",
 "parameters": {
 "amount": 0
 },
@@ -2361,8 +2361,8 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "aALuyzBGGfmdBzrU",
-"name": "Google Sheets account 2"
+"id": null,
+"name": "Google Sheets account"
 }
 },
 "typeVersion": 4.5,
@@ -2402,7 +2402,6 @@
 4780,
 3160
 ],
-"webhookId": "e9ad3ef0-7403-4e65-b0a4-4afdfb0cbc6d",
 "parameters": {
 "amount": 0
 },
@@ -2573,7 +2572,6 @@
 5780,
 3160
 ],
-"webhookId": "e9ad3ef0-7403-4e65-b0a4-4afdfb0cbc6d",
 "parameters": {
 "amount": 0
 },
@@ -2789,21 +2787,7 @@
 "typeVersion": 1
 }
 ],
-"pinData": {
-"Execute Workflow Trigger": [
-{
-"data": {
-"url": "https://www.formstack.com/",
-"service": "Formstack",
-"collection": "api_schema_crawler_and_extractor",
-"row_number": 2
-},
-"createdAt": "2024-12-07T12:22:35.344-05:00",
-"eventType": "research",
-"executedById": "10234"
-}
-]
-},
+"pinData": {},
 "connections": {
 "Wait": {
 "main": [
@@ -3744,5 +3728,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

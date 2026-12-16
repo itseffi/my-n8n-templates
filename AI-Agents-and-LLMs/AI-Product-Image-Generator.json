@@ -34,7 +34,7 @@
       "name": "Google Drive",
       "credentials": {
         "googleDriveOAuth2Api": {
-          "id": "mVYRcVX1PvkdODpc",
+          "id": null,
           "name": "Google Drive account"
         }
       }
@@ -59,7 +59,7 @@
       "name": "Google Drive1",
       "credentials": {
         "googleDriveOAuth2Api": {
-          "id": "mVYRcVX1PvkdODpc",
+          "id": null,
           "name": "Google Drive account"
         }
       }
@@ -88,8 +88,8 @@
       "name": "OpenAI",
       "credentials": {
         "openAiApi": {
-          "id": "hLlMCh2BqN9e4ile",
-          "name": "OpenAi account"
+          "id": null,
+          "name": "OpenAI account"
         }
       }
     },
@@ -116,7 +116,7 @@
       "name": "Google Drive2",
       "credentials": {
         "googleDriveOAuth2Api": {
-          "id": "mVYRcVX1PvkdODpc",
+          "id": null,
           "name": "Google Drive account"
         }
       }
@@ -141,7 +141,7 @@
       "name": "Google Drive3",
       "credentials": {
         "googleDriveOAuth2Api": {
-          "id": "mVYRcVX1PvkdODpc",
+          "id": null,
           "name": "Google Drive account"
         }
       }
@@ -170,8 +170,8 @@
       "name": "OpenAI1",
       "credentials": {
         "openAiApi": {
-          "id": "hLlMCh2BqN9e4ile",
-          "name": "OpenAi account"
+          "id": null,
+          "name": "OpenAI account"
         }
       }
     },
@@ -195,8 +195,8 @@
       "name": "OpenAI Chat Model",
       "credentials": {
         "openAiApi": {
-          "id": "hLlMCh2BqN9e4ile",
-          "name": "OpenAi account"
+          "id": null,
+          "name": "OpenAI account"
         }
       }
     },
@@ -310,8 +310,7 @@
         160
       ],
       "id": "1af8885e-00a3-49f1-b159-1a02eba84a84",
-      "name": "Wait",
-      "webhookId": "9f2950cd-2ab2-405f-83d7-4f44e15e16f2"
+      "name": "Wait"
     },
     {
       "parameters": {
@@ -365,8 +364,8 @@
       "alwaysOutputData": false,
       "credentials": {
         "openAiApi": {
-          "id": "CiqduZPbaJF5yveA",
-          "name": "OpenAi account 2"
+          "id": null,
+          "name": "OpenAI account 2"
         }
       }
     },
@@ -395,7 +394,7 @@
       "name": "Google Drive4",
       "credentials": {
         "googleDriveOAuth2Api": {
-          "id": "mVYRcVX1PvkdODpc",
+          "id": null,
           "name": "Google Drive account"
         }
       }
@@ -595,12 +594,5 @@
   "active": false,
   "settings": {
     "executionOrder": "v1"
-  },
-  "versionId": "85462564-6f39-41df-b09c-9507c177c96a",
-  "meta": {
-    "templateCredsSetupCompleted": true,
-    "instanceId": "aa305389a9f146cc99db373653903c47ecf7fe4bb66df261da9bedf94add0f72"
-  },
-  "id": "XZrlhnSYaHKcAdp4",
-  "tags": []
+  }
 }

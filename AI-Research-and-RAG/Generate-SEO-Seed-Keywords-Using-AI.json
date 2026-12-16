@@ -1,8 +1,5 @@
 {
-"meta": {
-"instanceId": "257476b1ef58bf3cb6a46e65fac7ee34a53a5e1a8492d5c6e4da5f87c9b82833",
-"templateId": "2473"
-},
+"name": "Generate SEO Seed Keywords Using AI",
 "nodes": [
 {
 "id": "1205b121-8aaa-4e41-874b-4e81aad6374e",
@@ -334,5 +331,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

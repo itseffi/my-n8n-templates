@@ -1,4 +1,5 @@
 {
+"name": "Hacker News Throwback Machine See What Was Hot on This Day Every Year",
 "nodes": [
 {
 "id": "6ea4e702-1af8-407b-b653-964a519db1c2",
@@ -28,8 +29,8 @@
 },
 "credentials": {
 "googlePalmApi": {
-"id": "Hx1fn2jrUvojSKye",
-"name": "Google Gemini(PaLM) Api account"
+"id": null,
+"name": "Google Gemini account"
 }
 },
 "typeVersion": 1
@@ -254,7 +255,7 @@
 },
 "credentials": {
 "telegramApi": {
-"id": "6nIwfhIWcwJFTPTg",
+"id": null,
 "name": "Telegram account"
 }
 },
@@ -400,5 +401,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

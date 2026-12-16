@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "408f9fb9940c3cb18ffdef0e0150fe342d6e655c3a9fac21f0f644e8bedabcd9"
-},
+"name": "WhatsApp Multimedia AI Assistant",
 "nodes": [
 {
 "id": "38ffe41a-ecdf-4bb4-bd55-51998abab0f5",
@@ -11,7 +9,6 @@
 220,
 300
 ],
-"webhookId": "0b1b3a9b-2f6a-4f5a-8385-6365d96f4802",
 "parameters": {
 "updates": [
 "messages"
@@ -19,8 +16,8 @@
 },
 "credentials": {
 "whatsAppTriggerApi": {
-"id": "H3uYNtpeczKMqtYm",
-"name": "WhatsApp OAuth account"
+"id": null,
+"name": "WhatsApp Trigger account"
 }
 },
 "typeVersion": 1
@@ -41,7 +38,7 @@
 },
 "credentials": {
 "whatsAppApi": {
-"id": "9SFJPeqrpChOkAmw",
+"id": null,
 "name": "WhatsApp account"
 }
 },
@@ -63,7 +60,7 @@
 },
 "credentials": {
 "whatsAppApi": {
-"id": "9SFJPeqrpChOkAmw",
+"id": null,
 "name": "WhatsApp account"
 }
 },
@@ -85,7 +82,7 @@
 },
 "credentials": {
 "whatsAppApi": {
-"id": "9SFJPeqrpChOkAmw",
+"id": null,
 "name": "WhatsApp account"
 }
 },
@@ -107,7 +104,7 @@
 },
 "credentials": {
 "whatsAppApi": {
-"id": "9SFJPeqrpChOkAmw",
+"id": null,
 "name": "WhatsApp account"
 }
 },
@@ -129,7 +126,7 @@
 },
 "credentials": {
 "whatsAppApi": {
-"id": "9SFJPeqrpChOkAmw",
+"id": null,
 "name": "WhatsApp account"
 }
 },
@@ -151,7 +148,7 @@
 },
 "credentials": {
 "whatsAppApi": {
-"id": "9SFJPeqrpChOkAmw",
+"id": null,
 "name": "WhatsApp account"
 }
 },
@@ -419,7 +416,6 @@
 1020,
 840
 ],
-"webhookId": "99b49c83-d956-46d2-b8d3-d65622121ad9",
 "parameters": {
 "amount": 0
 },
@@ -475,7 +471,7 @@
 },
 "credentials": {
 "whatsAppApi": {
-"id": "9SFJPeqrpChOkAmw",
+"id": null,
 "name": "WhatsApp account"
 }
 },
@@ -586,8 +582,8 @@
 },
 "credentials": {
 "googlePalmApi": {
-"id": "dSxo6ns5wn658r8N",
-"name": "Google Gemini(PaLM) Api account"
+"id": null,
+"name": "Google Gemini account"
 }
 },
 "typeVersion": 1
@@ -636,8 +632,8 @@
 },
 "credentials": {
 "googlePalmApi": {
-"id": "dSxo6ns5wn658r8N",
-"name": "Google Gemini(PaLM) Api account"
+"id": null,
+"name": "Google Gemini account"
 }
 },
 "typeVersion": 4.2
@@ -671,8 +667,8 @@
 },
 "credentials": {
 "googlePalmApi": {
-"id": "dSxo6ns5wn658r8N",
-"name": "Google Gemini(PaLM) Api account"
+"id": null,
+"name": "Google Gemini account"
 }
 },
 "typeVersion": 4.2
@@ -691,8 +687,8 @@
 },
 "credentials": {
 "googlePalmApi": {
-"id": "dSxo6ns5wn658r8N",
-"name": "Google Gemini(PaLM) Api account"
+"id": null,
+"name": "Google Gemini account"
 }
 },
 "typeVersion": 1
@@ -711,8 +707,8 @@
 },
 "credentials": {
 "googlePalmApi": {
-"id": "dSxo6ns5wn658r8N",
-"name": "Google Gemini(PaLM) Api account"
+"id": null,
+"name": "Google Gemini account"
 }
 },
 "typeVersion": 1
@@ -1055,5 +1051,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

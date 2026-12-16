@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "6a2a7715680b8313f7cb4676321c5baa46680adfb913072f089f2766f42e43bd"
-},
+"name": "AI Agent To Chat With Files In Supabase Storage",
 "nodes": [
 {
 "id": "f577f6bd-b1a4-48ec-9329-7bccc3fc1463",
@@ -23,8 +21,8 @@
 },
 "credentials": {
 "supabaseApi": {
-"id": "t8AQJzvZvrOMDLec",
-"name": "Supabase account My Airtable Gen"
+"id": null,
+"name": "Supabase account"
 }
 },
 "typeVersion": 4.2
@@ -97,8 +95,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "fLfRtaXbR0EVD0pl",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -128,8 +126,8 @@
 },
 "credentials": {
 "supabaseApi": {
-"id": "t8AQJzvZvrOMDLec",
-"name": "Supabase account My Airtable Gen"
+"id": null,
+"name": "Supabase account"
 }
 },
 "typeVersion": 1
@@ -191,8 +189,8 @@
 },
 "credentials": {
 "supabaseApi": {
-"id": "t8AQJzvZvrOMDLec",
-"name": "Supabase account My Airtable Gen"
+"id": null,
+"name": "Supabase account"
 }
 },
 "typeVersion": 1,
@@ -214,8 +212,8 @@
 },
 "credentials": {
 "supabaseApi": {
-"id": "t8AQJzvZvrOMDLec",
-"name": "Supabase account My Airtable Gen"
+"id": null,
+"name": "Supabase account"
 }
 },
 "typeVersion": 4.2
@@ -268,7 +266,6 @@
 800,
 -1020
 ],
-"webhookId": "3c40d311-7996-4ed4-b2fa-c73bea5f4cf5",
 "parameters": {
 "options": {}
 },
@@ -287,8 +284,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "zJhr5piyEwVnWtaI",
-"name": "OpenAI account"
+"id": null,
+"name": "OpenAI account 2"
 }
 },
 "typeVersion": 1
@@ -307,8 +304,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "SphXAX7rlwRLkiox",
-"name": "OpenAI account 2"
+"id": null,
+"name": "OpenAI account 3"
 }
 },
 "typeVersion": 1
@@ -326,8 +323,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "SphXAX7rlwRLkiox",
-"name": "OpenAI account 2"
+"id": null,
+"name": "OpenAI account 3"
 }
 },
 "typeVersion": 1
@@ -434,8 +431,8 @@
 },
 "credentials": {
 "supabaseApi": {
-"id": "t8AQJzvZvrOMDLec",
-"name": "Supabase account My Airtable Gen"
+"id": null,
+"name": "Supabase account"
 }
 },
 "typeVersion": 1
@@ -492,8 +489,8 @@
 },
 "credentials": {
 "supabaseApi": {
-"id": "t8AQJzvZvrOMDLec",
-"name": "Supabase account My Airtable Gen"
+"id": null,
+"name": "Supabase account"
 }
 },
 "typeVersion": 1
@@ -911,5 +908,6 @@ null,
 ]
 ]
 }
-}
+},
+"active": false
 }

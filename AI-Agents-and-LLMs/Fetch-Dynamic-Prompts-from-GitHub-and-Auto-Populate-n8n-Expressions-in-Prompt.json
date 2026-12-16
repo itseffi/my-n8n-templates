@@ -1,11 +1,5 @@
 {
-"id": "QyMyf3zraY0wxXDf",
-"meta": {
-"instanceId": "ba3fa76a571c35110ef5f67e5099c9a5c1768ef125c2f3b804ba20de75248c0b",
-"templateCredsSetupCompleted": true
-},
 "name": "Load Prompts from Github Repo and auto populate n8n expressions",
-"tags": [],
 "nodes": [
 {
 "id": "34781446-b06e-41eb-83b8-b96bda1a5595",
@@ -44,8 +38,8 @@
 },
 "credentials": {
 "githubApi": {
-"id": "ostHZNoe8GSsbaQM",
-"name": "The GitHub account"
+"id": null,
+"name": "GitHub account"
 }
 },
 "typeVersion": 1
@@ -80,49 +74,49 @@
 "id": "150618c5-09b1-4f8b-a7b4-984662bf3381",
 "name": "Account",
 "type": "string",
-"value": "TPGLLC-US"
+"value": "REPLACE_ME_GITHUB_OWNER"
 },
 {
 "id": "22e8a3b0-bd53-485c-b971-7f1dd0686f0e",
 "name": "repo",
 "type": "string",
-"value": "PeresPrompts"
+"value": "REPLACE_ME_GITHUB_REPOSITORY"
 },
 {
 "id": "ab94d0a1-ef3a-4fe9-9076-6882c6fda0ac",
 "name": "path",
 "type": "string",
-"value": "SEO/"
+"value": "REPLACE_ME_PROMPT_PATH"
 },
 {
 "id": "66f122eb-1cbd-4769-aac8-3f05cdb6c116",
 "name": "prompt",
 "type": "string",
-"value": "keyword_research.md"
+"value": "REPLACE_ME_PROMPT_NAME"
 },
 {
 "id": "03fe26a3-04e6-439c-abcb-d438fc5203c0",
 "name": "company",
 "type": "string",
-"value": "South Nassau Physical Therapy"
+"value": "REPLACE_ME_COMPANY"
 },
 {
 "id": "c133d216-a457-4872-a060-0ba4d94549af",
 "name": "product",
 "type": "string",
-"value": "Manual Therapy"
+"value": "REPLACE_ME_PRODUCT"
 },
 {
 "id": "584864dd-2518-45e2-b501-02828757fc3a",
 "name": "features",
 "type": "string",
-"value": "pain relief"
+"value": "REPLACE_ME_FEATURES"
 },
 {
 "id": "0c4594cc-302a-4215-bdad-12cf54f57967",
 "name": "sector",
 "type": "string",
-"value": "physical therapy"
+"value": "REPLACE_ME_SECTOR"
 }
 ]
 }
@@ -357,7 +351,7 @@
 },
 "credentials": {
 "ollamaApi": {
-"id": "ERfZ8mAfQ1b0aoxZ",
+"id": null,
 "name": "Ollama account"
 }
 },
@@ -369,7 +363,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "4327a337-59e7-4b5b-98e8-93c6be550972",
 "connections": {
 "If": {
 "main": [

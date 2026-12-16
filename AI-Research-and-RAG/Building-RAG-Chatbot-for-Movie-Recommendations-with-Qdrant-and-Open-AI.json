@@ -1,11 +1,5 @@
 {
-"id": "a58HZKwcOy7lmz56",
-"meta": {
-"instanceId": "178ef8a5109fc76c716d40bcadb720c455319f7b7a3fd5a39e4f336a091f524a",
-"templateCredsSetupCompleted": true
-},
 "name": "Building RAG Chatbot for Movie Recommendations with Qdrant and Open AI",
-"tags": [],
 "nodes": [
 {
 "id": "06a34e3b-519a-4b48-afd0-4f2b51d2105d",
@@ -30,24 +24,23 @@
 "owner": {
 "__rl": true,
 "mode": "name",
-"value": "mrscoopers"
+"value": "REPLACE_ME_GITHUB_OWNER"
 },
-"filePath": "Top_1000_IMDB_movies.csv",
+"filePath": "REPLACE_ME_MOVIE_DATA_PATH",
 "resource": "file",
 "operation": "get",
 "repository": {
 "__rl": true,
 "mode": "list",
-"value": "n8n_demo",
-"cachedResultUrl": "https://github.com/example/n8n-demo",
-"cachedResultName": "n8n_demo"
+"value": "REPLACE_ME_GITHUB_REPOSITORY",
+"cachedResultName": "REPLACE_ME_GITHUB_REPOSITORY"
 },
 "additionalParameters": {}
 },
 "credentials": {
 "githubApi": {
-"id": "VbfC0mqEq24vPIwq",
-"name": "GitHub n8n demo"
+"id": null,
+"name": "GitHub account"
 }
 },
 "typeVersion": 1
@@ -79,8 +72,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "deYJUwkgL1Euu613",
-"name": "OpenAi account 2"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -142,13 +135,13 @@
 "qdrantCollection": {
 "__rl": true,
 "mode": "id",
-"value": "imdb"
+"value": "REPLACE_ME_QDRANT_COLLECTION"
 }
 },
 "credentials": {
 "qdrantApi": {
-"id": "Zin08PA0RdXVUKK7",
-"name": "QdrantApi n8n demo"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 1
@@ -161,7 +154,6 @@
 4920,
 1140
 ],
-"webhookId": "71bfe0f8-227e-466b-9d07-69fd9fe4a27b",
 "parameters": {
 "options": {}
 },
@@ -181,8 +173,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "deYJUwkgL1Euu613",
-"name": "OpenAi account 2"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -201,7 +193,7 @@
 "workflowId": {
 "__rl": true,
 "mode": "id",
-"value": "a58HZKwcOy7lmz56"
+"value": "={{ $workflow.id }}"
 },
 "description": "Call this tool to get a list of recommended movies from a vector database. ",
 "inputSchema": "{\n\"type\": \"object\",\n\"properties\": {\n\t\"positive_example\": {\n \"type\": \"string\",\n \"description\": \"A string with a movie description matching the user's positive recommendation request\"\n },\n \"negative_example\": {\n \"type\": \"string\",\n \"description\": \"A string with a movie description matching the user's negative anti-recommendation reuqest\"\n }\n}\n}",
@@ -332,7 +324,7 @@
 "method": "POST",
 "options": {},
 "sendBody": true,
-"sendHeaders": true,
+"sendHeaders": false,
 "authentication": "predefinedCredentialType",
 "bodyParameters": {
 "parameters": [
@@ -346,20 +338,12 @@
 }
 ]
 },
-"headerParameters": {
-"parameters": [
-{
-"name": "Authorization",
-"value": "Bearer $OPENAI_API_KEY"
-}
-]
-},
 "nodeCredentialType": "openAiApi"
 },
 "credentials": {
 "openAiApi": {
-"id": "deYJUwkgL1Euu613",
-"name": "OpenAi account 2"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 4.2
@@ -377,7 +361,7 @@
 "method": "POST",
 "options": {},
 "sendBody": true,
-"sendHeaders": true,
+"sendHeaders": false,
 "authentication": "predefinedCredentialType",
 "bodyParameters": {
 "parameters": [
@@ -391,20 +375,12 @@
 }
 ]
 },
-"headerParameters": {
-"parameters": [
-{
-"name": "Authorization",
-"value": "Bearer $OPENAI_API_KEY"
-}
-]
-},
 "nodeCredentialType": "openAiApi"
 },
 "credentials": {
 "openAiApi": {
-"id": "deYJUwkgL1Euu613",
-"name": "OpenAi account 2"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 4.2
@@ -464,7 +440,7 @@
 1500
 ],
 "parameters": {
-"url": "https://edcc6735-2ffb-484f-b735-3467043828fe.europe-west3-0.gcp.cloud.qdrant.io:6333/collections/imdb_1000_open_ai/points/query",
+"url": "REPLACE_ME_QDRANT_BASE_URL/collections/REPLACE_ME_QDRANT_COLLECTION/points/query",
 "method": "POST",
 "options": {},
 "jsonBody": "={\n \"query\": {\n \"recommend\": {\n \"positive\": [[{{ $json.positive_example }}]],\n \"negative\": [[{{ $json.negative_example }}]],\n \"strategy\": \"average_vector\"\n }\n },\n \"limit\":3\n}",
@@ -475,8 +451,8 @@
 },
 "credentials": {
 "qdrantApi": {
-"id": "Zin08PA0RdXVUKK7",
-"name": "QdrantApi n8n demo"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 4.2
@@ -490,7 +466,7 @@
 1460
 ],
 "parameters": {
-"url": "https://edcc6735-2ffb-484f-b735-3467043828fe.europe-west3-0.gcp.cloud.qdrant.io:6333/collections/imdb_1000_open_ai/points",
+"url": "REPLACE_ME_QDRANT_BASE_URL/collections/REPLACE_ME_QDRANT_COLLECTION/points",
 "method": "POST",
 "options": {},
 "jsonBody": "={\n \"ids\": [\"{{ $json.result.points[0].id }}\", \"{{ $json.result.points[1].id }}\", \"{{ $json.result.points[2].id }}\"],\n \"with_payload\":true\n}",
@@ -501,8 +477,8 @@
 },
 "credentials": {
 "qdrantApi": {
-"id": "Zin08PA0RdXVUKK7",
-"name": "QdrantApi n8n demo"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 4.2
@@ -570,28 +546,16 @@
 720
 ],
 "parameters": {
-"content": "Uploading data (movies and their descriptions) to Qdrant Vector Store\n"
+"content": "Uploading data (movies and their descriptions) to Qdrant Vector Store\n\nChoose your GitHub repository and movie data file. Use the same Qdrant collection in the vector store and both query URLs, and supply the base URL of your own cluster."
 },
 "typeVersion": 1
 }
 ],
 "active": false,
-"pinData": {
-"Execute Workflow Trigger": [
-{
-"json": {
-"query": {
-"negative_example": "horror bloody movie",
-"positive_example": "romantic comedy"
-}
-}
-}
-]
-},
+"pinData": {},
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "40d3669b-d333-435f-99fc-db623deda2cb",
 "connections": {
 "Merge": {
 "main": [

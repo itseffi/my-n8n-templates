@@ -1,4 +1,5 @@
 {
+"name": "Update X banner using HTTP request",
 "nodes": [
 {
 "name": "On clicking 'execute'",
@@ -55,8 +56,8 @@
 },
 "credentials": {
 "oAuth1Api": {
-"id": "300",
-"name": "Unnamed credential"
+"id": null,
+"name": "OAuth 1 account"
 }
 },
 "typeVersion": 1
@@ -85,5 +86,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

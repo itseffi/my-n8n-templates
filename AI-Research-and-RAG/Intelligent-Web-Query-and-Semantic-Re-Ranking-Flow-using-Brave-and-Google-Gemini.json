@@ -1,10 +1,5 @@
 {
-"id": "wa2uEnSIowqSrHoY",
-"meta": {
-"instanceId": "cca06617664f52c5a019ea575691fdbce675dd95dc0452af5f13dbe76d615b69"
-},
 "name": "Intelligent Web Query and Semantic Re-Ranking Flow",
-"tags": [],
 "nodes": [
 {
 "id": "8e7dc5cb-6822-4ef6-9e5a-2b350a1526bf",
@@ -18,7 +13,7 @@
 "color": 5,
 "width": 1172,
 "height": 970,
-"content": "\n## Step 1. Set Up a Free Brave Web Search Query API Key\n\nTo attain the free web search API tier from Brave, follow these steps:\n\n1. Visit api.search.brave.com\n2. Create an account\n3. Subscribe to the free plan (no charge)\n4. Navigate to the API Keys section\n5. Generate an API key. For the subscription type, choose \"Free\".\n6. Go to the \"Query\" Nodes and change the \"X-Subscription-Token\" value to your API Key.\n"
+"content": "## Step 1. Set Up a Free Brave Web Search Query API Key\n\nTo attain the free web search API tier from Brave, follow these steps:\n\n1. Visit api.search.brave.com\n2. Create an account\n3. Subscribe to the free plan (no charge)\n4. Navigate to the API Keys section\n5. Generate an API key. For the subscription type, choose \"Free\".\n6. Set up a Header Auth credential named X-Subscription-Token with your Brave API key and select it in the search request. Use the URL of your own search webhook for the callback."
 },
 "typeVersion": 1
 },
@@ -59,9 +54,8 @@
 -1340,
 -240
 ],
-"webhookId": "962f1468-c80f-4c0c-8555-a0acf648ede4",
 "parameters": {
-"path": "962f1468-c80f-4c0c-8555-a0acf648ede4",
+"path": "REPLACE_ME_WEBHOOK_PATH",
 "options": {},
 "responseMode": "responseNode"
 },
@@ -188,15 +182,19 @@
 {
 "name": "Accept-Encoding",
 "value": "gzip"
-},
-{
-"name": "X-Subscription-Token",
-"value": "<Insert Your API Key Here>"
 }
 ]
-}
 },
-"typeVersion": 4.2
+"authentication": "genericCredentialType",
+"genericAuthType": "httpHeaderAuth"
+},
+"typeVersion": 4.2,
+"credentials": {
+"httpHeaderAuth": {
+"id": null,
+"name": "Header auth account"
+}
+}
 },
 {
 "id": "d3cc4e7c-3ead-4d38-9b51-a11cd9d7faeb",
@@ -207,7 +205,7 @@
 1040
 ],
 "parameters": {
-"url": "https://primary-production-8aa4.up.railway.app/webhook-test/962f1468-c80f-4c0c-8555-a0acf648ede4",
+"url": "REPLACE_ME_SEARCH_WEBHOOK_URL",
 "options": {},
 "sendQuery": true,
 "queryParameters": {
@@ -285,7 +283,7 @@
 },
 "credentials": {
 "anthropicApi": {
-"id": "mVKB2CryW6bMm9Qo",
+"id": null,
 "name": "Anthropic account"
 }
 },
@@ -309,8 +307,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "wQQZLwJO9A5nFu8h",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -346,8 +344,8 @@
 },
 "credentials": {
 "googlePalmApi": {
-"id": "rTbWGMQGwWtjhNaA",
-"name": "Google Gemini(PaLM) Api account 4"
+"id": null,
+"name": "Google Gemini account"
 }
 },
 "typeVersion": 1
@@ -390,8 +388,8 @@
 },
 "credentials": {
 "googlePalmApi": {
-"id": "rTbWGMQGwWtjhNaA",
-"name": "Google Gemini(PaLM) Api account 4"
+"id": null,
+"name": "Google Gemini account"
 }
 },
 "typeVersion": 1
@@ -418,7 +416,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "b824ca9d-5676-4ca5-b97d-e5113d955de2",
 "connections": {
 "Query": {
 "main": [

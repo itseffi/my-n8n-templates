@@ -1,29 +1,5 @@
 {
-"id": "cmGsNvW9bEORABdo",
-"meta": {
-"instanceId": "15c09ee9508dd818e298e675375571ba4b871bbb8c420fd01ac9ed7c58622669"
-},
 "name": "Bitrix24 Chatbot Application Workflow example with Webhook Integration",
-"tags": [
-{
-"id": "5YZ9E6AmGZn6WTMa",
-"name": "Tech demo",
-"createdAt": "2024-12-28T09:13:02.965Z",
-"updatedAt": "2024-12-28T09:13:02.965Z"
-},
-{
-"id": "hEvnK1kMYTPrL3vs",
-"name": "Bitrix24",
-"createdAt": "2025-01-04T16:12:36.741Z",
-"updatedAt": "2025-01-04T16:12:36.741Z"
-},
-{
-"id": "yKS9RGKLuFUhYFIE",
-"name": "Chatbot",
-"createdAt": "2025-01-04T16:12:36.757Z",
-"updatedAt": "2025-01-04T16:12:36.757Z"
-}
-],
 "nodes": [
 {
 "id": "ddd802bb-0da0-474d-b1e9-74f247e603e0",
@@ -33,7 +9,6 @@
 0,
 0
 ],
-"webhookId": "c3ae607d-41f0-42bc-b669-c2c77936d443",
 "parameters": {
 "path": "bitrix24/handler.php",
 "options": {},
@@ -450,12 +425,11 @@
 "typeVersion": 1.1
 }
 ],
-"active": true,
+"active": false,
 "pinData": {},
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "401b00c7-dc0c-4067-9b27-27dc171cc52e",
 "connections": {
 "Credentials": {
 "main": [

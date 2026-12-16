@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "a2434c94d549548a685cca39cc4614698e94f527bcea84eefa363f1037ae14cd"
-},
+"name": "Send specific PDF attachments from Gmail to Google Drive using OpenAI",
 "nodes": [
 {
 "id": "deafa2e8-af41-4f11-92e0-09992f6c6970",
@@ -167,8 +165,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "30",
-"name": "REPLACE ME"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1,
@@ -213,8 +211,8 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "32",
-"name": "REPLACE ME"
+"id": null,
+"name": "Google Drive account"
 }
 },
 "typeVersion": 2
@@ -244,8 +242,8 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "31",
-"name": "REPLACE ME"
+"id": null,
+"name": "Gmail account"
 }
 },
 "typeVersion": 1
@@ -483,5 +481,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

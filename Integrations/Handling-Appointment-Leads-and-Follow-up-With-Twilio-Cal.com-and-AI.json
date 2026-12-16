@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "408f9fb9940c3cb18ffdef0e0150fe342d6e655c3a9fac21f0f644e8bedabcd9"
-},
+"name": "Handling Appointment Leads and Follow up With Twilio Cal.com and AI",
 "nodes": [
 {
 "id": "f55b3110-f960-4d89-afba-d47bc58102eb",
@@ -11,7 +9,6 @@
 100,
 180
 ],
-"webhookId": "bfc8f587-8183-46f8-9e76-3576caddf8c0",
 "parameters": {
 "updates": [
 "com.twilio.messaging.inbound-message.received"
@@ -19,7 +16,7 @@
 },
 "credentials": {
 "twilioApi": {
-"id": "TJv4H4lXxPCLZT50",
+"id": null,
 "name": "Twilio account"
 }
 },
@@ -38,8 +35,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -71,7 +68,7 @@
 },
 "credentials": {
 "airtableTokenApi": {
-"id": "Und0frCQ6SNVX3VV",
+"id": null,
 "name": "Airtable Personal Access Token account"
 }
 },
@@ -93,7 +90,7 @@
 },
 "credentials": {
 "twilioApi": {
-"id": "TJv4H4lXxPCLZT50",
+"id": null,
 "name": "Twilio account"
 }
 },
@@ -295,7 +292,7 @@
 },
 "credentials": {
 "airtableTokenApi": {
-"id": "Und0frCQ6SNVX3VV",
+"id": null,
 "name": "Airtable Personal Access Token account"
 }
 },
@@ -499,7 +496,7 @@
 },
 "credentials": {
 "airtableTokenApi": {
-"id": "Und0frCQ6SNVX3VV",
+"id": null,
 "name": "Airtable Personal Access Token account"
 }
 },
@@ -534,7 +531,7 @@
 },
 "credentials": {
 "airtableTokenApi": {
-"id": "Und0frCQ6SNVX3VV",
+"id": null,
 "name": "Airtable Personal Access Token account"
 }
 },
@@ -574,7 +571,7 @@
 },
 "credentials": {
 "twilioApi": {
-"id": "TJv4H4lXxPCLZT50",
+"id": null,
 "name": "Twilio account"
 }
 },
@@ -596,7 +593,7 @@
 },
 "credentials": {
 "twilioApi": {
-"id": "TJv4H4lXxPCLZT50",
+"id": null,
 "name": "Twilio account"
 }
 },
@@ -748,7 +745,7 @@
 },
 "credentials": {
 "airtableTokenApi": {
-"id": "Und0frCQ6SNVX3VV",
+"id": null,
 "name": "Airtable Personal Access Token account"
 }
 },
@@ -832,8 +829,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -1016,8 +1013,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -1072,12 +1069,12 @@
 },
 "credentials": {
 "calApi": {
-"id": "GPSKPrBhO3Pq6KVF",
-"name": "Cal account"
+"id": null,
+"name": "Cal.com account"
 },
 "httpHeaderAuth": {
-"id": "X2Vr2TQSBcOsOMst",
-"name": "Cal.com API v2"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 1
@@ -1117,8 +1114,8 @@
 },
 "credentials": {
 "calApi": {
-"id": "GPSKPrBhO3Pq6KVF",
-"name": "Cal account"
+"id": null,
+"name": "Cal.com account"
 }
 },
 "typeVersion": 1
@@ -1165,12 +1162,12 @@
 },
 "credentials": {
 "calApi": {
-"id": "GPSKPrBhO3Pq6KVF",
-"name": "Cal account"
+"id": null,
+"name": "Cal.com account"
 },
 "httpHeaderAuth": {
-"id": "X2Vr2TQSBcOsOMst",
-"name": "Cal.com API v2"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 1
@@ -1224,12 +1221,12 @@
 },
 "credentials": {
 "calApi": {
-"id": "GPSKPrBhO3Pq6KVF",
-"name": "Cal account"
+"id": null,
+"name": "Cal.com account"
 },
 "httpHeaderAuth": {
-"id": "X2Vr2TQSBcOsOMst",
-"name": "Cal.com API v2"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 1
@@ -1278,12 +1275,12 @@
 },
 "credentials": {
 "calApi": {
-"id": "GPSKPrBhO3Pq6KVF",
-"name": "Cal account"
+"id": null,
+"name": "Cal.com account"
 },
 "httpHeaderAuth": {
-"id": "X2Vr2TQSBcOsOMst",
-"name": "Cal.com API v2"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 1
@@ -1352,12 +1349,12 @@
 },
 "credentials": {
 "calApi": {
-"id": "GPSKPrBhO3Pq6KVF",
-"name": "Cal account"
+"id": null,
+"name": "Cal.com account"
 },
 "httpHeaderAuth": {
-"id": "X2Vr2TQSBcOsOMst",
-"name": "Cal.com API v2"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 1
@@ -1650,5 +1647,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

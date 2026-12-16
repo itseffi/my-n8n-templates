@@ -1,11 +1,5 @@
 {
-"id": "VY4TXYGmqth57Een",
-"meta": {
-"instanceId": "fb924c73af8f703905bc09c9ee8076f48c17b596ed05b18c0ff86915ef8a7c4a",
-"templateCredsSetupCompleted": true
-},
 "name": "Docsify example",
-"tags": [],
 "nodes": [
 {
 "id": "f41906c3-ee4c-4333-bfd5-426f82ba4bd9",
@@ -422,7 +416,7 @@
 },
 "credentials": {
 "n8nApi": {
-"id": "eW7IdTFt4ARJbEwR",
+"id": null,
 "name": "n8n account"
 }
 },
@@ -493,8 +487,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "rveqdSfp7pCRON1T",
-"name": "OpenAI Account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -938,7 +932,6 @@
 240,
 240
 ],
-"webhookId": "135bc21f-c7d0-4afe-be73-f984d444b43b",
 "parameters": {
 "path": "/:file",
 "options": {},
@@ -1067,7 +1060,7 @@
 },
 "credentials": {
 "n8nApi": {
-"id": "eW7IdTFt4ARJbEwR",
+"id": null,
 "name": "n8n account"
 }
 },
@@ -1218,7 +1211,7 @@
 },
 "credentials": {
 "n8nApi": {
-"id": "eW7IdTFt4ARJbEwR",
+"id": null,
 "name": "n8n account"
 }
 },
@@ -1338,16 +1331,15 @@
 240,
 -100
 ],
-"webhookId": "8b719afe-8be3-4cd5-84ed-aca521b31a89",
 "parameters": {
-"path": "135bc21f-c7d0-4afe-be73-f984d444b43b",
+"path": "REPLACE_ME_WEBHOOK_PATH",
 "options": {},
 "responseMode": "responseNode"
 },
 "typeVersion": 2
 }
 ],
-"active": true,
+"active": false,
 "pinData": {},
 "settings": {
 "callerPolicy": "workflowsFromSameOwner",
@@ -1356,7 +1348,6 @@
 "saveManualExecutions": true,
 "saveDataSuccessExecution": "all"
 },
-"versionId": "eee9144a-c7a0-4947-874b-728d9e8618b7",
 "connections": {
 "Merge": {
 "main": [

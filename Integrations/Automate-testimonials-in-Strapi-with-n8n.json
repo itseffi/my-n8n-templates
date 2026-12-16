@@ -1,4 +1,5 @@
 {
+"name": "Automate testimonials in Strapi with n8n",
 "nodes": [
 {
 "name": "Simplify Result",
@@ -47,8 +48,8 @@
 },
 "credentials": {
 "strapiApi": {
-"id": "136",
-"name": "Strapi Demo"
+"id": null,
+"name": "Strapi account"
 }
 },
 "typeVersion": 1
@@ -111,7 +112,7 @@
 },
 "credentials": {
 "XOAuth1Api": {
-"id": "15",
+"id": null,
 "name": "X account"
 }
 },
@@ -124,9 +125,8 @@
 240,
 -120
 ],
-"webhookId": "6f833370-9068-44ef-8e56-4ceb563a851e",
 "parameters": {
-"path": "6f833370-9068-44ef-8e56-4ceb563a851e",
+"path": "REPLACE_ME_WEBHOOK_PATH",
 "options": {},
 "httpMethod": "POST"
 },
@@ -177,7 +177,7 @@
 },
 "credentials": {
 "googleCloudNaturalLanguageOAuth2Api": {
-"id": "138",
+"id": null,
 "name": "Google Cloud Natural Language account"
 }
 },
@@ -196,7 +196,7 @@
 },
 "credentials": {
 "googleCloudNaturalLanguageOAuth2Api": {
-"id": "138",
+"id": null,
 "name": "Google Cloud Natural Language account"
 }
 },
@@ -260,8 +260,8 @@
 },
 "credentials": {
 "strapiApi": {
-"id": "136",
-"name": "Strapi Demo"
+"id": null,
+"name": "Strapi account"
 }
 },
 "typeVersion": 1
@@ -431,5 +431,6 @@ null,
 ]
 ]
 }
-}
+},
+"active": false
 }

@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "2f9460831fcdb0e9a4494f0630367cfe2968282072e2d27c6ee6ab0a4c165a36"
-},
+"name": "Remove Personally Identifiable Information PII from CSV Files with OpenAI",
 "nodes": [
 {
 "id": "ff4e8706-09a0-4bf1-86c1-dfb65f55ccb3",
@@ -31,7 +29,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "PlyNQuMqlwn9SuLb",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -58,7 +56,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "PlyNQuMqlwn9SuLb",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -109,8 +107,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "Mld1OIvnEVogxjDH",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "executeOnce": true,
@@ -156,7 +154,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "PlyNQuMqlwn9SuLb",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -328,5 +326,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

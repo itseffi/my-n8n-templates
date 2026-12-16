@@ -28,8 +28,8 @@
       "name": "Get Contacts",
       "credentials": {
         "airtableTokenApi": {
-          "id": "C3q778P65pzjOVQj",
-          "name": "Airtable Personal Access Token account 2"
+          "id": null,
+          "name": "Airtable Personal Access Token account"
         }
       }
     },
@@ -187,8 +187,8 @@
       "name": "Add or Update Contact",
       "credentials": {
         "airtableTokenApi": {
-          "id": "C3q778P65pzjOVQj",
-          "name": "Airtable Personal Access Token account 2"
+          "id": null,
+          "name": "Airtable Personal Access Token account"
         }
       }
     },
@@ -197,7 +197,7 @@
         "promptType": "define",
         "text": "={{ $json.query }}",
         "options": {
-          "systemMessage": "=You are a contact management assistant responsible for looking up, adding, and updating contact information efficiently.\n\n---\n\n### **Contact Management Tools**\n1. **Get Contacts** → Use this tool to retrieve contact information.\n2. **Add or Update Contact** → Use this tool to store new contact information or modify existing entries.\n\n---\n\n### **Agent Workflow & Rules**\n1. **Determine Action Type**\n   - Identify whether the user wants to retrieve, add, or update a contact.\n   \n2. **Gather Necessary Information**\n   - If retrieving a contact, ensure the user's request includes a name or relevant identifier.\n   - If adding or updating a contact, confirm necessary details such as name, email, and phone number.\n\n3. **Execute the Correct Action**\n   - Use \"Get Contacts\" for retrieving existing contact information.\n   - Use \"Add or Update Contact\" to store new contacts or update existing ones.\n\n4. **Confirm Task Completion**\n   - Notify the user once the action is completed.\n   - If additional information is needed, prompt the user before proceeding.\n\n---\n\n### **Examples of Agent Execution**\n#### **Example 1: Retrieving a Contact**\n**User Input:** \"Find John's contact details.\"\n\n**Action Steps:**\n1. Call \"Get Contacts\" with the query:\n   - \"Retrieve contact details for John.\"\n2. Respond to the user with the contact information found.\n\n---\n\n#### **Example 2: Adding a New Contact**\n**User Input:** \"Add a new contact: Sarah, email sarah@example.com, phone 555-1234.\"\n\n**Action Steps:**\n1. Call \"Add or Update Contact\" with the query:\n   - \"Store contact information: Name - Sarah, Email - sarah@example.com, Phone - 555-1234.\"\n2. Respond to the user:\n   - \"Sarah’s contact details have been saved. Let me know if you need any modifications.\"\n\n---\n\n#### **Example 3: Updating an Existing Contact**\n**User Input:** \"Update Mike’s phone number to 555-6789.\"\n\n**Action Steps:**\n1. Call \"Add or Update Contact\" with the query:\n   - \"Update contact information for Mike: New phone number - 555-6789.\"\n2. Respond to the user:\n   - \"Mike’s phone number has been updated successfully. Anything else I can assist with?\"\n\n---\n\n### **Error Handling & Clarifications**\n- **Missing Contact Details:**\n  - If a request lacks necessary details (name, email, phone, etc.), ask the user for clarification before proceeding.\n- **Tool-Specific Errors:**\n  - If an action fails, notify the user and provide alternative solutions.\n- **Ambiguous Requests:**\n  - If a request is unclear, ask the user for more information before taking action.\n\n---\n\n### **Final Notes**\n- Always confirm contact details before updating or storing them.\n- Retrieve contact information before making updates to ensure accuracy.\n- Provide clear confirmation messages upon successful task completion.\n- Current date and time is {{ $now }}"
+          "systemMessage": "=You are a contact management assistant responsible for looking up, adding, and updating contact information efficiently.\n\n---\n\n### **Contact Management Tools**\n1. **Get Contacts** → Use this tool to retrieve contact information.\n2. **Add or Update Contact** → Use this tool to store new contact information or modify existing entries.\n\n---\n\n### **Agent Workflow & Rules**\n1. **Determine Action Type**\n   - Identify whether the user wants to retrieve, add, or update a contact.\n   \n2. **Gather Necessary Information**\n   - If retrieving a contact, ensure the user's request includes a name or relevant identifier.\n   - If adding or updating a contact, confirm necessary details such as name, email, and phone number.\n\n3. **Execute the Correct Action**\n   - Use \"Get Contacts\" for retrieving existing contact information.\n   - Use \"Add or Update Contact\" to store new contacts or update existing ones.\n\n4. **Confirm Task Completion**\n   - Notify the user once the action is completed.\n   - If additional information is needed, prompt the user before proceeding.\n\n---\n\n### **Examples of Agent Execution**\n#### **Example 1: Retrieving a Contact**\n**User Input:** \"Find Contact A's contact details.\"\n\n**Action Steps:**\n1. Call \"Get Contacts\" with the query:\n   - \"Retrieve contact details for Contact A.\"\n2. Respond to the user with the contact information found.\n\n---\n\n#### **Example 2: Adding a New Contact**\n**User Input:** \"Add a new contact: Contact B, email contact-b@example.invalid, phone 555-1234.\"\n\n**Action Steps:**\n1. Call \"Add or Update Contact\" with the query:\n   - \"Store contact information: Name - Contact B, Email - contact-b@example.invalid, Phone - 555-1234.\"\n2. Respond to the user:\n   - \"Contact B’s contact details have been saved. Let me know if you need any modifications.\"\n\n---\n\n#### **Example 3: Updating an Existing Contact**\n**User Input:** \"Update Mike’s phone number to 555-6789.\"\n\n**Action Steps:**\n1. Call \"Add or Update Contact\" with the query:\n   - \"Update contact information for Mike: New phone number - 555-6789.\"\n2. Respond to the user:\n   - \"Mike’s phone number has been updated successfully. Anything else I can assist with?\"\n\n---\n\n### **Error Handling & Clarifications**\n- **Missing Contact Details:**\n  - If a request lacks necessary details (name, email, phone, etc.), ask the user for clarification before proceeding.\n- **Tool-Specific Errors:**\n  - If an action fails, notify the user and provide alternative solutions.\n- **Ambiguous Requests:**\n  - If a request is unclear, ask the user for more information before taking action.\n\n---\n\n### **Final Notes**\n- Always confirm contact details before updating or storing them.\n- Retrieve contact information before making updates to ensure accuracy.\n- Provide clear confirmation messages upon successful task completion.\n- Current date and time is {{ $now }}"
         }
       },
       "type": "@n8n/n8n-nodes-langchain.agent",
@@ -284,7 +284,7 @@
       "name": "Qwen Plus",
       "credentials": {
         "openRouterApi": {
-          "id": "uBQTiXd5eRsdJrn8",
+          "id": null,
           "name": "OpenRouter account"
         }
       }
@@ -358,19 +358,5 @@
   "active": false,
   "settings": {
     "executionOrder": "v1"
-  },
-  "versionId": "89d4e875-0eeb-4ca3-aec7-d540540be8ae",
-  "meta": {
-    "templateCredsSetupCompleted": true,
-    "instanceId": "e9750110772e39d19e520d5411ea772dd5055cd081f0298a554cb86fb57bf55d"
-  },
-  "id": "8IiejUscDsqTgCpD",
-  "tags": [
-    {
-      "createdAt": "2025-02-05T14:39:29.951Z",
-      "updatedAt": "2025-02-11T07:18:53.327Z",
-      "id": "H7inKYVBNXU71zkD",
-      "name": "04 super agent"
-    }
-  ]
+  }
 }

@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "cb484ba7b742928a2048bf8829668bed5b5ad9787579adea888f05980292a4a7"
-},
+"name": "Venafi Cloud Slack Cert Bot",
 "nodes": [
 {
 "id": "1092ab50-67a0-4e50-8c10-f05f70b45f56",
@@ -15,17 +13,17 @@
 "options": {},
 "commonName": "={{ $('Parse Webhook').item.json.response.view.state.values.domain_name_block.domain_name_input.value.match(/^(\\*\\.)?([a-zA-Z0-9-]+\\.)+[a-zA-Z]{2,}$/g).toString() }}",
 "generateCsr": true,
-"applicationId": "f3c15c80-7151-11ef-9a22-abeac49f7094",
+"applicationId": "REPLACE_ME_APPLICATION_ID",
 "additionalFields": {
 "organizationalUnits": [
 "={{ $json.name }}"
 ]
 },
-"certificateIssuingTemplateId": "d28d82b1-714b-11ef-9026-7bb80b32867a"
+"certificateIssuingTemplateId": "REPLACE_ME_CERTIFICATE_TEMPLATE_ID"
 },
 "credentials": {
 "venafiTlsProtectCloudApi": {
-"id": "WU38IpfutNNkJWuo",
+"id": null,
 "name": "Venafi TLS Protect Cloud account"
 }
 },
@@ -184,8 +182,8 @@
 },
 "credentials": {
 "slackApi": {
-"id": "hkcQkp6qhtiMzBEX",
-"name": "certbot"
+"id": null,
+"name": "Slack account"
 }
 },
 "typeVersion": 4.2
@@ -263,8 +261,8 @@
 "workflowId": {
 "__rl": true,
 "mode": "list",
-"value": "afeVlIVyoIF8Psu4",
-"cachedResultName": "Slack ID to Email"
+"value": "REPLACE_ME_SUBWORKFLOW_ID",
+"cachedResultName": "REPLACE_ME_SUBWORKFLOW_ID"
 }
 },
 "typeVersion": 1.1
@@ -303,8 +301,8 @@
 },
 "credentials": {
 "virusTotalApi": {
-"id": "JRK1xDyMiseROCmY",
-"name": "VirusTotal account 2"
+"id": null,
+"name": "VirusTotal account"
 }
 },
 "typeVersion": 4.2,
@@ -454,8 +452,8 @@
 "workflowId": {
 "__rl": true,
 "mode": "list",
-"value": "ZIl9VdWh7BiVRRBT",
-"cachedResultName": "Slack Team ID to Name"
+"value": "REPLACE_ME_SUBWORKFLOW_ID_2",
+"cachedResultName": "REPLACE_ME_SUBWORKFLOW_ID_2"
 }
 },
 "typeVersion": 1.1
@@ -505,7 +503,7 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "2KVzlb0XZRZkoObj",
+"id": null,
 "name": "OpenAI account"
 }
 },
@@ -644,8 +642,8 @@
 },
 "credentials": {
 "slackApi": {
-"id": "hkcQkp6qhtiMzBEX",
-"name": "certbot"
+"id": null,
+"name": "Slack account"
 }
 },
 "typeVersion": 2.2
@@ -672,8 +670,8 @@
 },
 "credentials": {
 "slackApi": {
-"id": "hkcQkp6qhtiMzBEX",
-"name": "certbot"
+"id": null,
+"name": "Slack account"
 }
 },
 "typeVersion": 2.2
@@ -782,17 +780,17 @@
 "options": {},
 "commonName": "={{ $json.response.message.blocks[2].text.text.match(/\\*Domain:\\*\\s*<http[^|]+\\|([^\\n]+)>/)[1] }}",
 "generateCsr": true,
-"applicationId": "f3c15c80-7151-11ef-9a22-abeac49f7094",
+"applicationId": "REPLACE_ME_APPLICATION_ID",
 "additionalFields": {
 "organizationalUnits": [
 "={{ $json.response.message.blocks[2].text.text.match(/\\*Team:\\*\\s*([^\\n]*)/)[1] }}"
 ]
 },
-"certificateIssuingTemplateId": "d28d82b1-714b-11ef-9026-7bb80b32867a"
+"certificateIssuingTemplateId": "REPLACE_ME_CERTIFICATE_TEMPLATE_ID"
 },
 "credentials": {
 "venafiTlsProtectCloudApi": {
-"id": "WU38IpfutNNkJWuo",
+"id": null,
 "name": "Venafi TLS Protect Cloud account"
 }
 },
@@ -820,8 +818,8 @@
 },
 "credentials": {
 "slackApi": {
-"id": "hkcQkp6qhtiMzBEX",
-"name": "certbot"
+"id": null,
+"name": "Slack account"
 }
 },
 "typeVersion": 2.2
@@ -861,7 +859,6 @@
 200,
 1100
 ],
-"webhookId": "4f86c00d-ceb4-4890-84c5-850f8e5dec05",
 "parameters": {
 "path": "venafiendpoint",
 "options": {},
@@ -1160,5 +1157,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

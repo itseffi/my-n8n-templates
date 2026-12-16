@@ -1,17 +1,5 @@
 {
-"id": "8FLJK1NsduFL0Y5P",
-"meta": {
-"instanceId": "fb924c73af8f703905bc09c9ee8076f48c17b596ed05b18c0ff86915ef8a7c4a"
-},
 "name": "Qualify new leads in Google Sheets via OpenAI's GPT-4",
-"tags": [
-{
-"id": "y9tvM3hISJKT2jeo",
-"name": "n8n Demo",
-"createdAt": "2023-08-15T22:12:34.260Z",
-"updatedAt": "2023-08-15T22:12:34.260Z"
-}
-],
 "nodes": [
 {
 "id": "1f179325-0bec-4e5c-8ebd-0a2bb3ebefaa",
@@ -196,8 +184,8 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "RtRiRezoxiWkzZQt",
-"name": "Google Account"
+"id": null,
+"name": "Google Sheets account"
 }
 },
 "typeVersion": 4.2
@@ -253,8 +241,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "rveqdSfp7pCRON1T",
-"name": "OpenAI Account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.1
@@ -292,8 +280,8 @@
 },
 "credentials": {
 "googleSheetsTriggerOAuth2Api": {
-"id": "m33qCYf9eEvSgo0x",
-"name": "Google Sheets Trigger"
+"id": null,
+"name": "Google Sheets Trigger account"
 }
 },
 "typeVersion": 1
@@ -308,7 +296,6 @@
 "saveExecutionProgress": true,
 "saveDataSuccessExecution": "all"
 },
-"versionId": "ffad0998-1a6b-469d-9297-6d7fd88387b9",
 "connections": {
 "Merge": {
 "main": [

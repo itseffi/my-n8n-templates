@@ -1,10 +1,5 @@
 {
-"id": "WLSqXECfQF7rOj2A",
-"meta": {
-"instanceId": "cba4a4a2eb5d7683330e2944837278938831ed3c042e20da6f5049c07ad14798"
-},
 "name": "Open Deep Research - AI-Powered Autonomous Research Workflow",
-"tags": [],
 "nodes": [
 {
 "id": "b7b70ba1-0267-4d2b-91f4-5cc4fd22fd03",
@@ -14,7 +9,6 @@
 -1940,
 160
 ],
-"webhookId": "cb0b9dbe-1f35-441a-b062-29624b0ebc6a",
 "parameters": {
 "options": {}
 },
@@ -55,7 +49,7 @@
 },
 "credentials": {
 "openRouterApi": {
-"id": "WZWYWCfluxuKxZzV",
+"id": null,
 "name": "OpenRouter account"
 }
 },
@@ -121,8 +115,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "iseKF5sPsvwtJhgT",
-"name": "Jina AI"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -295,7 +289,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "aa857bb3-84c1-4fe6-9464-90fc09163960",
 "connections": {
 "Chat Message Trigger": {
 "main": [

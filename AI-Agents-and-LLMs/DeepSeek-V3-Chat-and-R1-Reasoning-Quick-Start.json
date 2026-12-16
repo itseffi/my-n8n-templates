@@ -1,10 +1,5 @@
 {
-"id": "IyhH1KHtXidKNSIA",
-"meta": {
-"instanceId": "31e69f7f4a77bf465b805824e303232f0227212ae922d12133a0f96ffeab4fef"
-},
 "name": "🐋DeepSeek V3 Chat & R1 Reasoning Quick Start",
-"tags": [],
 "nodes": [
 {
 "id": "54c59cae-fbd0-4f0d-b633-6304e6c66d89",
@@ -14,7 +9,6 @@
 -840,
 -740
 ],
-"webhookId": "b740bd14-1b9e-4b1b-abd2-1ecf1184d53a",
 "parameters": {
 "options": {}
 },
@@ -53,8 +47,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "MSl7SdcvZe0SqCYI",
-"name": "deepseek"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.1
@@ -139,8 +133,8 @@
 },
 "credentials": {
 "ollamaApi": {
-"id": "7aPaLgwpfdMWFYm9",
-"name": "Ollama account 127.0.0.1"
+"id": null,
+"name": "Ollama account"
 }
 },
 "typeVersion": 1
@@ -197,8 +191,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "9CsntxjSlce6yWbN",
-"name": "deepseek"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -224,8 +218,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "9CsntxjSlce6yWbN",
-"name": "deepseek"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -280,21 +274,10 @@
 }
 ],
 "active": false,
-"pinData": {
-"When chat message received": [
-{
-"json": {
-"action": "sendMessage",
-"chatInput": "provide 10 sentences that end in the word apple.",
-"sessionId": "68cb82d504c14f5eb80bdf2478bd39bb"
-}
-}
-]
-},
+"pinData": {},
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "e354040e-7898-4ff9-91a2-b6d36030dac8",
 "connections": {
 "AI Agent": {
 "main": [

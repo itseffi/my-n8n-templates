@@ -1,11 +1,5 @@
 {
-"id": "AQJ6QnF2yVdCWMnx",
-"meta": {
-"instanceId": "fb924c73af8f703905bc09c9ee8076f48c17b596ed05b18c0ff86915ef8a7c4a",
-"templateCredsSetupCompleted": true
-},
 "name": "SQL agent with memory",
-"tags": [],
 "nodes": [
 {
 "id": "3544950e-4d8e-46ca-8f56-61c152a5cae3",
@@ -36,8 +30,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "rveqdSfp7pCRON1T",
-"name": "OpenAI Account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -193,7 +187,6 @@
 420,
 360
 ],
-"webhookId": "fb565f08-a459-4ff9-8249-1ede58599660",
 "parameters": {},
 "typeVersion": 1
 }
@@ -203,7 +196,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "fbc06ddd-dbd8-49ee-bbee-2f495d5651a2",
 "connections": {
 "Chat Trigger": {
 "main": [

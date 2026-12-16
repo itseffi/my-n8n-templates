@@ -1,24 +1,5 @@
 {
-"id": "gAzsjTGbfWuvAObi",
-"meta": {
-"instanceId": "a4bfc93e975ca233ac45ed7c9227d84cf5a2329310525917adaf3312e10d5462",
-"templateCredsSetupCompleted": true
-},
 "name": "Fine-tuning with OpenAI models",
-"tags": [
-{
-"id": "2VG6RbmUdJ2VZbrj",
-"name": "Google Drive",
-"createdAt": "2024-12-04T16:50:56.177Z",
-"updatedAt": "2024-12-04T16:50:56.177Z"
-},
-{
-"id": "paTcf5QZDJsC2vKY",
-"name": "OpenAI",
-"createdAt": "2024-12-04T16:52:10.768Z",
-"updatedAt": "2024-12-04T16:52:10.768Z"
-}
-],
 "nodes": [
 {
 "id": "ff65c2db-6a94-4e56-a10c-2538c9617df6",
@@ -58,7 +39,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "HEy5EuZkgPZVEa9w",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -85,7 +66,6 @@
 220,
 800
 ],
-"webhookId": "88151d03-e7f5-4c9a-8190-7cff8e849ca2",
 "parameters": {
 "options": {}
 },
@@ -105,8 +85,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "CDX6QM4gLYanh0P4",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.1
@@ -158,8 +138,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "CDX6QM4gLYanh0P4",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.8
@@ -193,8 +173,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "0WeSLPyZXOxqMuzn",
-"name": "OpenAI API"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -205,7 +185,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "a4aa95f5-132b-4aa3-a7f5-3bb316e00133",
 "connections": {
 "Upload File": {
 "main": [

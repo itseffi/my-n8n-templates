@@ -1,10 +1,5 @@
 {
-"id": "wDD4XugmHIvx3KMT",
-"meta": {
-"instanceId": "149cdf730f0c143663259ddc6124c9c26e824d8d2d059973b871074cf4bda531"
-},
 "name": "Analyze Screenshots with AI",
-"tags": [],
 "nodes": [
 {
 "id": "6d7f34b8-6203-4512-a428-7b5a18c63db6",
@@ -59,7 +54,7 @@
 "method": "POST",
 "options": {},
 "sendBody": true,
-"sendHeaders": true,
+"sendHeaders": false,
 "bodyParameters": {
 "parameters": [
 {
@@ -72,17 +67,17 @@
 }
 ]
 },
-"headerParameters": {
-"parameters": [
-{
-"name": "Authorization",
-"value": "YOUR_API_KEY"
-}
-]
-}
+"authentication": "genericCredentialType",
+"genericAuthType": "httpHeaderAuth"
 },
 "retryOnFail": true,
-"typeVersion": 4.1
+"typeVersion": 4.1,
+"credentials": {
+"httpHeaderAuth": {
+"id": null,
+"name": "Header auth account"
+}
+}
 },
 {
 "id": "3caffa3c-657a-4f74-a3cb-daf7beb67890",
@@ -95,7 +90,7 @@
 "parameters": {
 "width": 373.2796418305297,
 "height": 381.1230421279239,
-"content": "## URLbox API call \n[URLbox](https://urlbox.com/) is a Screenshot API. With this API you can automate making screenshots based on website url's.\n\nYou have to replace the Placeholder with your API Key"
+"content": "## URLbox API call \n[URLbox](https://urlbox.com/) is a Screenshot API. With this API you can automate making screenshots based on website url's.\n\nUse a Header Auth credential with the Authorization header and the bearer token for your URLbox account."
 },
 "typeVersion": 1
 },
@@ -178,7 +173,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "ff37faa1-c61c-44be-89f0-62f8e1b8317c",
 "connections": {
 "Setup": {
 "main": [

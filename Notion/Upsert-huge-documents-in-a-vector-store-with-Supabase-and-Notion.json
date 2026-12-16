@@ -1,11 +1,5 @@
 {
-"id": "JxFP8FJ2W7e4Kmqn",
-"meta": {
-"instanceId": "fb8bc2e315f7f03c97140b30aa454a27bc7883a19000fa1da6e6b571bf56ad6d",
-"templateCredsSetupCompleted": true
-},
 "name": "RAG on living data",
-"tags": [],
 "nodes": [
 {
 "id": "49086cdf-a38c-4cb8-9be9-d3e6ea5bdde5",
@@ -20,7 +14,7 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "X7Jf0zECd3IkQdSw",
+"id": null,
 "name": "OpenAI account"
 }
 },
@@ -90,7 +84,7 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "X7Jf0zECd3IkQdSw",
+"id": null,
 "name": "OpenAI account"
 }
 },
@@ -104,7 +98,6 @@
 524,
 495
 ],
-"webhookId": "74479a54-418f-4de2-b70d-cfb3e3fdd5a7",
 "parameters": {
 "public": true,
 "options": {}
@@ -184,8 +177,8 @@
 },
 "credentials": {
 "supabaseApi": {
-"id": "DjIb4HMTYXhTU8Uc",
-"name": "Supabase (VectorStore)"
+"id": null,
+"name": "Supabase account"
 }
 },
 "typeVersion": 1,
@@ -212,7 +205,7 @@
 },
 "credentials": {
 "notionApi": {
-"id": "ObmaBA0dJss3JJPv",
+"id": null,
 "name": "Notion account"
 }
 },
@@ -298,7 +291,7 @@
 },
 "credentials": {
 "notionApi": {
-"id": "ObmaBA0dJss3JJPv",
+"id": null,
 "name": "Notion account"
 }
 },
@@ -335,7 +328,7 @@
 },
 "credentials": {
 "notionApi": {
-"id": "ObmaBA0dJss3JJPv",
+"id": null,
 "name": "Notion account"
 }
 },
@@ -456,8 +449,8 @@
 },
 "credentials": {
 "supabaseApi": {
-"id": "DjIb4HMTYXhTU8Uc",
-"name": "Supabase (VectorStore)"
+"id": null,
+"name": "Supabase account"
 }
 },
 "typeVersion": 1
@@ -514,8 +507,8 @@
 },
 "credentials": {
 "supabaseApi": {
-"id": "DjIb4HMTYXhTU8Uc",
-"name": "Supabase (VectorStore)"
+"id": null,
+"name": "Supabase account"
 }
 },
 "typeVersion": 1
@@ -627,7 +620,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "51075175-868a-4a3a-9580-5ad55e25ac71",
 "connections": {
 "Limit": {
 "main": [

@@ -1,18 +1,5 @@
 {
-"id": "b0KRVIuuUxE5afHo",
-"meta": {
-"instanceId": "98bf0d6aef1dd8b7a752798121440fb171bf7686b95727fd617f43452393daa3",
-"templateCredsSetupCompleted": true
-},
 "name": "Blog Automation TEMPLATE",
-"tags": [
-{
-"id": "uumvgGHY5e6zEL7V",
-"name": "Published Template",
-"createdAt": "2025-02-10T11:18:10.923Z",
-"updatedAt": "2025-02-10T11:18:10.923Z"
-}
-],
 "nodes": [
 {
 "id": "20e00146-6bda-4a8a-9544-bf7e5fd4e12e",
@@ -36,19 +23,13 @@
 "id": "1be018c7-51fe-4ea2-967d-ce47a2e8795c",
 "name": "urlWordpress",
 "type": "string",
-"value": "SUBDOMAIN.wordpress.com"
+"value": "REPLACE_ME_WORDPRESS_HOST"
 },
 {
 "id": "95377f4f-184b-46a7-94c7-b2313c314cb2",
 "name": "wordpressUsername",
 "type": "string",
-"value": "YourUserName"
-},
-{
-"id": "fdc99dc6-d9b0-4d2f-b770-1d8b6b360cad",
-"name": "wordpressApplicationPassword",
-"type": "string",
-"value": "y0ur app1 p4ss w0rd"
+"value": "REPLACE_ME_WORDPRESS_USERNAME"
 },
 {
 "id": "517cb9ff-24fc-41d6-8bcc-253078f56356",
@@ -144,8 +125,8 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "XeXufn5uZvHp3lcX",
-"name": "Google Sheets account 2"
+"id": null,
+"name": "Google Sheets account"
 }
 },
 "notesInFlow": true,
@@ -187,8 +168,8 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "XeXufn5uZvHp3lcX",
-"name": "Google Sheets account 2"
+"id": null,
+"name": "Google Sheets account"
 }
 },
 "notesInFlow": true,
@@ -208,8 +189,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "66JEQJ5kJel1P9t3",
-"name": "OpenRouter"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.1
@@ -524,8 +505,8 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "XeXufn5uZvHp3lcX",
-"name": "Google Sheets account 2"
+"id": null,
+"name": "Google Sheets account"
 }
 },
 "typeVersion": 4.5
@@ -656,7 +637,7 @@
 ],
 "parameters": {
 "url": "=https://{{ $('Settings').item.json.urlWordpress }}/xmlrpc.php",
-"body": "={{ $json.xmlRequestBody }}",
+"body": "={{ (() => {\n  const secret = 'REPLACE_ME_WORDPRESS_APP_PASSWORD';\n  if (!secret || secret.startsWith('REPLACE_ME_')) {\n    throw new Error('Configure private WordPress authentication in CreatePost.');\n  }\n  const escaped = secret.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');\n  return $json.xmlRequestBody.replace('__WP_PRIVATE_VALUE__', () => escaped);\n})() }}",
 "method": "POST",
 "options": {},
 "sendBody": true,
@@ -963,8 +944,8 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "XeXufn5uZvHp3lcX",
-"name": "Google Sheets account 2"
+"id": null,
+"name": "Google Sheets account"
 }
 },
 "typeVersion": 4.5
@@ -979,7 +960,7 @@
 ],
 "parameters": {
 "mode": "runOnceForEachItem",
-"jsCode": "const username = $('Settings').item.json.wordpressUsername;\nconst password = $('Settings').item.json.wordpressApplicationPassword;\nconst blogId = 0;\nconst published = 1; // 0 = draft, 1 = published\nconst title = $json.row.Title;\nconst text = $json.row.final;\n\n// Helper function to escape XML special characters\nfunction escapeXml(unsafe) {\n return unsafe.replace(/[<>&'\"]/g, (c) => {\n switch (c) {\n case '<': return '&lt;';\n case '>': return '&gt;';\n case '&': return '&amp;';\n case '\\'': return '&apos;';\n case '\"': return '&quot;';\n default: return c;\n }\n });\n}\n\n// Your actual post text, which may contain characters needing escaping\nconst titleEscaped = escapeXml(title);\nconst textEscaped = escapeXml(text);\n\n// Build the XML payload\nconst xmlData = `<?xml version=\"1.0\"?>\n<methodCall>\n <methodName>wp.newPost</methodName>\n <params>\n <param>\n <value><string>${blogId}</string></value>\n </param>\n <param>\n <value><string>${username}</string></value>\n </param>\n <param>\n <value><string>${password}</string></value>\n </param>\n <param>\n <value>\n <struct>\n <member>\n <name>post_title</name>\n <value><string>${titleEscaped}</string></value>\n </member>\n <member>\n <name>post_content</name>\n <value><string>${textEscaped}</string></value>\n </member>\n </struct>\n </value>\n </param>\n <param>\n <value><boolean>${published}</boolean></value>\n </param>\n </params>\n</methodCall>`;\n\n\n// Add a new field called 'myNewField' to the JSON of the item\n$input.item.json.xmlRequestBody = xmlData;\n\nreturn $input.item;"
+"jsCode": "const username = $('Settings').item.json.wordpressUsername;\nconst blogId = 0;\nconst published = 1; // 0 = draft, 1 = published\nconst title = $json.row.Title;\nconst text = $json.row.final;\n\n// Helper function to escape XML special characters\nfunction escapeXml(unsafe) {\n return unsafe.replace(/[<>&'\"]/g, (c) => {\n switch (c) {\n case '<': return '&lt;';\n case '>': return '&gt;';\n case '&': return '&amp;';\n case '\\'': return '&apos;';\n case '\"': return '&quot;';\n default: return c;\n }\n });\n}\n\n// Your actual post text, which may contain characters needing escaping\nconst titleEscaped = escapeXml(title);\nconst textEscaped = escapeXml(text);\n\n// Build the XML payload\nconst xmlData = `<?xml version=\"1.0\"?>\n<methodCall>\n <methodName>wp.newPost</methodName>\n <params>\n <param>\n <value><string>${blogId}</string></value>\n </param>\n <param>\n <value><string>${escapeXml(username)}</string></value>\n </param>\n <param>\n <value><string>__WP_PRIVATE_VALUE__</string></value>\n </param>\n <param>\n <value>\n <struct>\n <member>\n <name>post_title</name>\n <value><string>${titleEscaped}</string></value>\n </member>\n <member>\n <name>post_content</name>\n <value><string>${textEscaped}</string></value>\n </member>\n </struct>\n </value>\n </param>\n <param>\n <value><boolean>${published}</boolean></value>\n </param>\n </params>\n</methodCall>`;\n\n\n// Add a new field called 'myNewField' to the JSON of the item\n$input.item.json.xmlRequestBody = xmlData;\n\nreturn $input.item;"
 },
 "typeVersion": 2
 },
@@ -1095,8 +1076,8 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "XeXufn5uZvHp3lcX",
-"name": "Google Sheets account 2"
+"id": null,
+"name": "Google Sheets account"
 }
 },
 "typeVersion": 4.5
@@ -1165,8 +1146,8 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "XeXufn5uZvHp3lcX",
-"name": "Google Sheets account 2"
+"id": null,
+"name": "Google Sheets account"
 }
 },
 "typeVersion": 4.5
@@ -1261,7 +1242,7 @@
 "color": 3,
 "width": 380,
 "height": 380,
-"content": "## Publish Blog-Post\nUse a generic XMLHttpRequest with subsequent response handling, since the Wordpress node did not work at all."
+"content": "## Publish a post\nSet the WordPress host without https:// and the username in Settings. Configure a private expression for the application password in CreatePost. The request inserts it into the XML at send time. Keep real credentials out of exports and test with a draft site first."
 },
 "typeVersion": 1
 },
@@ -1380,7 +1361,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "7005e556-a7ae-484c-af71-57c75abd3e17",
 "connections": {
 "Config": {
 "main": [

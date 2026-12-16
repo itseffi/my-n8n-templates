@@ -1,4 +1,5 @@
 {
+"name": "Conversational Interviews with AI Agents and n8n Forms",
 "nodes": [
 {
 "id": "d73e5113-119f-4e62-9872-48e6a971d760",
@@ -192,7 +193,6 @@
 1880,
 880
 ],
-"webhookId": "8d849295-ed30-41ab-a17c-464227cec8fb",
 "parameters": {
 "options": {
 "path": "driving-lessons-survey",
@@ -206,7 +206,7 @@
 "values": [
 {
 "fieldLabel": "What is your name?",
-"placeholder": "ie. Sam Smith",
+"placeholder": "Full name",
 "requiredField": true
 }
 ]
@@ -272,7 +272,6 @@
 3580,
 1200
 ],
-"webhookId": "d96bb88d-db84-4a68-8f02-bcff9cb8429e",
 "parameters": {
 "options": {
 "formTitle": "={{ $json.output.question }}",
@@ -407,8 +406,8 @@
 },
 "credentials": {
 "redis": {
-"id": "AbPH1yYQ924bVUqm",
-"name": "Upstash (ai interviewer)"
+"id": null,
+"name": "Redis account"
 }
 },
 "typeVersion": 1
@@ -429,8 +428,8 @@
 },
 "credentials": {
 "redis": {
-"id": "AbPH1yYQ924bVUqm",
-"name": "Upstash (ai interviewer)"
+"id": null,
+"name": "Redis account"
 }
 },
 "typeVersion": 1
@@ -451,8 +450,8 @@
 },
 "credentials": {
 "redis": {
-"id": "AbPH1yYQ924bVUqm",
-"name": "Upstash (ai interviewer)"
+"id": null,
+"name": "Redis account"
 }
 },
 "typeVersion": 1
@@ -473,8 +472,8 @@
 },
 "credentials": {
 "redis": {
-"id": "AbPH1yYQ924bVUqm",
-"name": "Upstash (ai interviewer)"
+"id": null,
+"name": "Redis account"
 }
 },
 "typeVersion": 1
@@ -589,7 +588,6 @@
 4260,
 760
 ],
-"webhookId": "9fdedf1b-e413-4fc3-94a4-9cc24bffff8a",
 "parameters": {
 "operation": "completion",
 "redirectUrl": "=https://<host>/webhook/<uuid-if-using-n8n-cloud>/ai-interview-transcripts/{{ $('UUID').first().json.data }}",
@@ -637,7 +635,6 @@
 4700,
 1240
 ],
-"webhookId": "78df12c4-ccd0-46dd-be0d-4445c2bd04f2",
 "parameters": {
 "path": "ai-interview-transcripts/:session_id",
 "options": {
@@ -715,7 +712,7 @@
 },
 "credentials": {
 "groqApi": {
-"id": "YQVoV5K9FREww7t1",
+"id": null,
 "name": "Groq account"
 }
 },
@@ -826,7 +823,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "FsFwFchwmgtBu5l7",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -893,8 +890,8 @@
 },
 "credentials": {
 "redis": {
-"id": "AbPH1yYQ924bVUqm",
-"name": "Upstash (ai interviewer)"
+"id": null,
+"name": "Redis account"
 }
 },
 "typeVersion": 1
@@ -916,8 +913,8 @@
 },
 "credentials": {
 "redis": {
-"id": "AbPH1yYQ924bVUqm",
-"name": "Upstash (ai interviewer)"
+"id": null,
+"name": "Redis account"
 }
 },
 "executeOnce": true,
@@ -1248,5 +1245,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

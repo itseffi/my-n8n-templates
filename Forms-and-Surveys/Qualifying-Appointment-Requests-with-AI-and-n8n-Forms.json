@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "408f9fb9940c3cb18ffdef0e0150fe342d6e655c3a9fac21f0f644e8bedabcd9"
-},
+"name": "Qualifying Appointment Requests with AI and n8n Forms",
 "nodes": [
 {
 "id": "76589d1c-45f3-4a89-906f-8ef300d34964",
@@ -11,7 +9,6 @@
 -2520,
 -280
 ],
-"webhookId": "5e7637dd-d222-4786-8cdc-7b66cebc1481",
 "parameters": {
 "path": "schedule_appointment",
 "options": {
@@ -24,13 +21,13 @@
 "values": [
 {
 "fieldLabel": "Your Name",
-"placeholder": "eg. Sam Smith",
+"placeholder": "Full name",
 "requiredField": true
 },
 {
 "fieldType": "email",
 "fieldLabel": "Email",
-"placeholder": "eg. sam@example.com",
+"placeholder": "eg. contact@example.invalid",
 "requiredField": true
 },
 {
@@ -53,7 +50,6 @@
 -420,
 -260
 ],
-"webhookId": "8fcc907b-bc2e-4fdf-a829-82c83e677724",
 "parameters": {
 "options": {
 "formTitle": "Appointment Request Sent!"
@@ -72,7 +68,6 @@
 -1260,
 -320
 ],
-"webhookId": "0cd03415-66f8-4c82-8069-5bfd8ea310bd",
 "parameters": {
 "options": {
 "formTitle": "Enter a Date & Time",
@@ -106,7 +101,6 @@
 -1680,
 -240
 ],
-"webhookId": "dcf32f99-8fb7-457a-8a58-ac1a018b1873",
 "parameters": {
 "options": {
 "formTitle": "Before we continue...",
@@ -145,8 +139,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -192,7 +186,6 @@
 -580,
 -260
 ],
-"webhookId": "5f590407-4ab9-4ae6-bb85-38dbe41d6dce",
 "parameters": {
 "sendTo": "={{ $('Get Form Values').first().json.email }}",
 "message": "=<p>Dear {{ $('Get Form Values').first().json.name }},</p>\n<p>Thanks for requesting an appointment. We will review and get back to you shortly.</p>\n<p>Here is the summary of the request that was sent:</p>\n<p>\nName: {{ $('Get Form Values').first().json.name }}<br/>\nEmail: {{ $('Get Form Values').first().json.email }}<br/>\nEnquiry: {{ $('Get Form Values').first().json.enquiry }}<br/>\nSubmitted at: {{ $('Get Form Values').first().json.submittedAt }}\n</p>\n",
@@ -201,7 +194,7 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "Sf5Gfl9NiFTNXFWb",
+"id": null,
 "name": "Gmail account"
 }
 },
@@ -215,7 +208,6 @@
 340,
 -260
 ],
-"webhookId": "ab9c6c5e-334d-44bb-a8fd-a58140bc680d",
 "parameters": {
 "sendTo": "=recipient@example.invalid",
 "message": "=<h2>A new appointment request was submitted!</h2>\n<p>\nRequesting appointment date is <strong>{{ DateTime.fromISO($('Execute Workflow Trigger').item.json.dateTime).format('EEE, dd MMM @ t') }}</strong>.\n</p>\n<p>\nName: {{ $('Execute Workflow Trigger').first().json.name }}<br/>\nEmail: {{ $('Execute Workflow Trigger').first().json.email }}<br/>\nEnquiry Summary: {{ $json.text }}<br/>\nSubmitted at: {{ $('Execute Workflow Trigger').first().json.submittedAt }}\n</p>",
@@ -230,7 +222,7 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "Sf5Gfl9NiFTNXFWb",
+"id": null,
 "name": "Gmail account"
 }
 },
@@ -283,8 +275,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -321,7 +313,7 @@
 },
 "credentials": {
 "googleCalendarOAuth2Api": {
-"id": "kWMxmDbMDDJoYFVK",
+"id": null,
 "name": "Google Calendar account"
 }
 },
@@ -335,7 +327,6 @@
 720,
 -180
 ],
-"webhookId": "5f590407-4ab9-4ae6-bb85-38dbe41d6dce",
 "parameters": {
 "sendTo": "={{ $('Execute Workflow Trigger').first().json.email }}",
 "message": "=<p>Dear {{ $('Execute Workflow Trigger').first().json.name }},</p>\n<p>Unfortunately, we cannot schedule the requested appointment at the requested time.</p>\n<p>Kind regards</p>\n",
@@ -344,7 +335,7 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "Sf5Gfl9NiFTNXFWb",
+"id": null,
 "name": "Gmail account"
 }
 },
@@ -390,7 +381,6 @@
 -2020,
 -160
 ],
-"webhookId": "4353eadb-b7a0-45f2-8dd8-5f6cd882d8d8",
 "parameters": {
 "options": {},
 "operation": "completion",
@@ -407,7 +397,6 @@
 -1260,
 -160
 ],
-"webhookId": "4353eadb-b7a0-45f2-8dd8-5f6cd882d8d8",
 "parameters": {
 "options": {},
 "operation": "completion",
@@ -733,5 +722,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

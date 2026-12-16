@@ -1,10 +1,5 @@
 {
-"id": "ITH6r6UYtlCyUcpj",
-"meta": {
-"instanceId": "b9faf72fe0d7c3be94b3ebff0778790b50b135c336412d28fd4fca2cbbf8d1f5"
-},
 "name": "AI Agent : Google calendar assistant using OpenAI",
-"tags": [],
 "nodes": [
 {
 "id": "2e670a54-f789-4c8b-abba-ae35c458f5ed",
@@ -14,7 +9,6 @@
 -280,
 0
 ],
-"webhookId": "5308edc9-738b-4aae-a789-214e2392579a",
 "parameters": {
 "options": {}
 },
@@ -34,8 +28,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "",
-"name": "OpenAi"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -76,7 +70,7 @@
 },
 "credentials": {
 "googleCalendarOAuth2Api": {
-"id": "",
+"id": null,
 "name": "Google Calendar account"
 }
 },
@@ -110,7 +104,7 @@
 },
 "credentials": {
 "googleCalendarOAuth2Api": {
-"id": "",
+"id": null,
 "name": "Google Calendar account"
 }
 },
@@ -253,7 +247,6 @@
 "callerPolicy": "workflowsFromSameOwner",
 "executionOrder": "v1"
 },
-"versionId": "25b51038-e103-4be6-bcd1-64df4b90d4c6",
 "connections": {
 "Calendar AI Agent": {
 "main": [

@@ -1,4 +1,5 @@
 {
+"name": "Query Perplexity AI from your n8n workflows",
 "nodes": [
 {
 "id": "293b70f0-06e8-4db5-befd-bfaed1f3575a",
@@ -95,12 +96,12 @@
 },
 "credentials": {
 "httpBasicAuth": {
-"id": "yEocL0NSpUWzMsHG",
-"name": "Perplexity"
+"id": null,
+"name": "Basic auth account"
 },
 "httpHeaderAuth": {
-"id": "TngzgS09J1YvLIXl",
-"name": "Perplexity"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -116,7 +117,7 @@
 "parameters": {
 "width": 480,
 "height": 300,
-"content": "## Credentials Setup\n\n1/ Go to the perplexity dashboard, purchase some credits and create an API Key\n\nhttps://www.perplexity.ai/settings/api\n\n2/ In the perplexity Request node, use Generic Credentials, Header Auth. \n\nFor the name, use the value \"Authorization\"\nAnd for the value \"Bearer pplx-e4...59ea\" (Your Perplexity Api Key)\n\n"
+"content": "## Credentials Setup\n\n1/ Go to the perplexity dashboard, purchase some credits and create an API Key\n\nhttps://www.perplexity.ai/settings/api\n\n2/ In the perplexity Request node, use Generic Credentials, Header Auth. \n\nFor the name, use the value \"Authorization\"\nSet the credential value to the Bearer scheme followed by a space and your Perplexity key. Keep the key in the n8n credential."
 },
 "typeVersion": 1
 },
@@ -172,5 +173,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

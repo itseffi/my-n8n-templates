@@ -1,11 +1,5 @@
 {
-"id": "DvP6IHWymTIVg8Up",
-"meta": {
-"instanceId": "b9faf72fe0d7c3be94b3ebff0778790b50b135c336412d28fd4fca2cbbf8d1f5",
-"templateCredsSetupCompleted": true
-},
 "name": "Store Notion's Pages as Vector Documents into Supabase with OpenAI",
-"tags": [],
 "nodes": [
 {
 "id": "495609cd-4ca0-426d-8413-69e771398188",
@@ -218,7 +212,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "77f6b6f7-d699-4a7e-b3e7-fe8a60bde7ba",
 "connections": {
 "Token Splitter": {
 "ai_textSplitter": [

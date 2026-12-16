@@ -1,9 +1,5 @@
 {
-"meta": {
-"instanceId": "2b1cc1a8b0a2fb9caab11ab2d5eb3712f9973066051b2e898cf4041a1f2a7757",
-"templateId": "2324",
-"templateCredsSetupCompleted": true
-},
+"name": "AI Web Researcher for Sales",
 "nodes": [
 {
 "id": "71b06728-7f59-49e3-9365-3281189a6659",
@@ -61,8 +57,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "FMTQypGcsAwaRQdC",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -79,7 +75,7 @@
 "name": "get_website_content",
 "source": "parameter",
 "description": "This tool will return the text from the given URL. ",
-"workflowJson": "{\n \"meta\": {\n \"templateCredsSetupCompleted\": true,\n \"instanceId\": \"2b1cc1a8b0a2fb9caab11ab2d5eb3712f9973066051b2e898cf4041a1f2a7757\"\n },\n \"nodes\": [\n {\n \"parameters\": {},\n \"id\": \"475eaf3c-7e11-457e-8b72-4d3e683e2f80\",\n \"name\": \"Execute Workflow Trigger\",\n \"type\": \"n8n-nodes-base.executeWorkflowTrigger\",\n \"typeVersion\": 1,\n \"position\": [\n 260,\n 340\n ]\n },\n {\n \"parameters\": {\n \"url\": \"={{ $json.query.url }}\",\n \"options\": {}\n },\n \"id\": \"321fbc74-d749-4f9b-954e-7cad37601ddf\",\n \"name\": \"Visit Website\",\n \"type\": \"n8n-nodes-base.httpRequest\",\n \"typeVersion\": 4.2,\n \"position\": [\n 440,\n 340\n ]\n },\n {\n \"parameters\": {\n \"operation\": \"extractHtmlContent\",\n \"extractionValues\": {\n \"values\": [\n {\n \"key\": \"body\",\n \"cssSelector\": \"html\",\n \"skipSelectors\": \"head\"\n }\n ]\n },\n \"options\": {\n \"cleanUpText\": true\n }\n },\n \"id\": \"6e51732a-4999-4805-838b-f692e9965197\",\n \"name\": \"HTML\",\n \"type\": \"n8n-nodes-base.html\",\n \"typeVersion\": 1.2,\n \"position\": [\n 620,\n 340\n ]\n }\n ],\n \"connections\": {\n \"Execute Workflow Trigger\": {\n \"main\": [\n [\n {\n \"node\": \"Visit Website\",\n \"type\": \"main\",\n \"index\": 0\n }\n ]\n ]\n },\n \"Visit Website\": {\n \"main\": [\n [\n {\n \"node\": \"HTML\",\n \"type\": \"main\",\n \"index\": 0\n }\n ]\n ]\n }\n },\n \"pinData\": {\n \"Execute Workflow Trigger\": [\n {\n \"query\": {\n \"url\": \"https://www.lemlist.com\"\n }\n }\n ]\n }\n}",
+"workflowJson": "{\"nodes\":[{\"parameters\":{},\"id\":\"475eaf3c-7e11-457e-8b72-4d3e683e2f80\",\"name\":\"Execute Workflow Trigger\",\"type\":\"n8n-nodes-base.executeWorkflowTrigger\",\"typeVersion\":1,\"position\":[260,340]},{\"parameters\":{\"url\":\"={{ $json.query.url }}\",\"options\":{}},\"id\":\"321fbc74-d749-4f9b-954e-7cad37601ddf\",\"name\":\"Visit Website\",\"type\":\"n8n-nodes-base.httpRequest\",\"typeVersion\":4.2,\"position\":[440,340]},{\"parameters\":{\"operation\":\"extractHtmlContent\",\"extractionValues\":{\"values\":[{\"key\":\"body\",\"cssSelector\":\"html\",\"skipSelectors\":\"head\"}]},\"options\":{\"cleanUpText\":true}},\"id\":\"6e51732a-4999-4805-838b-f692e9965197\",\"name\":\"HTML\",\"type\":\"n8n-nodes-base.html\",\"typeVersion\":1.2,\"position\":[620,340]}],\"connections\":{\"Execute Workflow Trigger\":{\"main\":[[{\"node\":\"Visit Website\",\"type\":\"main\",\"index\":0}]]},\"Visit Website\":{\"main\":[[{\"node\":\"HTML\",\"type\":\"main\",\"index\":0}]]}},\"pinData\":{},\"active\":false}",
 "jsonSchemaExample": "{\n\t\"url\": \"https://www.lemlist.com\"\n}",
 "specifyInputSchema": true,
 "responsePropertyName": "body"
@@ -99,7 +95,7 @@
 },
 "credentials": {
 "serpApi": {
-"id": "ECK6FimAloRJOZMG",
+"id": null,
 "name": "SerpAPI account"
 }
 },
@@ -352,7 +348,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "GC2OQl3Jvy543LT2",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -422,7 +418,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "GC2OQl3Jvy543LT2",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -552,7 +548,7 @@
 "name": "search_google",
 "source": "parameter",
 "description": "Call this tool to get results from a google search.",
-"workflowJson": "{\n \"meta\": {\n \"templateCredsSetupCompleted\": true,\n \"instanceId\": \"2b1cc1a8b0a2fb9caab11ab2d5eb3712f9973066051b2e898cf4041a1f2a7757\"\n },\n \"nodes\": [\n {\n \"parameters\": {},\n \"id\": \"fbb17d8d-e2dc-46ae-aba4-8c27cc9d8766\",\n \"name\": \"Execute Workflow Trigger\",\n \"type\": \"n8n-nodes-base.executeWorkflowTrigger\",\n \"typeVersion\": 1,\n \"position\": [\n 20,\n 460\n ]\n },\n {\n \"parameters\": {\n \"url\": \"https://app.scrapingbee.com/api/v1/store/google\",\n \"authentication\": \"genericCredentialType\",\n \"genericAuthType\": \"httpQueryAuth\",\n \"sendQuery\": true,\n \"queryParameters\": {\n \"parameters\": [\n {\n \"name\": \"search\",\n \"value\": \"={{ $json.query.google_search_query }}\"\n },\n {\n \"name\": \"language\",\n \"value\": \"en\"\n },\n {\n \"name\": \"nb_results\",\n \"value\": \"5\"\n }\n ]\n },\n \"options\": {}\n },\n \"id\": \"b938a2bd-030e-46d7-adee-4e3c85cfc1b3\",\n \"name\": \"Search Google\",\n \"type\": \"n8n-nodes-base.httpRequest\",\n \"typeVersion\": 4.2,\n \"position\": [\n 300,\n 460\n ],\n \"credentials\": {\n \"httpQueryAuth\": {\n \"id\": \"Pb2CIMT0tN838QPy\",\n \"name\": \"ScrapingBee\"\n }\n }\n },\n {\n \"parameters\": {\n \"assignments\": {\n \"assignments\": [\n {\n \"id\": \"096fee70-444e-4948-816c-752b20786062\",\n \"name\": \"response\",\n \"value\": \"={{ $json.organic_results }}\",\n \"type\": \"array\"\n }\n ]\n },\n \"options\": {}\n },\n \"id\": \"c5db1fb6-d875-47d2-97db-287777583f22\",\n \"name\": \"Response\",\n \"type\": \"n8n-nodes-base.set\",\n \"typeVersion\": 3.3,\n \"position\": [\n 520,\n 460\n ]\n }\n ],\n \"connections\": {\n \"Execute Workflow Trigger\": {\n \"main\": [\n [\n {\n \"node\": \"Search Google\",\n \"type\": \"main\",\n \"index\": 0\n }\n ]\n ]\n },\n \"Search Google\": {\n \"main\": [\n [\n {\n \"node\": \"Response\",\n \"type\": \"main\",\n \"index\": 0\n }\n ]\n ]\n }\n },\n \"pinData\": {\n \"Execute Workflow Trigger\": [\n {\n \"query\": {\n \"google_search_query\": \"site:lemlist.com pricing\"\n }\n }\n ]\n }\n}",
+"workflowJson": "{\"nodes\":[{\"parameters\":{},\"id\":\"fbb17d8d-e2dc-46ae-aba4-8c27cc9d8766\",\"name\":\"Execute Workflow Trigger\",\"type\":\"n8n-nodes-base.executeWorkflowTrigger\",\"typeVersion\":1,\"position\":[20,460]},{\"parameters\":{\"url\":\"https://app.scrapingbee.com/api/v1/store/google\",\"authentication\":\"genericCredentialType\",\"genericAuthType\":\"httpQueryAuth\",\"sendQuery\":true,\"queryParameters\":{\"parameters\":[{\"name\":\"search\",\"value\":\"={{ $json.query.google_search_query }}\"},{\"name\":\"language\",\"value\":\"en\"},{\"name\":\"nb_results\",\"value\":\"5\"}]},\"options\":{}},\"id\":\"b938a2bd-030e-46d7-adee-4e3c85cfc1b3\",\"name\":\"Search Google\",\"type\":\"n8n-nodes-base.httpRequest\",\"typeVersion\":4.2,\"position\":[300,460],\"credentials\":{\"httpQueryAuth\":{\"id\":null,\"name\":\"Query auth account\"}}},{\"parameters\":{\"assignments\":{\"assignments\":[{\"id\":\"096fee70-444e-4948-816c-752b20786062\",\"name\":\"response\",\"value\":\"={{ $json.organic_results }}\",\"type\":\"array\"}]},\"options\":{}},\"id\":\"c5db1fb6-d875-47d2-97db-287777583f22\",\"name\":\"Response\",\"type\":\"n8n-nodes-base.set\",\"typeVersion\":3.3,\"position\":[520,460]}],\"connections\":{\"Execute Workflow Trigger\":{\"main\":[[{\"node\":\"Search Google\",\"type\":\"main\",\"index\":0}]]},\"Search Google\":{\"main\":[[{\"node\":\"Response\",\"type\":\"main\",\"index\":0}]]}},\"pinData\":{},\"active\":false}",
 "jsonSchemaExample": "{\n\t\"google_search_query\": \"site:lemlist.com pricing\"\n}",
 "specifyInputSchema": true
 },
@@ -739,5 +735,6 @@ null,
 ]
 ]
 }
-}
+},
+"active": false
 }

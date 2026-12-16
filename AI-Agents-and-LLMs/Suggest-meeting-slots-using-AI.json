@@ -1,10 +1,5 @@
 {
-"id": "slP122GjD9meGkS6",
-"meta": {
-"instanceId": "178ef8a5109fc76c716d40bcadb720c455319f7b7a3fd5a39e4f336a091f524a"
-},
 "name": "Calendar_scheduling",
-"tags": [],
 "nodes": [
 {
 "id": "bd1dae81-daea-4539-bf1d-38eb9a2bd2f0",
@@ -29,7 +24,7 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "kLFedNEM8Zwkergv",
+"id": null,
 "name": "Gmail account"
 }
 },
@@ -51,8 +46,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "wJtZwsVKW5v6R2Iy",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -88,8 +83,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "wJtZwsVKW5v6R2Iy",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -149,7 +144,7 @@
 },
 "credentials": {
 "googleCalendarOAuth2Api": {
-"id": "s95HsHIMB7oK0dAH",
+"id": null,
 "name": "Google Calendar account"
 }
 },
@@ -385,7 +380,7 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "kLFedNEM8Zwkergv",
+"id": null,
 "name": "Gmail account"
 }
 },
@@ -409,7 +404,7 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "kLFedNEM8Zwkergv",
+"id": null,
 "name": "Gmail account"
 }
 },
@@ -437,7 +432,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "0cf0768b-ddc0-42a3-9c84-f93d43c66dc7",
 "connections": {
 "Sort": {
 "main": [

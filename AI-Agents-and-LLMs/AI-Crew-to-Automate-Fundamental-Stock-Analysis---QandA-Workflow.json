@@ -1,11 +1,5 @@
 {
-"id": "tMiRJYDrXzpKysTX",
-"meta": {
-"instanceId": "2723a3a635131edfcb16103f3d4dbaadf3658e386b4762989cbf49528dccbdbd",
-"templateId": "1960"
-},
 "name": "Stock Q&A Workflow",
-"tags": [],
 "nodes": [
 {
 "id": "ec3b86be-4113-4fd5-8365-02adb67693e9",
@@ -20,8 +14,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "fOF5kro9BJ6KMQ7n",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -103,9 +97,8 @@
 1620,
 420
 ],
-"webhookId": "679f4afb-189e-4f04-9dc0-439eec2ec5f1",
 "parameters": {
-"path": "19f5499a-3083-4783-93a0-e8ed76a9f742",
+"path": "REPLACE_ME_WEBHOOK_PATH",
 "options": {},
 "httpMethod": "POST",
 "responseMode": "responseNode"
@@ -143,7 +136,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "1tsDIpjUaKbXy0be",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -191,8 +184,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "fOF5kro9BJ6KMQ7n",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -227,13 +220,13 @@
 "qdrantCollection": {
 "__rl": true,
 "mode": "id",
-"value": "=crowd"
+"value": "REPLACE_ME_QDRANT_COLLECTION"
 }
 },
 "credentials": {
 "qdrantApi": {
-"id": "U5CpjAgFeXziP3I1",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 1
@@ -255,8 +248,8 @@
 },
 "credentials": {
 "qdrantApi": {
-"id": "U5CpjAgFeXziP3I1",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 1
@@ -274,8 +267,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "fOF5kro9BJ6KMQ7n",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -297,10 +290,9 @@
 "typeVersion": 1
 }
 ],
-"active": true,
+"active": false,
 "pinData": {},
 "settings": {},
-"versionId": "463aec94-26a6-436d-8732-fc01d637c6ae",
 "connections": {
 "Webhook1": {
 "main": [

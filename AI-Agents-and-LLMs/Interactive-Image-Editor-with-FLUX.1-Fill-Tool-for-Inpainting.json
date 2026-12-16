@@ -1,11 +1,5 @@
 {
-"id": "OvuZIXwt9mdU2JGK",
-"meta": {
-"instanceId": "fb924c73af8f703905bc09c9ee8076f48c17b596ed05b18c0ff86915ef8a7c4a",
-"templateCredsSetupCompleted": true
-},
 "name": "FLUX-fill standalone",
-"tags": [],
 "nodes": [
 {
 "id": "9f051c89-0243-48fb-baa4-666af3fe54b3",
@@ -45,7 +39,6 @@
 920,
 680
 ],
-"webhookId": "90f31c1f-6707-4f2f-b525-d3961432cd81",
 "parameters": {
 "amount": 3
 },
@@ -154,8 +147,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "4eQN9wBw8SniKcPw",
-"name": "bfl-FLUX"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -185,8 +178,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "4eQN9wBw8SniKcPw",
-"name": "bfl-FLUX"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -276,7 +269,7 @@
 "id": "20c39c67-3cf8-4e29-b871-3202f2e20a3c",
 "name": "Images",
 "type": "array",
-"value": "={{\n[\n{\"url\":\"https://byuroscope.fra1.digitaloceanspaces.com/nc/uploads/noco/fluxtest/creative-arrangement-minimalist-podium_23-2148959328.jpg\",\n \"title\":\"Stage\" },\n{\"url\":\"https://byuroscope.fra1.digitaloceanspaces.com/nc/uploads/noco/fluxtest/Standing-Big-Paper-Bag-Mockup.jpg\",\n \"title\":\"Paper Bag\" },\n{\"url\":\"https://byuroscope.fra1.digitaloceanspaces.com/nc/uploads/noco/fluxtest/Ceramic-Mug-on-Table-Mockup.jpg\",\n \"title\":\"Big Mug\" },\n{\"url\":\"https://byuroscope.fra1.digitaloceanspaces.com/nc/uploads/noco/fluxtest/Transparent-Bottle-on-Sunny-Beach-Mockup-D.jpg\",\n \"title\":\"Transparent-Bottle\" },\n{\"url\":\"https://byuroscope.fra1.digitaloceanspaces.com/nc/uploads/noco/fluxtest/skin-products-arrangement-wooden-blocks_23-2148761445.jpg\",\n \"title\":\"Cosmetics\" }\n]\n}}"
+"value": "={{\n[\n{\"url\":\"REPLACE_ME_MOCKUP_URL\",\n \"title\":\"Stage\" },\n{\"url\":\"REPLACE_ME_MOCKUP_URL_2\",\n \"title\":\"Paper Bag\" },\n{\"url\":\"REPLACE_ME_MOCKUP_URL_3\",\n \"title\":\"Big Mug\" },\n{\"url\":\"REPLACE_ME_MOCKUP_URL_4\",\n \"title\":\"Transparent-Bottle\" },\n{\"url\":\"REPLACE_ME_MOCKUP_URL_5\",\n \"title\":\"Cosmetics\" }\n]\n}}"
 }
 ]
 }
@@ -291,7 +284,6 @@
 260,
 120
 ],
-"webhookId": "9c864ee6-e4d3-46e7-98d4-bea43739963e",
 "parameters": {
 "path": "flux-fill",
 "options": {},
@@ -373,17 +365,14 @@
 "typeVersion": 1
 }
 ],
-"active": true,
-"pinData": {
-"Webhook": []
-},
+"active": false,
+"pinData": {},
 "settings": {
 "callerPolicy": "workflowsFromSameOwner",
 "executionOrder": "v1",
 "executionTimeout": 120,
 "saveDataSuccessExecution": "all"
 },
-"versionId": "6d4112be-fb6f-4702-ac5f-2c49ff0117d4",
 "connections": {
 "Merge": {
 "main": [

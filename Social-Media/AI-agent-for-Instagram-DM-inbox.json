@@ -1,18 +1,5 @@
 {
-"id": "qww129cm4TM9N8Ru",
-"meta": {
-"instanceId": "038da3428bba4563b42be267feeca21b4922693db254331ac640a5c56ee7cadf",
-"templateCredsSetupCompleted": true
-},
 "name": "InstaTest",
-"tags": [
-{
-"id": "8PlqXsDyqVlHJ7RC",
-"name": "AI",
-"createdAt": "2024-07-10T14:12:10.657Z",
-"updatedAt": "2024-07-10T14:12:10.657Z"
-}
-],
 "nodes": [
 {
 "id": "51dcaa84-d1f9-4abc-aebc-24a06801e42d",
@@ -78,8 +65,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "HxWZhtJcnqTXVHAA",
-"name": "General"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -121,7 +108,6 @@
 900,
 620
 ],
-"webhookId": "68d3fbc9-6e49-4bdc-851c-2a532be911ab",
 "parameters": {
 "path": "instagram_chat",
 "options": {},
@@ -206,12 +192,11 @@
 "typeVersion": 1
 }
 ],
-"active": true,
+"active": false,
 "pinData": {},
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "2f36fc7a-0a69-4af3-a958-25e9d278f058",
 "connections": {
 "AI Agent": {
 "main": [

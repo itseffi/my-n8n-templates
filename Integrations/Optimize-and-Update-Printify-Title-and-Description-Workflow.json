@@ -1,24 +1,5 @@
 {
-"id": "1V1gcK6vyczRqdZC",
-"meta": {
-"instanceId": "d868e3d040e7bda892c81b17cf446053ea25d2556fcef89cbe19dd61a3e876e9",
-"templateCredsSetupCompleted": true
-},
 "name": "Printify Automation - Update Title and Description",
-"tags": [
-{
-"id": "NBHymnfw5EIluMXO",
-"name": "Printify",
-"createdAt": "2024-11-27T18:26:34.584Z",
-"updatedAt": "2024-11-27T18:26:34.584Z"
-},
-{
-"id": "QsH2EXuw2e7YCv0K",
-"name": "OpenAI",
-"createdAt": "2024-11-15T04:05:20.872Z",
-"updatedAt": "2024-11-15T04:05:20.872Z"
-}
-],
 "nodes": [
 {
 "id": "313b16dc-2583-42f3-a0f7-487e75d7a7ec",
@@ -47,8 +28,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "vBaDp4RbmXnEx2rj",
-"name": "Printify Auth"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -69,8 +50,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "vBaDp4RbmXnEx2rj",
-"name": "Printify Auth"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -170,8 +151,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "vBaDp4RbmXnEx2rj",
-"name": "Printify Auth"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -280,8 +261,8 @@
 },
 "credentials": {
 "googleSheetsTriggerOAuth2Api": {
-"id": "qrn9YcLkT3BSPIPA",
-"name": "Google Sheets Trigger"
+"id": null,
+"name": "Google Sheets Trigger account"
 }
 },
 "typeVersion": 1
@@ -302,8 +283,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "vBaDp4RbmXnEx2rj",
-"name": "Printify Auth"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -464,8 +445,8 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "IpY8N9VFCXJLC1hv",
-"name": "Google Sheets Account"
+"id": null,
+"name": "Google Sheets account"
 }
 },
 "typeVersion": 4.3
@@ -646,8 +627,8 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "IpY8N9VFCXJLC1hv",
-"name": "Google Sheets Account"
+"id": null,
+"name": "Google Sheets account"
 }
 },
 "typeVersion": 4.5
@@ -856,8 +837,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "ysxujEYFiY5ozRTS",
-"name": "OpenAI Account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.3
@@ -897,12 +878,11 @@
 "typeVersion": 2.2
 }
 ],
-"active": true,
+"active": false,
 "pinData": {},
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "62c1c130-55a2-4a4c-8695-8b59a626f1fe",
 "connections": {
 "If": {
 "main": [

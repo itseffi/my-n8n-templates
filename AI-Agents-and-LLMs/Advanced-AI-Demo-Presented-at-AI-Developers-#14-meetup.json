@@ -1,8 +1,5 @@
 {
-"meta": {
-"instanceId": "84ba6d895254e080ac2b4916d987aa66b000f88d4d919a6b9c76848f9b8a7616",
-"templateId": "2358"
-},
+"name": "Advanced AI Demo Presented at AI Developers #14 meetup",
 "nodes": [
 {
 "id": "fb774d11-da48-4481-ad4e-8c93274f123e",
@@ -261,8 +258,8 @@
 "pineconeIndex": {
 "__rl": true,
 "mode": "list",
-"value": "whitepapers",
-"cachedResultName": "whitepapers"
+"value": "REPLACE_ME_PINECONE_INDEX",
+"cachedResultName": "REPLACE_ME_PINECONE_INDEX"
 }
 },
 "typeVersion": 1
@@ -457,8 +454,8 @@
 "pineconeIndex": {
 "__rl": true,
 "mode": "list",
-"value": "whitepapers",
-"cachedResultName": "whitepapers"
+"value": "REPLACE_ME_PINECONE_INDEX",
+"cachedResultName": "REPLACE_ME_PINECONE_INDEX"
 }
 },
 "typeVersion": 1
@@ -484,7 +481,7 @@
 "values": [
 {
 "name": "userName",
-"description": "The full name of the user making the appointment. Like John Doe"
+"description": "The full name of the user making the appointment. Use their full name"
 },
 {
 "name": "startTime",
@@ -511,7 +508,6 @@
 5600,
 620
 ],
-"webhookId": "c348693e-9c43-4bf2-90a5-23786273e809",
 "parameters": {
 "public": true,
 "options": {
@@ -579,7 +575,7 @@
 ],
 "parameters": {
 "labelIds": [
-"Label_4763053241338138112"
+"REPLACE_ME_GMAIL_LABEL_ID"
 ],
 "messageId": "={{ $json.id }}",
 "operation": "addLabels"
@@ -619,7 +615,7 @@
 ],
 "parameters": {
 "labelIds": [
-"Label_6822395192337188416"
+"REPLACE_ME_GMAIL_LABEL_ID_2"
 ],
 "messageId": "={{ $json.id }}",
 "operation": "addLabels"
@@ -660,9 +656,8 @@
 1860,
 460
 ],
-"webhookId": "74facfd7-0f51-4605-9724-2c300594fcf9",
 "parameters": {
-"path": "74facfd7-0f51-4605-9724-2c300594fcf9",
+"path": "REPLACE_ME_WEBHOOK_PATH",
 "options": {}
 },
 "typeVersion": 2
@@ -923,5 +918,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

@@ -1,11 +1,5 @@
 {
-"id": "P307QnrxpA1ddsM5",
-"meta": {
-"instanceId": "fb924c73af8f703905bc09c9ee8076f48c17b596ed05b18c0ff86915ef8a7c4a",
-"templateCredsSetupCompleted": true
-},
 "name": "Generate SQL queries from schema only - AI-powered",
-"tags": [],
 "nodes": [
 {
 "id": "b7c3ca47-11b3-4378-81fa-68b2f56b295e",
@@ -23,8 +17,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "rveqdSfp7pCRON1T",
-"name": "OpenAI Account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -68,8 +62,8 @@
 },
 "credentials": {
 "mySql": {
-"id": "ICakJ1LRuVl4dRTs",
-"name": "db4free TTT account"
+"id": null,
+"name": "MySQL account"
 }
 },
 "typeVersion": 2.4
@@ -89,8 +83,8 @@
 },
 "credentials": {
 "mySql": {
-"id": "ICakJ1LRuVl4dRTs",
-"name": "db4free TTT account"
+"id": null,
+"name": "MySQL account"
 }
 },
 "typeVersion": 2.4
@@ -170,7 +164,6 @@
 440,
 420
 ],
-"webhookId": "c308dec7-655c-4b79-832e-991bd8ea891f",
 "parameters": {
 "options": {}
 },
@@ -503,8 +496,8 @@
 },
 "credentials": {
 "mySql": {
-"id": "ICakJ1LRuVl4dRTs",
-"name": "db4free TTT account"
+"id": null,
+"name": "MySQL account"
 }
 },
 "typeVersion": 2.4
@@ -553,7 +546,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "15049b13-91cb-46bd-a7a0-ad648b6f667a",
 "connections": {
 "AI Agent": {
 "main": [

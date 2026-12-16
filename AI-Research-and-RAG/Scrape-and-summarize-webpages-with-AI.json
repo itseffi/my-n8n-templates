@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "408f9fb9940c3cb18ffdef0e0150fe342d6e655c3a9fac21f0f644e8bedabcd9"
-},
+"name": "Scrape and summarize webpages with AI",
 "nodes": [
 {
 "id": "67850bd7-f9f4-4d5b-8c9e-bd1451247ba6",
@@ -217,8 +215,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "8gccIjcuf3gvaoEr",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -392,5 +390,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

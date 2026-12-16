@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "f4f5d195bb2162a0972f737368404b18be694648d365d6c6771d7b4909d28167"
-},
+"name": "Extract and process information directly from PDF using Claude and Gemini",
 "nodes": [
 {
 "id": "b6cd232e-e82e-457b-9f03-c010b3eba148",
@@ -48,7 +46,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "AUEpxwlqBJghNMtb",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -74,12 +72,12 @@
 },
 "credentials": {
 "anthropicApi": {
-"id": "eOt6Ois0jSizRFMJ",
+"id": null,
 "name": "Anthropic account"
 },
 "googlePalmApi": {
-"id": "IQrjvfoUd5LUft3b",
-"name": "Google Gemini(PaLM) Api account"
+"id": null,
+"name": "Google Gemini account"
 }
 },
 "typeVersion": 4.2
@@ -117,7 +115,7 @@
 },
 "credentials": {
 "anthropicApi": {
-"id": "eOt6Ois0jSizRFMJ",
+"id": null,
 "name": "Anthropic account"
 }
 },
@@ -278,5 +276,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

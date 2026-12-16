@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "cd478e616d2616186f4f92b70cfe0c2ed95b5b209f749f2b873b38bdc56c47c9"
-},
+"name": "Manipulate PDF with Adobe developer API",
 "nodes": [
 {
 "id": "f4b1bdd8-654d-4643-a004-ff1b2f32b5ae",
@@ -53,8 +51,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "PU8GmSwXswwM1Fzq",
-"name": "Adobe API calls"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.1
@@ -139,13 +137,13 @@
 1180
 ],
 "parameters": {
-"path": "/valerian/w/prod/_freelance/ADEZIF/AI/Source data/Brochures pour GPT/Brochure 3M/3M_doc_emballage VERSION FINALE.pdf",
+"path": "REPLACE_ME_DROPBOX_PDF_PATH",
 "operation": "download",
 "authentication": "oAuth2"
 },
 "credentials": {
 "dropboxOAuth2Api": {
-"id": "9",
+"id": null,
 "name": "Dropbox account"
 }
 },
@@ -219,8 +217,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "PU8GmSwXswwM1Fzq",
-"name": "Adobe API calls"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.1
@@ -233,7 +231,6 @@
 2860,
 580
 ],
-"webhookId": "ed00a9a8-d599-4a98-86f8-a15176352c0a",
 "parameters": {
 "unit": "seconds",
 "amount": 5
@@ -265,8 +262,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "PU8GmSwXswwM1Fzq",
-"name": "Adobe API calls"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.1
@@ -440,8 +437,8 @@
 },
 "credentials": {
 "httpCustomAuth": {
-"id": "djeOoXpBafK4aiGX",
-"name": "Adobe API"
+"id": null,
+"name": "Custom auth account"
 }
 },
 "typeVersion": 4.1
@@ -649,5 +646,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

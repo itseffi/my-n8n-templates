@@ -1,11 +1,5 @@
 {
-"id": "fqQcmSdoVqnPeGHj",
-"meta": {
-"instanceId": "a4bfc93e975ca233ac45ed7c9227d84cf5a2329310525917adaf3312e10d5462",
-"templateCredsSetupCompleted": true
-},
 "name": "OpenAI Personal Shopper with RAG and WooCommerce",
-"tags": [],
 "nodes": [
 {
 "id": "635901e5-4afd-4c81-a63e-52f1b863a025",
@@ -15,7 +9,6 @@
 -200,
 280
 ],
-"webhookId": "bd3a878c-50b0-4d92-906f-e768a65c1485",
 "parameters": {
 "options": {}
 },
@@ -88,8 +81,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "CDX6QM4gLYanh0P4",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -121,14 +114,14 @@
 "qdrantCollection": {
 "__rl": true,
 "mode": "list",
-"value": "scarperia",
-"cachedResultName": "scarperia"
+"value": "REPLACE_ME_QDRANT_COLLECTION",
+"cachedResultName": "REPLACE_ME_QDRANT_COLLECTION"
 }
 },
 "credentials": {
 "qdrantApi": {
-"id": "iyQ6MQiVaF3VMBmt",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 1
@@ -146,8 +139,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "CDX6QM4gLYanh0P4",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.1
@@ -165,8 +158,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "CDX6QM4gLYanh0P4",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -191,7 +184,7 @@
 },
 "credentials": {
 "wooCommerceApi": {
-"id": "d4EQtVORkOCNQZAm",
+"id": null,
 "name": "WooCommerce account"
 }
 },
@@ -228,8 +221,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "CDX6QM4gLYanh0P4",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.1
@@ -262,7 +255,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "HEy5EuZkgPZVEa9w",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -293,7 +286,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "HEy5EuZkgPZVEa9w",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -312,8 +305,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "CDX6QM4gLYanh0P4",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.1
@@ -386,8 +379,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "qhny6r5ql9wwotpn",
-"name": "Qdrant API (Hetzner)"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -421,14 +414,14 @@
 "qdrantCollection": {
 "__rl": true,
 "mode": "list",
-"value": "scarperia",
-"cachedResultName": "scarperia"
+"value": "REPLACE_ME_QDRANT_COLLECTION",
+"cachedResultName": "REPLACE_ME_QDRANT_COLLECTION"
 }
 },
 "credentials": {
 "qdrantApi": {
-"id": "iyQ6MQiVaF3VMBmt",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 1
@@ -504,7 +497,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "47513e11-8e9f-4b7c-b3de-e15cf00a1200",
 "connections": {
 "RAG": {
 "ai_tool": [

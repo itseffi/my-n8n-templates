@@ -1,11 +1,5 @@
 {
-"id": "gP9EsxKN5agUGzDS",
-"meta": {
-"instanceId": "73d9d5380db181d01f4e26492c771d4cb5c4d6d109f18e2621cf49cac4c50763",
-"templateCredsSetupCompleted": true
-},
 "name": "Automate Pinterest Analysis & AI-Powered Content Suggestions With Pinterest API",
-"tags": [],
 "nodes": [
 {
 "id": "7f582bb4-97cd-458e-a7b7-b518c5b8a4ca",
@@ -25,8 +19,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "95QGJD3XSz0piaNU",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.2
@@ -57,7 +51,7 @@
 },
 "credentials": {
 "airtableTokenApi": {
-"id": "0ApVmNsLu7aFzQD6",
+"id": null,
 "name": "Airtable Personal Access Token account"
 }
 },
@@ -81,8 +75,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "95QGJD3XSz0piaNU",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.2
@@ -123,22 +117,22 @@
 }
 },
 "sendBody": true,
-"sendHeaders": true,
+"sendHeaders": false,
 "bodyParameters": {
 "parameters": [
 {}
 ]
 },
-"headerParameters": {
-"parameters": [
-{
-"name": "Authorization",
-"value": "Bearer "
-}
-]
-}
+"authentication": "genericCredentialType",
+"genericAuthType": "httpHeaderAuth"
 },
-"typeVersion": 4.2
+"typeVersion": 4.2,
+"credentials": {
+"httpHeaderAuth": {
+"id": null,
+"name": "Header auth account"
+}
+}
 },
 {
 "id": "1e6d00fe-2b32-4d46-a230-063254ebab74",
@@ -306,7 +300,7 @@
 },
 "credentials": {
 "airtableTokenApi": {
-"id": "0ApVmNsLu7aFzQD6",
+"id": null,
 "name": "Airtable Personal Access Token account"
 }
 },
@@ -354,7 +348,6 @@
 1220,
 -440
 ],
-"webhookId": "f149c1b5-c028-4dff-9d22-a72951f2ef91",
 "parameters": {
 "sendTo": "recipient@example.invalid",
 "message": "={{ $json.response.text }}",
@@ -363,7 +356,7 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "pIXP1ZseBP4Z5CCp",
+"id": null,
 "name": "Gmail account"
 }
 },
@@ -424,7 +417,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "d6f64ee7-ae49-4a6b-8bf8-9a709c580357",
 "connections": {
 "Airtable2": {
 "ai_tool": [

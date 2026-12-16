@@ -1,10 +1,5 @@
 {
-"id": "f9X48gqgIUwyseMM",
-"meta": {
-"instanceId": "d47f3738b860eed937a1b18d7345fa2c65cf4b4957554e29477cb064a7039870"
-},
 "name": "Obsidian Notes Read Aloud: Available as a Podcast Feed",
-"tags": [],
 "nodes": [
 {
 "id": "a44b5cb3-6c9f-4227-a45f-a21765ea120c",
@@ -23,8 +18,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "q8L9oWVM7QyzYEE5",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.7
@@ -99,9 +94,8 @@
 -1040,
 -120
 ],
-"webhookId": "64fac784-9b98-4bbc-aaf2-dd45763d3362",
 "parameters": {
-"path": "64fac784-9b98-4bbc-aaf2-dd45763d3362",
+"path": "REPLACE_ME_WEBHOOK_PATH",
 "options": {},
 "httpMethod": "POST",
 "responseMode": "responseNode"
@@ -116,9 +110,8 @@
 -1040,
 460
 ],
-"webhookId": "2f0a6706-54da-4b89-91f4-5e147b393bd8",
 "parameters": {
-"path": "2f0a6706-54da-4b89-91f4-5e147b393bd8h",
+"path": "REPLACE_ME_WEBHOOK_PATH_2",
 "options": {},
 "responseMode": "responseNode"
 },
@@ -133,7 +126,7 @@
 -120
 ],
 "parameters": {
-"url": "https://api.cloudinary.com/v1_1/CLOUDINARY_ENV/upload",
+"url": "https://api.cloudinary.com/v1_1/REPLACE_ME_CLOUDINARY_CLOUD_NAME/upload",
 "method": "POST",
 "options": {},
 "sendBody": true,
@@ -149,7 +142,7 @@
 },
 {
 "name": "upload_preset",
-"value": "rb_preset"
+"value": "REPLACE_ME_CLOUDINARY_UPLOAD_PRESET"
 },
 {
 "name": "resource_type",
@@ -169,8 +162,8 @@
 },
 "credentials": {
 "httpCustomAuth": {
-"id": "DHmR14pD9rTrd3nS",
-"name": "Cloudinary API"
+"id": null,
+"name": "Custom auth account"
 }
 },
 "typeVersion": 4.1
@@ -205,8 +198,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "q8L9oWVM7QyzYEE5",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.7
@@ -414,7 +407,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "3Pu0wlfxgNYzVqY6",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -445,7 +438,7 @@
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
-"id": "3Pu0wlfxgNYzVqY6",
+"id": null,
 "name": "Google Sheets account"
 }
 },
@@ -568,7 +561,7 @@
 "id": "05d1c4f7-ebe7-4df8-925b-0e0d5539f172",
 "name": "baseUrl",
 "type": "string",
-"value": "https://n8n.io"
+"value": "REPLACE_ME_PODCAST_BASE_URL"
 },
 {
 "id": "e8c6845e-887f-49e9-8336-ca2cb2a2fd29",
@@ -631,12 +624,11 @@
 "typeVersion": 3.4
 }
 ],
-"active": true,
+"active": false,
 "pinData": {},
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "4eb1c404-4e77-45ea-b413-4b79d8f40b1d",
 "connections": {
 "Merge": {
 "main": [

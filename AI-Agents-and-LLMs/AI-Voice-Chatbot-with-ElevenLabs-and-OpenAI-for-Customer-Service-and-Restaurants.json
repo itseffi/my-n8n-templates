@@ -1,11 +1,5 @@
 {
-"id": "ibiHg6umCqvcTF4g",
-"meta": {
-"instanceId": "a4bfc93e975ca233ac45ed7c9227d84cf5a2329310525917adaf3312e10d5462",
-"templateCredsSetupCompleted": true
-},
 "name": "Voice RAG Chatbot with ElevenLabs and OpenAI",
-"tags": [],
 "nodes": [
 {
 "id": "5898da57-38b0-4d29-af25-fe029cda7c4a",
@@ -49,13 +43,13 @@
 "qdrantCollection": {
 "__rl": true,
 "mode": "id",
-"value": "=COLLECTION"
+"value": "REPLACE_ME_QDRANT_COLLECTION"
 }
 },
 "credentials": {
 "qdrantApi": {
-"id": "iyQ6MQiVaF3VMBmt",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 1
@@ -73,8 +67,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "CDX6QM4gLYanh0P4",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.1
@@ -151,8 +145,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "qhny6r5ql9wwotpn",
-"name": "Qdrant API (Hetzner)"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -186,8 +180,8 @@
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "qhny6r5ql9wwotpn",
-"name": "Qdrant API (Hetzner)"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 4.2
@@ -219,7 +213,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "HEy5EuZkgPZVEa9w",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -250,7 +244,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "HEy5EuZkgPZVEa9w",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -314,13 +308,13 @@
 "qdrantCollection": {
 "__rl": true,
 "mode": "id",
-"value": "=COLLECTION"
+"value": "REPLACE_ME_QDRANT_COLLECTION"
 }
 },
 "credentials": {
 "qdrantApi": {
-"id": "iyQ6MQiVaF3VMBmt",
-"name": "QdrantApi account"
+"id": null,
+"name": "Qdrant account"
 }
 },
 "typeVersion": 1
@@ -338,8 +332,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "CDX6QM4gLYanh0P4",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.1
@@ -386,8 +380,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "CDX6QM4gLYanh0P4",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -400,7 +394,6 @@
 -700,
 800
 ],
-"webhookId": "e9f611eb-a8dd-4520-8d24-9f36deaca528",
 "parameters": {
 "path": "test_voice_message_elevenlabs",
 "options": {},
@@ -433,8 +426,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "CDX6QM4gLYanh0P4",
-"name": "OpenAi account"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -461,7 +454,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "6738abfe-e626-488d-a00b-81021cb04aaf",
 "connections": {
 "Listen": {
 "main": [

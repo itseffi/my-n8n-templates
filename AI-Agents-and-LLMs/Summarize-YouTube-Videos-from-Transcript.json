@@ -1,4 +1,5 @@
 {
+"name": "Summarize YouTube Videos from Transcript",
 "nodes": [
 {
 "id": "6d908a58-8893-48da-8311-8c28ebd8ec62",
@@ -97,7 +98,6 @@
 -420,
 -20
 ],
-"webhookId": "3dc17600-3020-40b1-be8f-e65ef45269b6",
 "parameters": {
 "options": {
 "path": "ddd"
@@ -141,8 +141,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "g0eql8rqZWICDd5g",
-"name": "OpenAi"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.1
@@ -209,5 +209,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

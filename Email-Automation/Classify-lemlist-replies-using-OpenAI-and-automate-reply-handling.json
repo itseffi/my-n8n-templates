@@ -1,8 +1,5 @@
 {
-"meta": {
-"instanceId": "2b1cc1a8b0a2fb9caab11ab2d5eb3712f9973066051b2e898cf4041a1f2a7757",
-"templateCredsSetupCompleted": true
-},
+"name": "Classify lemlist replies using OpenAI and automate reply handling",
 "nodes": [
 {
 "id": "7786165e-5e74-4614-b065-86db19482b72",
@@ -28,7 +25,6 @@
 -1600,
 980
 ],
-"webhookId": "039bb443-8d2a-4eb3-9c16-772943a46db7",
 "parameters": {
 "event": "emailsReplied",
 "options": {
@@ -110,7 +106,7 @@
 "channelId": {
 "__rl": true,
 "mode": "name",
-"value": "automated_outbound_replies"
+"value": "REPLACE_ME_SLACK_CHANNEL_NAME"
 },
 "messageType": "block",
 "otherOptions": {
@@ -468,5 +464,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

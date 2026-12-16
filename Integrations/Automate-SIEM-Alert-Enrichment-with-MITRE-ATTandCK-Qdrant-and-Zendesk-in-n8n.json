@@ -1,8 +1,5 @@
 {
-"meta": {
-"instanceId": "cb484ba7b742928a2048bf8829668bed5b5ad9787579adea888f05980292a4a7",
-"templateCredsSetupCompleted": true
-},
+"name": "Automate SIEM Alert Enrichment with MITRE ATTandCK Qdrant and Zendesk in n8n",
 "nodes": [
 {
 "id": "86ddd018-3d6b-46b9-aa93-dedd6c6b5076",
@@ -12,7 +9,6 @@
 -880,
 360
 ],
-"webhookId": "a9668bb8-bbe8-418a-b5c9-ff7dd431244f",
 "parameters": {
 "options": {}
 },
@@ -47,8 +43,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "QpFZ2EiM3WGl6Zr3",
-"name": "Marketing OpenAI"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -80,8 +76,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "QpFZ2EiM3WGl6Zr3",
-"name": "Marketing OpenAI"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.2
@@ -160,8 +156,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "QpFZ2EiM3WGl6Zr3",
-"name": "Marketing OpenAI"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.2
@@ -223,8 +219,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "QpFZ2EiM3WGl6Zr3",
-"name": "Marketing OpenAI"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -245,8 +241,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "QpFZ2EiM3WGl6Zr3",
-"name": "Marketing OpenAI"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.2
@@ -345,7 +341,7 @@
 },
 "credentials": {
 "googleDriveOAuth2Api": {
-"id": "AVa7MXBLiB9NYjuO",
+"id": null,
 "name": "Google Drive account"
 }
 },
@@ -365,12 +361,12 @@
 "qdrantCollection": {
 "__rl": true,
 "mode": "id",
-"value": "mitre"
+"value": "REPLACE_ME_QDRANT_COLLECTION"
 }
 },
 "credentials": {
 "qdrantApi": {
-"id": "u0qre50aar6iqyxu",
+"id": null,
 "name": "Qdrant account"
 }
 },
@@ -392,13 +388,13 @@
 "qdrantCollection": {
 "__rl": true,
 "mode": "list",
-"value": "mitre",
-"cachedResultName": "mitre"
+"value": "REPLACE_ME_QDRANT_COLLECTION",
+"cachedResultName": "REPLACE_ME_QDRANT_COLLECTION"
 }
 },
 "credentials": {
 "qdrantApi": {
-"id": "u0qre50aar6iqyxu",
+"id": null,
 "name": "Qdrant account"
 }
 },
@@ -420,13 +416,13 @@
 "qdrantCollection": {
 "__rl": true,
 "mode": "list",
-"value": "mitre",
-"cachedResultName": "mitre"
+"value": "REPLACE_ME_QDRANT_COLLECTION",
+"cachedResultName": "REPLACE_ME_QDRANT_COLLECTION"
 }
 },
 "credentials": {
 "qdrantApi": {
-"id": "u0qre50aar6iqyxu",
+"id": null,
 "name": "Qdrant account"
 }
 },
@@ -446,8 +442,8 @@
 },
 "credentials": {
 "zendeskApi": {
-"id": "ROx0ipJapRomRxEX",
-"name": "Zendesk Demo Access"
+"id": null,
+"name": "Zendesk account"
 }
 },
 "typeVersion": 1
@@ -481,8 +477,8 @@
 },
 "credentials": {
 "zendeskApi": {
-"id": "ROx0ipJapRomRxEX",
-"name": "Zendesk Demo Access"
+"id": null,
+"name": "Zendesk account"
 }
 },
 "typeVersion": 1
@@ -738,5 +734,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

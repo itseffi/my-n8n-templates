@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "6045c639951d83c8706b0dd8d6330164bda01fe58f103cedc2c276bf1f9c11f1"
-},
+"name": "Daily FT Market News to Outlook",
 "nodes": [
 {
 "id": "d2a24a9b-9cf3-4de0-82e7-5d858658d4b4",
@@ -105,8 +103,8 @@
 },
 "credentials": {
 "googlePalmApi": {
-"id": "450x4z8bKvomb0tZ",
-"name": "Google Gemini(PaLM) Api account"
+"id": null,
+"name": "Google Gemini account"
 }
 },
 "typeVersion": 1
@@ -184,7 +182,7 @@
 },
 "credentials": {
 "microsoftOutlookOAuth2Api": {
-"id": "8asOQiRWBGic8ei8",
+"id": null,
 "name": "Microsoft Outlook account"
 }
 },
@@ -259,5 +257,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

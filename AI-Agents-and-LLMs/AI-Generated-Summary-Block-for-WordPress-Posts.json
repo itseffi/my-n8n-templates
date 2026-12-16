@@ -1,11 +1,5 @@
 {
-"id": "AhP1Fgv0eCrh9Jxs",
-"meta": {
-"instanceId": "b9faf72fe0d7c3be94b3ebff0778790b50b135c336412d28fd4fca2cbbf8d1f5",
-"templateCredsSetupCompleted": true
-},
 "name": "AI-Generated Summary Block for WordPress Posts - with OpenAI, WordPress, Google Sheets & Slack",
-"tags": [],
 "nodes": [
 {
 "id": "0733b902-6707-4548-9498-44993ed6a16c",
@@ -59,8 +53,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "",
-"name": "OpenAi Connection"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.1
@@ -121,17 +115,16 @@
 500,
 -360
 ],
-"webhookId": "",
 "parameters": {
-"path": "4946fc26-bea4-4244-b37c-203c39537246",
+"path": "REPLACE_ME_WEBHOOK_PATH",
 "options": {},
 "httpMethod": "POST",
 "authentication": "headerAuth"
 },
 "credentials": {
 "httpHeaderAuth": {
-"id": "",
-"name": "wp-webhook"
+"id": null,
+"name": "Header auth account"
 }
 },
 "typeVersion": 2
@@ -186,8 +179,8 @@
 },
 "credentials": {
 "wordpressApi": {
-"id": "",
-"name": ""
+"id": null,
+"name": "WordPress account"
 }
 },
 "typeVersion": 4.2
@@ -226,8 +219,8 @@
 },
 "credentials": {
 "googleApi": {
-"id": "",
-"name": "Google Sheets account"
+"id": null,
+"name": "Google service account"
 }
 },
 "typeVersion": 4.5,
@@ -278,8 +271,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "",
-"name": "OpenAi Connection"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "retryOnFail": true,
@@ -379,8 +372,8 @@
 },
 "credentials": {
 "googleApi": {
-"id": "",
-"name": "Google Sheets account"
+"id": null,
+"name": "Google service account"
 }
 },
 "typeVersion": 4.5
@@ -393,7 +386,6 @@
 9700,
 -540
 ],
-"webhookId": "ab3305f2-3cb8-44f4-b2e6-fb628baf1d6d",
 "parameters": {
 "text": "=📄🔔 *New WordPress Post Updated with AI Summary*\n\nThe post *{{ $('Set fields - Prepare data for Gsheets & Slack').item.json.title }}* has been updated with an AI-generated summary at the top of the article. \nYou can view it here: {{ $('Set fields - Prepare data for Gsheets & Slack').item.json.post_link }}\n\n• *Post ID*: {{ $('Set fields - Prepare data for Gsheets & Slack').item.json.post_id }}\n• *Edit Link*: {{ $('Set fields - Prepare data for Gsheets & Slack').item.json.edit_link }}\n",
 "select": "channel",
@@ -410,8 +402,8 @@
 },
 "credentials": {
 "slackOAuth2Api": {
-"id": "",
-"name": "slack-topic-monitoring-dtk"
+"id": null,
+"name": "Slack account"
 }
 },
 "typeVersion": 2.3
@@ -687,8 +679,8 @@
 },
 "credentials": {
 "wordpressApi": {
-"id": "",
-"name": ""
+"id": null,
+"name": "WordPress account"
 }
 },
 "typeVersion": 1
@@ -736,8 +728,8 @@
 },
 "credentials": {
 "wordpressApi": {
-"id": "",
-"name": ""
+"id": null,
+"name": "WordPress account"
 }
 },
 "typeVersion": 1
@@ -759,8 +751,8 @@
 },
 "credentials": {
 "wordpressApi": {
-"id": "",
-"name": ""
+"id": null,
+"name": "WordPress account"
 }
 },
 "typeVersion": 1
@@ -783,8 +775,8 @@
 },
 "credentials": {
 "wordpressApi": {
-"id": "",
-"name": ""
+"id": null,
+"name": "WordPress account"
 }
 },
 "typeVersion": 1
@@ -795,7 +787,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "8db35c46-bc7e-4198-95d5-f99b6bbc70c3",
 "connections": {
 "If": {
 "main": [

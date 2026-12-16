@@ -1,11 +1,5 @@
 {
-"id": "HMoUOg8J7RzEcslH",
-"meta": {
-"instanceId": "3f91626b10fcfa8a3d3ab8655534ff3e94151838fd2709ecd2dcb14afb3d061a",
-"templateCredsSetupCompleted": true
-},
 "name": "Extract personal data with a self-hosted LLM Mistral NeMo",
-"tags": [],
 "nodes": [
 {
 "id": "7e67ae65-88aa-4e48-aa63-2d3a4208cf4b",
@@ -15,7 +9,6 @@
 -500,
 20
 ],
-"webhookId": "3a7b0ea1-47f3-4a94-8ff2-f5e1f3d9dc32",
 "parameters": {
 "options": {}
 },
@@ -39,7 +32,7 @@
 },
 "credentials": {
 "ollamaApi": {
-"id": "vgKP7LGys9TXZ0KK",
+"id": null,
 "name": "Ollama account"
 }
 },
@@ -219,7 +212,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "9f3721a8-f340-43d5-89e7-3175c29c2f3a",
 "connections": {
 "Basic LLM Chain": {
 "main": [

@@ -1,10 +1,5 @@
 {
-"id": "zFxUMqgvTXGIMzvh",
-"meta": {
-"instanceId": "ec7a5f4ffdb34436e59d23eaccb5015b5238de2a877e205b28572bf1ffecfe04"
-},
 "name": "Podcast Digest",
-"tags": [],
 "nodes": [
 {
 "id": "48bf1045-cfc1-4b37-9cce-86634bd97480",
@@ -115,8 +110,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "wJtZwsVKW5v6R2Iy",
-"name": "OpenAi account 2"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -164,7 +159,7 @@
 },
 "credentials": {
 "gmailOAuth2": {
-"id": "kLFedNEM8Zwkergv",
+"id": null,
 "name": "Gmail account"
 }
 },
@@ -240,8 +235,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "wJtZwsVKW5v6R2Iy",
-"name": "OpenAi account 2"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -262,8 +257,8 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "wJtZwsVKW5v6R2Iy",
-"name": "OpenAi account 2"
+"id": null,
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -303,7 +298,6 @@
 "settings": {
 "executionOrder": "v1"
 },
-"versionId": "d1a1ab93-2fb9-42f9-94a2-9d2c187eb41e",
 "connections": {
 "Topics": {
 "main": [

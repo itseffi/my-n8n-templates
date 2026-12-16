@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "408f9fb9940c3cb18ffdef0e0150fe342d6e655c3a9fac21f0f644e8bedabcd9"
-},
+"name": "Easy Image Captioning with Gemini 1.5 Pro",
 "nodes": [
 {
 "id": "0b64edf1-57e0-4704-b78c-c8ab2b91f74d",
@@ -28,8 +26,8 @@
 },
 "credentials": {
 "googlePalmApi": {
-"id": "dSxo6ns5wn658r8N",
-"name": "Google Gemini(PaLM) Api account"
+"id": null,
+"name": "Google Gemini account"
 }
 },
 "typeVersion": 1
@@ -397,5 +395,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }

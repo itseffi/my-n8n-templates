@@ -1,7 +1,5 @@
 {
-"meta": {
-"instanceId": "6a2a7715680b8313f7cb4676321c5baa46680adfb913072f089f2766f42e43bd"
-},
+"name": "Extract insights and analyse YouTube comments via AI Agent chat",
 "nodes": [
 {
 "id": "f4b3833b-cf25-4bbc-927c-080586c5713c",
@@ -47,7 +45,7 @@
 "color": 7,
 "width": 280.2462120317618,
 "height": 545.9087885077763,
-"content": "### Set up steps\n\n1. **API Setup**:\n - Create a [Google Cloud](https://console.cloud.google.com/apis/dashboard) project and enable the YouTube Data API.\n - Generate an API key for [Apify](https://www.apify.com?fpr=ujogj).\n - Generate API key for [OpenAI](https://platform.openai.com)\n - Create all credentials in N8N - OpenAI, Apify, Google Cloud.\n\n2. **YouTube Creator and Video Selection**:\n - Start by defining a request to identify top creators based on their video views.\n - Capture the YouTube video IDs for further analysis of comments and other video metrics.\n\n3. **Comment Analysis**:\n - Gather comments associated with the selected videos and analyze them for user insights.\n - Implement pagination to handle the maximum comment retrieval limits in API requests.\n\n4. **Video Transcription**:\n - Request transcriptions for videos of interest, ensuring to manage potential costs associated with longer video processing.\n - Utilize the insights from transcriptions to formulate content plans.\n\n5. **Thumbnail Analysis**:\n - Evaluate your video thumbnails by submitting the URL through the OpenAI API to gain insights into their effectiveness.\n\n6. **Data Management**:\n - Incorporate a database agent to organize video data and metrics, allowing efficient record management and future content planning."
+"content": "### Set up steps\n\n1. **API Setup**:\n - Create a [Google Cloud](https://console.cloud.google.com/apis/dashboard) project and enable the YouTube Data API.\n - Generate an API key for [Apify](https://www.apify.com).\n - Generate API key for [OpenAI](https://platform.openai.com)\n - Create all credentials in N8N - OpenAI, Apify, Google Cloud.\n\n2. **YouTube Creator and Video Selection**:\n - Start by defining a request to identify top creators based on their video views.\n - Capture the YouTube video IDs for further analysis of comments and other video metrics.\n\n3. **Comment Analysis**:\n - Gather comments associated with the selected videos and analyze them for user insights.\n - Implement pagination to handle the maximum comment retrieval limits in API requests.\n\n4. **Video Transcription**:\n - Request transcriptions for videos of interest, ensuring to manage potential costs associated with longer video processing.\n - Utilize the insights from transcriptions to formulate content plans.\n\n5. **Thumbnail Analysis**:\n - Evaluate your video thumbnails by submitting the URL through the OpenAI API to gain insights into their effectiveness.\n\n6. **Data Management**:\n - Incorporate a database agent to organize video data and metrics, allowing efficient record management and future content planning."
 },
 "typeVersion": 1
 },
@@ -64,7 +62,7 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "zJhr5piyEwVnWtaI",
+"id": null,
 "name": "OpenAI account"
 }
 },
@@ -92,8 +90,8 @@
 "workflowId": {
 "__rl": true,
 "mode": "list",
-"value": "FgknOUpOBkpY85NX",
-"cachedResultName": "Youtube parser - tools"
+"value": "REPLACE_ME_SUBWORKFLOW_ID",
+"cachedResultName": "REPLACE_ME_SUBWORKFLOW_ID"
 },
 "description": "Get channel_id, title and description by handle/username.\nChannel_id is required to find videos and details about this channel.\nIf Youtube link to channel provided - parse handle from there or return channel_id. (e.g. https://www.youtube.com/@example_handle - example_handle)\n\n\nExample Input:\nexample_handle\n\nExample Output:\nid:UCOgz_YflAsYnGbdvzXuKNCA\ntitle:Daniel Simmons\ndescription:Digital Diary 🤎\\n\\n\\nWeekly videos around fashion...",
 "inputSchema": "{\n \"type\": \"object\",\n \"properties\": {\n \"handle\": {\n \"type\": \"string\",\n \"description\": \"Handle/username of channel\"\n }},\n \"required\": [\"handle\"]\n}",
@@ -123,8 +121,8 @@
 "workflowId": {
 "__rl": true,
 "mode": "list",
-"value": "FgknOUpOBkpY85NX",
-"cachedResultName": "Youtube parser - tools"
+"value": "REPLACE_ME_SUBWORKFLOW_ID",
+"cachedResultName": "REPLACE_ME_SUBWORKFLOW_ID"
 },
 "description": "Fetch video details - the full description, title, and publish date of a video using its video_id.\n\nExample input:\nvideo_id:dQw4w9WgXcQ\n\nExample Output:\ntitle:Never Gonna Give You Up\ndescription: \"The official video for “Never Gonna Give You Up” by Rick Astley.\nduration:4 min\nviewCount:154\nlikeCount:6\nthumbnails: urls",
 "inputSchema": "{\n \"type\": \"object\",\n \"properties\": {\n \"video_id\": {\n \"type\": \"string\",\n \"description\": \"The ID of the video to fetch details for\"\n }\n },\n \"required\": [\"video_id\"]\n}",
@@ -154,8 +152,8 @@
 "workflowId": {
 "__rl": true,
 "mode": "list",
-"value": "FgknOUpOBkpY85NX",
-"cachedResultName": "Youtube parser - tools"
+"value": "REPLACE_ME_SUBWORKFLOW_ID",
+"cachedResultName": "REPLACE_ME_SUBWORKFLOW_ID"
 },
 "description": "Retrieve a list of videos from a channel using channel_id. Supports sorting by date, relevance, or view count.\n\nExample Input:\nchannel_id\": \"UCxxxxxxxxxxxxxxxx\"\nnumber_of_videos\": 5\norder: \"date\"\npublishedAfter: \"timestamp\"\n\nExample Output:\nvideo_id:abc123\ntitle:Latest Video\nshort cut description:Latest Video\npublished_at:2023-12-05T10:00:00Z",
 "inputSchema": "{\n \"type\": \"object\",\n \"properties\": {\n \"channel_id\": {\n \"type\": \"string\",\n \"description\": \"The ID of the channel to fetch videos from\"\n },\n \"number_of_videos\": {\n \"type\": \"integer\",\n \"description\": \"The maximum number of videos to retrieve (max 50)\"\n },\n \"order\": {\n \"type\": \"string\",\n \"enum\": [\"date\", \"relevance\", \"viewCount\"],\n \"description\": \"Order in which to fetch videos\"\n },\n \"publishedAfter\": {\n \"type\": \"string\",\n \"description\": \"Timestamp for filtering like 2023-11-03T15:28:05Z.\"\n }\n },\n \"required\": [\"channel_id\", \"number_of_videos\", \"order\"]\n}",
@@ -185,10 +183,10 @@
 "workflowId": {
 "__rl": true,
 "mode": "list",
-"value": "FgknOUpOBkpY85NX",
-"cachedResultName": "Youtube parser - tools"
+"value": "REPLACE_ME_SUBWORKFLOW_ID",
+"cachedResultName": "REPLACE_ME_SUBWORKFLOW_ID"
 },
-"description": "Retrieve a list of comments from a video using video_id.\n\nInput:\n \"video_id\": \"dQw4w9WgXcQ\"\n\nOutput:\n \"author\": \"John Doe\",\n \"comment\": \"This is an amazing video!\",\n \"published_at\": \"2023-12-04T12:00:00Z\"",
+"description": "Retrieve a list of comments from a video using video_id.\n\nInput:\n \"video_id\": \"dQw4w9WgXcQ\"\n\nOutput:\n \"author\": \"Example Viewer\",\n \"comment\": \"This is an amazing video!\",\n \"published_at\": \"2023-12-04T12:00:00Z\"",
 "inputSchema": "{\n \"type\": \"object\",\n \"properties\": {\n \"video_id\": {\n \"type\": \"string\",\n \"description\": \"The ID of the video to fetch comments from\"\n }\n },\n \"required\": [\"video_id\"]\n}",
 "specifyInputSchema": true
 },
@@ -216,8 +214,8 @@
 "workflowId": {
 "__rl": true,
 "mode": "list",
-"value": "FgknOUpOBkpY85NX",
-"cachedResultName": "Youtube parser - tools"
+"value": "REPLACE_ME_SUBWORKFLOW_ID",
+"cachedResultName": "REPLACE_ME_SUBWORKFLOW_ID"
 },
 "description": "Search for videos or channels using a query. Supports filtering by type (video or channel) and sorting (date, viewCount, relevance). Use | for OR and - to exclude terms in the query.\n\nInput:\ntype: video or channel\nquery: search query\nsorting: date, viewCount, relevance\npublishedAfter: timestamp\n\nOutput:\n- id, title, short cut description, and published_at.",
 "inputSchema": "{\n \"type\": \"object\",\n \"properties\": {\n \"type\": {\n \"type\": \"string\",\n \"enum\": [\"video\", \"channel\"],\n \"description\": \"Type of results to retrieve: video or channel\"\n },\n \"query\": {\n \"type\": \"string\",\n \"description\": \"Search query. Supports | for OR and - to exclude terms\"\n },\n \"sorting\": {\n \"type\": \"string\",\n \"enum\": [\"date\", \"viewCount\", \"relevance\"],\n \"description\": \"Sorting criteria for search results\"\n },\n \"publishedAfter\": {\n \"type\": \"string\",\n \"description\": \"Timestamp for filtering like 2023-11-03T15:28:05Z\"\n }\n },\n \"required\": [\"type\", \"query\", \"sorting\"]\n}",
@@ -247,8 +245,8 @@
 "workflowId": {
 "__rl": true,
 "mode": "list",
-"value": "FgknOUpOBkpY85NX",
-"cachedResultName": "Youtube parser - tools"
+"value": "REPLACE_ME_SUBWORKFLOW_ID",
+"cachedResultName": "REPLACE_ME_SUBWORKFLOW_ID"
 },
 "description": "Analyze a thumbnail image based on a given prompt. The prompt can be customized for specific analysis needs, such as design critique, color scheme evaluation, or content assessment.\nUse link of maxRes thumbnail. \n\nInput:\n- url: URL of the thumbnail image.\n- prompt: Customizable instruction for the analysis.\n\nOutput:\n- Results of the analysis based on the given prompt.",
 "inputSchema": "{\n \"type\": \"object\",\n \"properties\": {\n \"url\": {\n \"type\": \"string\",\n \"description\": \"URL of the thumbnail image to analyze\"\n },\n \"prompt\": {\n \"type\": \"string\",\n \"description\": \"Customizable instruction to guide the image analysis\"\n }\n },\n \"required\": [\"url\", \"prompt\"]\n}",
@@ -278,8 +276,8 @@
 "workflowId": {
 "__rl": true,
 "mode": "list",
-"value": "FgknOUpOBkpY85NX",
-"cachedResultName": "Youtube parser - tools"
+"value": "REPLACE_ME_SUBWORKFLOW_ID",
+"cachedResultName": "REPLACE_ME_SUBWORKFLOW_ID"
 },
 "description": "Transcribe a video and retrieve its text transcription. Useful for analyzing video content or repurposing it for other formats.\n\nInput:\n- video_url: URL of the video to transcribe.\n\nOutput:\n- The text transcription of the video.",
 "inputSchema": "{\n \"type\": \"object\",\n \"properties\": {\n \"video_url\": {\n \"type\": \"string\",\n \"description\": \"URL of the video to transcribe\"\n }\n },\n \"required\": [\"video_url\"]\n}",
@@ -301,8 +299,8 @@
 },
 "credentials": {
 "postgres": {
-"id": "AO9cER6p8uX7V07T",
-"name": "Postgres Account"
+"id": null,
+"name": "Postgres account"
 }
 },
 "typeVersion": 1.3
@@ -333,7 +331,6 @@
 1460,
 600
 ],
-"webhookId": "6e95bc27-99a6-417c-8bf7-2831d7f7a4be",
 "parameters": {
 "options": {}
 },
@@ -387,8 +384,8 @@
 },
 "credentials": {
 "httpQueryAuth": {
-"id": "1DXeuNaLSixqGPaU",
-"name": "Query Auth account Youtube"
+"id": null,
+"name": "Query auth account"
 }
 },
 "typeVersion": 4.2
@@ -433,8 +430,8 @@
 },
 "credentials": {
 "httpQueryAuth": {
-"id": "1DXeuNaLSixqGPaU",
-"name": "Query Auth account Youtube"
+"id": null,
+"name": "Query auth account"
 }
 },
 "typeVersion": 4.2
@@ -468,8 +465,8 @@
 },
 "credentials": {
 "httpQueryAuth": {
-"id": "1DXeuNaLSixqGPaU",
-"name": "Query Auth account Youtube"
+"id": null,
+"name": "Query auth account"
 }
 },
 "typeVersion": 4.2
@@ -542,8 +539,8 @@
 },
 "credentials": {
 "httpQueryAuth": {
-"id": "1DXeuNaLSixqGPaU",
-"name": "Query Auth account Youtube"
+"id": null,
+"name": "Query auth account"
 }
 },
 "typeVersion": 4.2
@@ -593,8 +590,8 @@
 },
 "credentials": {
 "httpQueryAuth": {
-"id": "1DXeuNaLSixqGPaU",
-"name": "Query Auth account Youtube"
+"id": null,
+"name": "Query auth account"
 }
 },
 "typeVersion": 4.2
@@ -832,8 +829,8 @@
 },
 "credentials": {
 "httpQueryAuth": {
-"id": "XDavOaI9qH5Zi3QC",
-"name": "Apify"
+"id": null,
+"name": "Query auth account 2"
 }
 },
 "typeVersion": 4.2
@@ -861,7 +858,7 @@
 },
 "credentials": {
 "openAiApi": {
-"id": "SphXAX7rlwRLkiox",
+"id": null,
 "name": "OpenAI account 2"
 }
 },
@@ -915,18 +912,7 @@
 "typeVersion": 1
 }
 ],
-"pinData": {
-"Execute Workflow Trigger": [
-{
-"query": {
-"type": "video",
-"query": "Web scraping data with n8n and Puppeteer",
-"sorting": "relevance"
-},
-"command": "search"
-}
-]
-},
+"pinData": {},
 "connections": {
 "OpenAI": {
 "main": [
@@ -1190,5 +1176,6 @@
 ]
 ]
 }
-}
+},
+"active": false
 }
