@@ -207,17 +207,15 @@
         "operation": "create",
         "base": {
           "__rl": true,
-          "value": "appbxL2PZSTLMEFci",
+          "value": "REPLACE_ME_AIRTABLE_BASE_ID",
           "mode": "list",
-          "cachedResultName": "Super Siri Log",
-          "cachedResultUrl": "https://airtable.com/appbxL2PZSTLMEFci"
+          "cachedResultName": "REPLACE_ME_AIRTABLE_BASE_ID"
         },
         "table": {
           "__rl": true,
-          "value": "tblqnZ82SgAM0nMGK",
+          "value": "REPLACE_ME_AIRTABLE_TABLE_ID",
           "mode": "list",
-          "cachedResultName": "Chat Log",
-          "cachedResultUrl": "https://airtable.com/appbxL2PZSTLMEFci/tblqnZ82SgAM0nMGK"
+          "cachedResultName": "REPLACE_ME_AIRTABLE_TABLE_ID (Chat Log)"
         },
         "columns": {
           "mappingMode": "defineBelow",

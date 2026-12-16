@@ -13,7 +13,25 @@ A collection of [n8n](https://n8n.io) automation templates for various platforms
    - Click **Import from File**
    - Select any `.json` file from this repository
 
-3. **Configure credentials**: Each workflow may require API keys or credentials for the services it connects to.
+3. **Connect your accounts**. Select your own credentials in each node. Names such as `OpenAI account` are labels. Check every selection, especially when two accounts use the same service.
+
+4. **Replace the setup values**. Search the JSON for `REPLACE_ME_` and `@example.invalid` before importing, or edit the corresponding fields in n8n. These are literal placeholders. They do not read environment variables. Keep credentials and secrets out of exported files.
+
+5. **Test a copy**. Keep the workflow inactive. Review pinned data, webhooks, sub-workflows, recipient lists and write destinations. Use a test account and a single sample record before enabling any schedule or production trigger.
+
+### What to configure
+
+| Affected setting | What to do |
+| --- | --- |
+| File, folder, spreadsheet or database | Create or select your own resource. Share it with the integration. In each node, select the parent resource first, then the tab or table. Check headers and property types against the workflow notes and mappings. |
+| `_ID` or `_URL` | Use the resource picker or enter the requested ID or full URL. Within one workflow, matching markers refer to the same selection. Numbered markers distinguish different resources. Check all occurrences, including triggers, filters and setup nodes. |
+| Email, calendar and chat | Set sender, recipients, optional CC and sender filters separately. Select the calendar or channel you control. Check invitations and phone numbers before sending. |
+| Agent instructions and filters | Set the meeting host, participant, store or keyword where indicated. Spotify matches the playlist owner's exact display name. Zoom uses the participant name in the transcript to select action items. |
+| Templates with saved examples | Replace sample files and capture a fresh test event if pinned data is missing. A note or screenshot is optional. A source file used by a node must be supplied. |
+
+In **AI Product Image Generator**, select an OpenAI credential in `HTTP Request1`. In **Venafi Cloud Slack Cert Bot**, select a VirusTotal credential in `VirusTotal HTTP Request`. In **Bitrix24**, configure your own application client ID and resolve the client secret privately at runtime. Capture a new test event for Bitrix24 or LINE. For the real-time meeting agent, configure your own transcription callback URL.
+
+This collection includes adapted community workflows. Check the original source and reuse terms before redistributing a template.
 
 ---
 

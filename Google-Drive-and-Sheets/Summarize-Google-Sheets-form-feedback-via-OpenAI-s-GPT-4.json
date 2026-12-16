@@ -35,7 +35,7 @@
 "parameters": {
 "width": 369.1031874662338,
 "height": 349,
-"content": "### 1. Create a Google Sheet document\n* This tutorial uses Google Sheet document connected to Google Forms, but a standalone Sheet document will work too\n* Adapt initial trigger to your needs: run manually or at some time intervals\n\n[Link to the Google Sheets template](https://docs.google.com/spreadsheets/d/1Kcr1oF_RrfNQJczmJDpwClOSYpvSnwbeX-_pdUo91-I/edit?usp=sharing)"
+"content": "### 1. Create a Google Sheet document\n* This tutorial uses Google Sheet document connected to Google Forms, but a standalone Sheet document will work too\n* Adapt initial trigger to your needs: run manually or at some time intervals\n\nUse one response per row. Match the headers to the three questions in the prompt or update the expressions in the prompt to match your form."
 },
 "typeVersion": 1
 },
@@ -97,16 +97,14 @@
 "sheetName": {
 "__rl": true,
 "mode": "list",
-"value": 2035968519,
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1Kcr1oF_RrfNQJczmJDpwClOSYpvSnwbeX-_pdUo91-I/edit#gid=2035968519",
-"cachedResultName": "Form Responses 1"
+"value": "REPLACE_ME_SHEET_ID",
+"cachedResultName": "REPLACE_ME_SHEET_ID (Form Responses 1)"
 },
 "documentId": {
 "__rl": true,
 "mode": "list",
-"value": "1Kcr1oF_RrfNQJczmJDpwClOSYpvSnwbeX-_pdUo91-I",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1Kcr1oF_RrfNQJczmJDpwClOSYpvSnwbeX-_pdUo91-I/edit?usp=drivesdk",
-"cachedResultName": "Event feedback form (Responses)"
+"value": "REPLACE_ME_SPREADSHEET_ID",
+"cachedResultName": "REPLACE_ME_SPREADSHEET_ID"
 }
 },
 "credentials": {
@@ -203,7 +201,7 @@
 320
 ],
 "parameters": {
-"sendTo": "user@example.com",
+"sendTo": "recipient@example.invalid",
 "message": "={{ $json.data }}",
 "options": {
 "appendAttribution": false

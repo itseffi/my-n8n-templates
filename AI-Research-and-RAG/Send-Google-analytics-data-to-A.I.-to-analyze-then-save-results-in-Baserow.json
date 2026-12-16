@@ -101,7 +101,7 @@
 "propertyId": {
 "__rl": true,
 "mode": "id",
-"value": "460520224"
+"value": "REPLACE_ME_ANALYTICS_PROPERTY_ID"
 },
 "dimensionsGA4": {
 "dimensionValues": [
@@ -158,7 +158,7 @@
 "propertyId": {
 "__rl": true,
 "mode": "id",
-"value": "460520224"
+"value": "REPLACE_ME_ANALYTICS_PROPERTY_ID"
 },
 "dimensionsGA4": {
 "dimensionValues": [
@@ -248,7 +248,7 @@
 "propertyId": {
 "__rl": true,
 "mode": "id",
-"value": "460520224"
+"value": "REPLACE_ME_ANALYTICS_PROPERTY_ID"
 },
 "dimensionsGA4": {
 "dimensionValues": [
@@ -321,7 +321,7 @@
 "propertyId": {
 "__rl": true,
 "mode": "id",
-"value": "460520224"
+"value": "REPLACE_ME_ANALYTICS_PROPERTY_ID"
 },
 "dimensionsGA4": {
 "dimensionValues": [
@@ -412,7 +412,7 @@
 "propertyId": {
 "__rl": true,
 "mode": "id",
-"value": "460520224"
+"value": "REPLACE_ME_ANALYTICS_PROPERTY_ID"
 },
 "dimensionsGA4": {
 "dimensionValues": [
@@ -480,7 +480,7 @@
 "propertyId": {
 "__rl": true,
 "mode": "id",
-"value": "460520224"
+"value": "REPLACE_ME_ANALYTICS_PROPERTY_ID"
 },
 "dimensionsGA4": {
 "dimensionValues": [

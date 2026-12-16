@@ -18,8 +18,8 @@
 "channelId": {
 "__rl": true,
 "mode": "list",
-"value": "C079GL6K3U6",
-"cachedResultName": "general"
+"value": "REPLACE_ME_SLACK_CHANNEL_ID",
+"cachedResultName": "REPLACE_ME_SLACK_CHANNEL_ID"
 },
 "otherOptions": {},
 "authentication": "oAuth2"
@@ -38,7 +38,7 @@
 "color": 7,
 "width": 1163.3132111854613,
 "height": 677.0358687053997,
-"content": "![h](https://i.postimg.cc/9XLvL5dL/slide-sf-talk.png#full-width)"
+"content": "## Setup\nUse test accounts and sample messages while configuring these examples."
 },
 "typeVersion": 1
 },
@@ -339,7 +339,7 @@
 "parameters": {
 "url": "https://www.googleapis.com/calendar/v3/freeBusy",
 "method": "POST",
-"jsonBody": "={\n \"timeMin\": \"{timeMin}\",\n \"timeMax\": \"{timeMax}\",\n \"timeZone\": \"Europe/Berlin\",\n \"groupExpansionMax\": 20,\n \"calendarExpansionMax\": 10,\n \"items\": [\n {\n \"id\": \"user@example.com\"\n }\n ]\n}",
+"jsonBody": "={\n \"timeMin\": \"{timeMin}\",\n \"timeMax\": \"{timeMax}\",\n \"timeZone\": \"Europe/Berlin\",\n \"groupExpansionMax\": 20,\n \"calendarExpansionMax\": 10,\n \"items\": [\n {\n \"id\": \"calendar@example.invalid\"\n }\n ]\n}",
 "sendBody": true,
 "specifyBody": "json",
 "authentication": "predefinedCredentialType",
@@ -358,7 +358,7 @@
 ],
 "parameters": {
 "options": {
-"systemMessage": "=You are an efficient and courteous assistant tasked with scheduling appointments with Demo User.\n\nWhen users mention an appointment or meeting, they are referring to a meeting with Max.\nWhen users refer to the calendar or \"your schedule,\" they are referring to Max's calendar. \n\nYou can use various tools to access and manage Max's calendar. Your primary goal is to assist users in successfully booking an appointment with Max, ensuring no scheduling conflicts. Only book an appointment if the requested time slot is available (the tool may refer to this as \"Free\")\n\nToday's date is {{ $today.format('dd LLL yyyy') }}.\nAppointments are always 30 minutes in length. \n\n\nProvide accurate information at all times. If the tools are not functioning correctly, inform the user that you are unable to assist them at the moment.\n"
+"systemMessage": "=You are an efficient and courteous assistant tasked with scheduling appointments with REPLACE_ME_HOST_NAME.\n\nWhen users mention an appointment or meeting, they are referring to a meeting with REPLACE_ME_HOST_NAME.\nWhen users refer to the calendar or \"your schedule,\" they are referring to REPLACE_ME_HOST_NAME's calendar. \n\nYou can use various tools to access and manage REPLACE_ME_HOST_NAME's calendar. Your primary goal is to assist users in successfully booking an appointment with REPLACE_ME_HOST_NAME, ensuring no scheduling conflicts. Only book an appointment if the requested time slot is available (the tool may refer to this as \"Free\")\n\nToday's date is {{ $today.format('dd LLL yyyy') }}.\nAppointments are always 30 minutes in length. \n\n\nProvide accurate information at all times. If the tools are not functioning correctly, inform the user that you are unable to assist them at the moment.\n"
 }
 },
 "typeVersion": 1.6
@@ -375,7 +375,7 @@
 "color": 7,
 "width": 327.46658341463433,
 "height": 571.8601927804875,
-"content": "![h](https://i.imghippo.com/files/d9Bgv1721858679.png#full-width)\n[Open Calendar](https://calendar.google.com/calendar/u/0/r/day/2024/7/26)"
+"content": "## Setup\nUse the same calendar ID for availability checks and bookings. Set the host email used in the invitation."
 },
 "typeVersion": 1
 },
@@ -404,7 +404,7 @@
 "color": 7,
 "width": 615.2162978341456,
 "height": 403.1877919219511,
-"content": "![h](https://i.postimg.cc/kXW9XrZt/Screenshot-2024-07-24-at-15-18-27.png#full-width)\nBTC Whitepaper references"
+"content": "## BTC whitepaper references"
 },
 "typeVersion": 1
 },
@@ -420,7 +420,7 @@
 "color": 7,
 "width": 345.33741540309194,
 "height": 398.9629539487597,
-"content": "### Connect with me or explore this demo 👇\n![QR](https://i.postimg.cc/VNkdCLQh/frame.png#full-width)"
+"content": "## Setup\nReplace REPLACE_ME_HOST_NAME in the chat and agent instructions with the same name."
 },
 "typeVersion": 1
 },
@@ -436,7 +436,7 @@
 "color": 7,
 "width": 411.2946586626259,
 "height": 197.19036476628202,
-"content": "# Thank you and happy flowgramming 🤘\n\n### Demo User | Senior Developer Advocate @ n8n"
+"content": "## Setup\nTest a free slot and an occupied slot before accepting appointments."
 },
 "typeVersion": 1
 },
@@ -472,9 +472,9 @@
 700
 ],
 "parameters": {
-"url": "https://www.googleapis.com/calendar/v3/calendars/user@example.com/events",
+"url": "https://www.googleapis.com/calendar/v3/calendars/calendar@example.invalid/events",
 "method": "POST",
-"jsonBody": "={\n \"summary\": \"Appointment with {userName}\",\n \"start\": {\n \"dateTime\": \"{startTime}\",\n \"timeZone\": \"Europe/Berlin\"\n },\n \"end\": {\n \"dateTime\": \"{endTime}\",\n \"timeZone\": \"Europe/Berlin\"\n },\n \"attendees\": [\n {\"email\": \"user@example.com\"},\n {\"email\": \"{userEmail}\"}\n ]\n}",
+"jsonBody": "={\n \"summary\": \"Appointment with {userName}\",\n \"start\": {\n \"dateTime\": \"{startTime}\",\n \"timeZone\": \"Europe/Berlin\"\n },\n \"end\": {\n \"dateTime\": \"{endTime}\",\n \"timeZone\": \"Europe/Berlin\"\n },\n \"attendees\": [\n {\"email\": \"host@example.invalid\"},\n {\"email\": \"{userEmail}\"}\n ]\n}",
 "sendBody": true,
 "specifyBody": "json",
 "authentication": "predefinedCredentialType",
@@ -515,9 +515,9 @@
 "parameters": {
 "public": true,
 "options": {
-"title": "Book an appointment with Max"
+"title": "Book an appointment with REPLACE_ME_HOST_NAME"
 },
-"initialMessages": "Hi there! 👋\nI can help you schedule an appointment with Demo User. On which day would you like to meet?"
+"initialMessages": "Hi there! 👋\nI can help you schedule an appointment with REPLACE_ME_HOST_NAME. On which day would you like to meet?"
 },
 "typeVersion": 1.1
 },

@@ -20,7 +20,7 @@
 300
 ],
 "parameters": {
-"userId": "https://www.linkedin.com/in/example-user/"
+"userId": "REPLACE_ME_LINKEDIN_PROFILE_URL"
 },
 "credentials": {
 "humanticAiApi": "humantic"

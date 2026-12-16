@@ -36,7 +36,7 @@
 "color": 7,
 "width": 636.2128494576581,
 "height": 494.9629292914819,
-"content": "![Siri Template Thumbnail](https://uploads.n8n.io/devrel/wf-siri-header.png#full-width)\n## \"Hey Siri, Ask Agent\" workflow\n**Made by [Demo User](https://www.linkedin.com/in/example) during the [30 Day AI Sprint](https://example.com/)**\n\nThis template integrates with Apple Shortcuts to trigger an n8n AI Agent via a \"Hey Siri\" command. The shortcut prompts for spoken input, transcribes it, and sends it to the workflow's `When Called by Apple Shortcut` Webhook trigger. The AI Agent processes the input and Siri dictates the response back to you.\n\nThe workflow also passes the current date and time to the `AI Agent`, which you can extend with additional context, like data from an App node, for more customized responses.\n\n"
+"content": "## \"Hey Siri, Ask Agent\" workflow\n\nThis template integrates with Apple Shortcuts to trigger an n8n AI Agent via a \"Hey Siri\" command. The shortcut prompts for spoken input, transcribes it, and sends it to the workflow's `When Called by Apple Shortcut` Webhook trigger. The AI Agent processes the input and Siri dictates the response back to you.\n\nThe workflow also passes the current date and time to the `AI Agent`, which you can extend with additional context, like data from an App node, for more customized responses."
 },
 "typeVersion": 1
 },
@@ -67,7 +67,7 @@
 "color": 7,
 "width": 280.2462120317618,
 "height": 438.5821431288714,
-"content": "### Set up steps\n1. Add an OpenAI API credential in `OpenAI Chat Model` node, or replace it with another model. Try `Groq` if you want a free alternative (can be used with free Groq account, no CC).\n2. Copy the \"Production URL\" from `When called by Apple Shortcut` node, you'll need this when setting up the shortcut.\n3. Save and activate this n8n workflow.\n4. Download the [Apple Shortcut here](https://uploads.n8n.io/devrel/ask-agent.shortcut), open it on macOS or iOS. This adds the shortcut to your device.\n5. Open the shortcut and swap URL in `Get contents of\" step to the \"Production URL\" you copied from `When called by Apple Shortcut`.\n6. Test it by saying \"Hey Siri, AI Agent\", then ask a question."
+"content": "### Set up steps\n1. Add an OpenAI API credential in `OpenAI Chat Model` node, or replace it with another model. Try `Groq` if you want a free alternative (can be used with free Groq account, no CC).\n2. Copy the \"Production URL\" from `When called by Apple Shortcut` node, you'll need this when setting up the shortcut.\n3. Save and activate this n8n workflow.\n4. In Apple Shortcuts, create a shortcut with Dictate Text.\n5. Add Get Contents of URL. Use the production webhook URL, POST and a JSON body with the key input set to Dictated Text.\n6. Add Speak Text for the response. Test with a short question."
 },
 "typeVersion": 1
 },
@@ -83,7 +83,7 @@
 "color": 7,
 "width": 330.5152611046425,
 "height": 240.6839895136402,
-"content": "### ... or watch set up video [5 min]\n[![Siri Template Thumbnail](https://uploads.n8n.io/devrel/thumb-siri.png#full-width)](https://youtu.be/dewsB-4iGA8)\n"
+"content": "## Setup\nThe shortcut sends the dictated question as the input field. Check the webhook response before enabling speech."
 },
 "typeVersion": 1
 },

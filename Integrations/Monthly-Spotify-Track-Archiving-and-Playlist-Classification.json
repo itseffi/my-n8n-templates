@@ -57,7 +57,7 @@
 "credentials": {
 "spotifyOAuth2Api": {
 "id": "S9iODAILG9yn19ta",
-"name": "Spotify account - Arnaud's"
+"name": "Spotify account"
 }
 },
 "typeVersion": 4.2
@@ -93,7 +93,7 @@
 "credentials": {
 "anthropicApi": {
 "id": "SsGpCc91NlFBaH2I",
-"name": "Anthropic account - Bertrand"
+"name": "Anthropic account"
 }
 },
 "typeVersion": 1.2
@@ -113,7 +113,7 @@
 "credentials": {
 "spotifyOAuth2Api": {
 "id": "S9iODAILG9yn19ta",
-"name": "Spotify account - Arnaud's"
+"name": "Spotify account"
 }
 },
 "typeVersion": 1
@@ -133,7 +133,7 @@
 "credentials": {
 "spotifyOAuth2Api": {
 "id": "S9iODAILG9yn19ta",
-"name": "Spotify account - Arnaud's"
+"name": "Spotify account"
 }
 },
 "typeVersion": 1
@@ -194,7 +194,7 @@
 "operation": "equals"
 },
 "leftValue": "={{ $json.owner.display_name }}",
-"rightValue": "Arnaud"
+"rightValue": "REPLACE_ME_SPOTIFY_DISPLAY_NAME"
 }
 ]
 }
@@ -311,21 +311,20 @@
 "sheetName": {
 "__rl": true,
 "mode": "list",
-"value": "gid=0",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/19VwKRDbsh8uU6xitnTXUjk1u73XCGThzyE8nv1YsP24/edit#gid=0",
-"cachedResultName": "tracks listing"
+"value": "REPLACE_ME_SHEET_ID",
+"cachedResultName": "REPLACE_ME_SHEET_ID (tracks listing)"
 },
 "documentId": {
 "__rl": true,
 "mode": "url",
-"value": "https://docs.google.com/spreadsheets/d/19VwKRDbsh8uU6xitnTXUjk1u73XCGThzyE8nv1YsP24/edit?gid=0#gid=0"
+"value": "REPLACE_ME_SPREADSHEET_URL"
 },
 "combineFilters": "OR"
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
 "id": "8UJ5YBcPU0IOkjEd",
-"name": "Google Sheets - Arnaud Growth Perso"
+"name": "Google Sheets account"
 }
 },
 "typeVersion": 4.5
@@ -440,7 +439,7 @@
 "credentials": {
 "spotifyOAuth2Api": {
 "id": "S9iODAILG9yn19ta",
-"name": "Spotify account - Arnaud's"
+"name": "Spotify account"
 }
 },
 "retryOnFail": true,
@@ -471,7 +470,7 @@
 "parameters": {
 "width": 1055,
 "height": 1188.074539731524,
-"content": "# Monthly Spotify Track Archiving and Playlist Classification\n\nThis n8n workflow allows you to automatically archive your monthly Spotify liked tracks in a Google Sheet, along with playlist details and descriptions. Based on this data, Claude 3.5 is used to classify each track into multiple playlists and add them in bulk.\n\n## Who is this template for?\nThis workflow template is perfect for Spotify users who want to systematically archive their listening history and organize their tracks into custom playlists.\n\n## What problem does this workflow solve?\nIt automates the monthly process of tracking, storing, and categorizing Spotify tracks into relevant playlists, helping users maintain well-organized music collections and keep a historical record of their listening habits.\n\n## Workflow Overview\n- **Trigger Options**: Can be initiated manually or on a set schedule.\n- **Spotify Playlists Retrieval**: Fetches the current playlists and filters them by owner.\n- **Track Details Collection**: Retrieves information such as track ID and popularity from the user’s library.\n- **Audio Features Fetching**: Uses Spotify's API to get audio features for each track.\n- **Data Merging**: Combines track information with their audio features.\n- **Duplicate Checking**: Filters out tracks that have already been logged in Google Sheets.\n- **Data Logging**: Archives new tracks into a Google Sheet.\n- **AI Classification**: Uses an AI model to classify tracks into suitable playlists.\n- **Playlist Updates**: Adds classified tracks to the corresponding playlists.\n\n## Setup Instructions\n1. **Credentials Setup**: \n Make sure you have valid Spotify OAuth2 and Google Sheets access credentials.\n2. **Trigger Configuration**: \n Choose between manual or scheduled triggers to start the workflow.\n3. **Google Sheets Preparation**: \n Set up a Google Sheet with the necessary structure for logging track details.\n4. **Spotify Playlists Setup**: \n Have a diverse range of playlists and exhaustive description (see example) ready to accommodate different music genres and moods.\n\n## Customization Options\n- **Adjust Playlist Conditions**: \n Modify the AI model’s classification criteria to align with your personal music preferences.\n- **Enhance Track Analysis**: \n Incorporate additional audio features or external data sources for more refined track categorization.\n- **Personalize Data Logging**: \n Customize which track attributes to log in Google Sheets based on your archival preferences.\n- **Configure Scheduling**: \n Set a preferred schedule for periodic track archiving, e.g., monthly or weekly.\n\n## Cost Estimate \nFor 300 tracks, the token usage amounts to approximately 60,000 tokens (58,000 for input and 2,000 for completion), costing around 20 cents with Claude 3.5 Sonnet (as of October 2024)."
+"content": "# Monthly Spotify Track Archiving and Playlist Classification\n\nThis n8n workflow allows you to automatically archive your monthly Spotify liked tracks in a Google Sheet, along with playlist details and descriptions. Based on this data, Claude 3.5 is used to classify each track into multiple playlists and add them in bulk.\n\n## Who is this template for?\nThis workflow template is perfect for Spotify users who want to systematically archive their listening history and organize their tracks into custom playlists.\n\n## What problem does this workflow solve?\nIt automates the monthly process of tracking, storing, and categorizing Spotify tracks into relevant playlists, helping users maintain well-organized music collections and keep a historical record of their listening habits.\n\n## Workflow Overview\n- **Trigger Options**: Can be initiated manually or on a set schedule.\n- **Spotify Playlists Retrieval**: Fetches the current playlists and filters them by owner.\n- **Track Details Collection**: Retrieves information such as track ID and popularity from the user’s library.\n- **Audio Features Fetching**: Uses Spotify's API to get audio features for each track.\n- **Data Merging**: Combines track information with their audio features.\n- **Duplicate Checking**: Filters out tracks that have already been logged in Google Sheets.\n- **Data Logging**: Archives new tracks into a Google Sheet.\n- **AI Classification**: Uses an AI model to classify tracks into suitable playlists.\n- **Playlist Updates**: Adds classified tracks to the corresponding playlists.\n\n## Setup Instructions\n1. **Credentials Setup**: \nConnect your Spotify and Google Sheets accounts. Replace REPLACE_ME_SPOTIFY_DISPLAY_NAME with the exact Spotify display name of the playlist owner, including capitalization.\n2. **Trigger Configuration**: \n Choose between manual or scheduled triggers to start the workflow.\n3. **Google Sheets Preparation**: \n Set up a Google Sheet with the necessary structure for logging track details.\n4. **Spotify Playlists Setup**: \n Have a diverse range of playlists and exhaustive description (see example) ready to accommodate different music genres and moods.\n\n## Customization Options\n- **Adjust Playlist Conditions**: \n Modify the AI model’s classification criteria to align with your personal music preferences.\n- **Enhance Track Analysis**: \n Incorporate additional audio features or external data sources for more refined track categorization.\n- **Personalize Data Logging**: \n Customize which track attributes to log in Google Sheets based on your archival preferences.\n- **Configure Scheduling**: \n Set a preferred schedule for periodic track archiving, e.g., monthly or weekly.\n\n## Cost Estimate \nFor 300 tracks, the token usage amounts to approximately 60,000 tokens (58,000 for input and 2,000 for completion), costing around 20 cents with Claude 3.5 Sonnet (as of October 2024)."
 },
 "typeVersion": 1
 },
@@ -528,21 +527,20 @@
 "sheetName": {
 "__rl": true,
 "mode": "list",
-"value": 1684849334,
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/19VwKRDbsh8uU6xitnTXUjk1u73XCGThzyE8nv1YsP24/edit#gid=1684849334",
-"cachedResultName": "playslists listing"
+"value": "REPLACE_ME_SHEET_ID_2",
+"cachedResultName": "REPLACE_ME_SHEET_ID_2 (playslists listing)"
 },
 "documentId": {
 "__rl": true,
 "mode": "url",
-"value": "https://docs.google.com/spreadsheets/d/19VwKRDbsh8uU6xitnTXUjk1u73XCGThzyE8nv1YsP24/edit?gid=0#gid=0"
+"value": "REPLACE_ME_SPREADSHEET_URL"
 },
 "combineFilters": "OR"
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
 "id": "8UJ5YBcPU0IOkjEd",
-"name": "Google Sheets - Arnaud Growth Perso"
+"name": "Google Sheets account"
 }
 },
 "typeVersion": 4.5
@@ -820,20 +818,19 @@
 "sheetName": {
 "__rl": true,
 "mode": "list",
-"value": "gid=0",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/19VwKRDbsh8uU6xitnTXUjk1u73XCGThzyE8nv1YsP24/edit#gid=0",
-"cachedResultName": "tracks listing"
+"value": "REPLACE_ME_SHEET_ID",
+"cachedResultName": "REPLACE_ME_SHEET_ID (tracks listing)"
 },
 "documentId": {
 "__rl": true,
 "mode": "url",
-"value": "https://docs.google.com/spreadsheets/d/19VwKRDbsh8uU6xitnTXUjk1u73XCGThzyE8nv1YsP24/edit?gid=0#gid=0"
+"value": "REPLACE_ME_SPREADSHEET_URL"
 }
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
 "id": "8UJ5YBcPU0IOkjEd",
-"name": "Google Sheets - Arnaud Growth Perso"
+"name": "Google Sheets account"
 }
 },
 "typeVersion": 4.5
@@ -891,20 +888,19 @@
 "sheetName": {
 "__rl": true,
 "mode": "list",
-"value": 1684849334,
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/19VwKRDbsh8uU6xitnTXUjk1u73XCGThzyE8nv1YsP24/edit#gid=1684849334",
-"cachedResultName": "playslists listing"
+"value": "REPLACE_ME_SHEET_ID_2",
+"cachedResultName": "REPLACE_ME_SHEET_ID_2 (playslists listing)"
 },
 "documentId": {
 "__rl": true,
 "mode": "url",
-"value": "https://docs.google.com/spreadsheets/d/19VwKRDbsh8uU6xitnTXUjk1u73XCGThzyE8nv1YsP24/edit?gid=0#gid=0"
+"value": "REPLACE_ME_SPREADSHEET_URL"
 }
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
 "id": "8UJ5YBcPU0IOkjEd",
-"name": "Google Sheets - Arnaud Growth Perso"
+"name": "Google Sheets account"
 }
 },
 "typeVersion": 4.5

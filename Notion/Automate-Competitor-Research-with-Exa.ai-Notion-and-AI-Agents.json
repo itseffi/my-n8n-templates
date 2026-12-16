@@ -623,9 +623,8 @@
 "databaseId": {
 "__rl": true,
 "mode": "list",
-"value": "2d1c3c72-6e8e-42f3-aece-c6338fd24333",
-"cachedResultUrl": "https://www.notion.so/2d1c3c726e8e42f3aecec6338fd24333",
-"cachedResultName": "n8n Competitor Analysis"
+"value": "REPLACE_ME_NOTION_DATABASE_ID",
+"cachedResultName": "REPLACE_ME_NOTION_DATABASE_ID"
 },
 "propertiesUi": {
 "propertyValues": [
@@ -934,7 +933,7 @@
 "color": 7,
 "width": 529.1065295866968,
 "height": 572.5257167828777,
-"content": "## Step 6. Collect Results and Send to Notion\n[Read more about using Notion](https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.notion)\n\nFinally, once the agent's have completed their tasks successfully, we compiled a competitor report and insert it as a new row in our Notion table.\nYou can check out a copy of this table here: https://jimleuk.notion.site/2d1c3c726e8e42f3aecec6338fd24333?v=de020fa196f34cdeb676daaeae44e110&pvs=4"
+"content": "## Step 6. Collect Results and Send to Notion\n[Read more about using Notion](https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.notion)\n\nFinally, once the agent's have completed their tasks successfully, we compiled a competitor report and insert it as a new row in our Notion table.\nCreate a Notion database with Name (title) and text properties Founded, Funding Status, Money Raised, Positive Reviews (%), Pros and Cons. Share it with your integration and select it in the Notion node."
 },
 "typeVersion": 1
 },
@@ -1356,4 +1355,4 @@ null,
 ]
 }
 }
-}Automate Competitor Research with Exa.ai, Notion and AI AgentsAutomate Competitor Research with Exa.ai, Notion and AI AgentsAutomate Competitor Research with Exa.ai, Notion and AI Agents
+}

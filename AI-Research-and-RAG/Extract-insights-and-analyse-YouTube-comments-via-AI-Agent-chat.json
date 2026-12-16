@@ -15,7 +15,7 @@
 "color": 7,
 "width": 330.5152611046425,
 "height": 239.5888196628349,
-"content": "### ... or watch set up video [13 min]\n[![Youtube Thumbnail](https://cflobdhpqwnoisuctsoc.supabase.co/storage/v1/object/public/my_storage/Youtube%20AI%20Agent%20Blur.png)](https://youtu.be/6RmLZS8Yl4E)\n"
+"content": "## Setup\nConnect the YouTube and model credentials. Test with one public video before analyzing a channel."
 },
 "typeVersion": 1
 },
@@ -31,7 +31,7 @@
 "color": 7,
 "width": 636.2128494576581,
 "height": 497.1532689930921,
-"content": "![Demo Logo](https://cflobdhpqwnoisuctsoc.supabase.co/storage/v1/object/public/my_storage/banner.png)\n## AI Agent To Chat With Youtube\n**Made by [Workflow Author](https://www.linkedin.com/in/example/) from community [Demo Community](https://www.example.com/community)**\n\nNavigating the content generation and optimization process can be complex, especially without significant audience insight. This workflow automates insights extraction from YouTube videos and comments, empowering users to create more engaging and relevant content effectively.\n\nThe workflow integrates various APIs to gather insights from YouTube videos, enabling automated commentary analysis, video transcription, and thumbnail evaluation. The main functionalities include:\n- Extracting user preferences from comments.\n- Transcribing video content for enhanced understanding.\n- Analyzing thumbnails via AI for maximum viewer engagement insights.\n\n"
+"content": "## AI Agent To Chat With Youtube\n\nNavigating the content generation and optimization process can be complex, especially without significant audience insight. This workflow automates insights extraction from YouTube videos and comments, empowering users to create more engaging and relevant content effectively.\n\nThe workflow integrates various APIs to gather insights from YouTube videos, enabling automated commentary analysis, video transcription, and thumbnail evaluation. The main functionalities include:\n- Extracting user preferences from comments.\n- Transcribing video content for enhanced understanding.\n- Analyzing thumbnails via AI for maximum viewer engagement insights."
 },
 "typeVersion": 1
 },
@@ -65,7 +65,7 @@
 "credentials": {
 "openAiApi": {
 "id": "zJhr5piyEwVnWtaI",
-"name": "OpenAi club"
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -862,7 +862,7 @@
 "credentials": {
 "openAiApi": {
 "id": "SphXAX7rlwRLkiox",
-"name": "Test club key"
+"name": "OpenAI account 2"
 }
 },
 "typeVersion": 1.7

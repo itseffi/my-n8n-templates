@@ -4,7 +4,7 @@
 "instanceId": "d868e3d040e7bda892c81b17cf446053ea25d2556fcef89cbe19dd61a3e876e9",
 "templateCredsSetupCompleted": true
 },
-"name": "Printify Automation - Update Title and Description - Demo Author",
+"name": "Printify Automation - Update Title and Description",
 "tags": [
 {
 "id": "NBHymnfw5EIluMXO",
@@ -192,7 +192,7 @@
 "id": "887815dd-21d5-41d7-b429-5f4361cf93b3",
 "name": "brand_name",
 "type": "string",
-"value": "Demo Author"
+"value": "REPLACE_ME_STORE_NAME"
 },
 {
 "id": "cbaa3dc0-825c-44e4-8a27-061f49daf249",
@@ -223,7 +223,7 @@
 "color": 6,
 "width": 250,
 "height": 1066.0405523297766,
-"content": "# Demo Author \n![Demo Author](https://example.com/avatar.png"
+"content": "## Setup\nSet REPLACE_ME_STORE_NAME and select your spreadsheet. Check a single product before updating your catalog."
 },
 "typeVersion": 1
 },
@@ -268,16 +268,14 @@
 "sheetName": {
 "__rl": true,
 "mode": "list",
-"value": "gid=0",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1A6Phr6QwnMltm1_O6dVGAzmSPlOwuwp7RbCiLSvd9l0/edit#gid=0",
-"cachedResultName": "Sheet1"
+"value": "REPLACE_ME_SHEET_ID",
+"cachedResultName": "REPLACE_ME_SHEET_ID (Sheet1)"
 },
 "documentId": {
 "__rl": true,
 "mode": "list",
-"value": "1A6Phr6QwnMltm1_O6dVGAzmSPlOwuwp7RbCiLSvd9l0",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1A6Phr6QwnMltm1_O6dVGAzmSPlOwuwp7RbCiLSvd9l0/edit?usp=drivesdk",
-"cachedResultName": "Printify - Demo Author"
+"value": "REPLACE_ME_SPREADSHEET_ID",
+"cachedResultName": "REPLACE_ME_SPREADSHEET_ID"
 }
 },
 "credentials": {
@@ -454,16 +452,14 @@
 "sheetName": {
 "__rl": true,
 "mode": "list",
-"value": "gid=0",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1Ql9TGAzZCSdSqrHvkZLcsBPoNMAjNpPVsELkumP2heM/edit#gid=0",
-"cachedResultName": "Sheet1"
+"value": "REPLACE_ME_SHEET_ID",
+"cachedResultName": "REPLACE_ME_SHEET_ID (Sheet1)"
 },
 "documentId": {
 "__rl": true,
 "mode": "list",
-"value": "1A6Phr6QwnMltm1_O6dVGAzmSPlOwuwp7RbCiLSvd9l0",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1A6Phr6QwnMltm1_O6dVGAzmSPlOwuwp7RbCiLSvd9l0/edit?usp=drivesdk",
-"cachedResultName": "Printify - Demo Author"
+"value": "REPLACE_ME_SPREADSHEET_ID",
+"cachedResultName": "REPLACE_ME_SPREADSHEET_ID"
 }
 },
 "credentials": {
@@ -638,16 +634,14 @@
 "sheetName": {
 "__rl": true,
 "mode": "list",
-"value": "gid=0",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1A6Phr6QwnMltm1_O6dVGAzmSPlOwuwp7RbCiLSvd9l0/edit#gid=0",
-"cachedResultName": "Sheet1"
+"value": "REPLACE_ME_SHEET_ID",
+"cachedResultName": "REPLACE_ME_SHEET_ID (Sheet1)"
 },
 "documentId": {
 "__rl": true,
 "mode": "list",
-"value": "1A6Phr6QwnMltm1_O6dVGAzmSPlOwuwp7RbCiLSvd9l0",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1A6Phr6QwnMltm1_O6dVGAzmSPlOwuwp7RbCiLSvd9l0/edit?usp=drivesdk",
-"cachedResultName": "Printify - Demo Author"
+"value": "REPLACE_ME_SPREADSHEET_ID",
+"cachedResultName": "REPLACE_ME_SPREADSHEET_ID"
 }
 },
 "credentials": {

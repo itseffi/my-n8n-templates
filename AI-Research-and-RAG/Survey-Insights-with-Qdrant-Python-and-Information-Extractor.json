@@ -104,16 +104,14 @@
 "sheetName": {
 "__rl": true,
 "mode": "list",
-"value": "gid=0",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1-168Vm-1kCeHkqGLAs6odha4DhPE93njfHlYIviKE50/edit#gid=0",
-"cachedResultName": "Sheet1"
+"value": "REPLACE_ME_SHEET_ID",
+"cachedResultName": "REPLACE_ME_SHEET_ID (Sheet1)"
 },
 "documentId": {
 "__rl": true,
 "mode": "list",
-"value": "1-168Vm-1kCeHkqGLAs6odha4DhPE93njfHlYIviKE50",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1-168Vm-1kCeHkqGLAs6odha4DhPE93njfHlYIviKE50/edit?usp=drivesdk",
-"cachedResultName": "Remote Working Survey Responses"
+"value": "REPLACE_ME_SPREADSHEET_ID",
+"cachedResultName": "REPLACE_ME_SPREADSHEET_ID"
 }
 },
 "credentials": {
@@ -356,12 +354,12 @@
 "canBeUsedToMatch": true
 },
 {
-"id": "The responses indicate that two participants have the same name, 'Kwame Nkosi', which suggests a commonality in names or cultural naming traditions among the respondents. This could highlight the importance of understanding cultural context in survey responses.",
+"id": "The responses indicate that two participants have the same name, 'Sample Respondent A', which suggests a commonality in names or cultural naming traditions among the respondents. This could highlight the importance of understanding cultural context in survey responses.",
 "type": "string",
 "display": true,
 "removed": false,
 "required": false,
-"displayName": "The responses indicate that two participants have the same name, 'Kwame Nkosi', which suggests a commonality in names or cultural naming traditions among the respondents. This could highlight the importance of understanding cultural context in survey responses.",
+"displayName": "The responses indicate that two participants have the same name, 'Sample Respondent A', which suggests a commonality in names or cultural naming traditions among the respondents. This could highlight the importance of understanding cultural context in survey responses.",
 "defaultMatch": false,
 "canBeUsedToMatch": true
 },
@@ -396,12 +394,12 @@
 "canBeUsedToMatch": true
 },
 {
-"id": "Participant 77,Kwame Nkosi\nParticipant 17,Kwame Nkosi\nParticipant 54,Kwame Nkansah",
+"id": "Participant 77,Sample Respondent A\nParticipant 17,Sample Respondent A\nParticipant 54,Sample Respondent B",
 "type": "string",
 "display": true,
 "removed": false,
 "required": false,
-"displayName": "Participant 77,Kwame Nkosi\nParticipant 17,Kwame Nkosi\nParticipant 54,Kwame Nkansah",
+"displayName": "Participant 77,Sample Respondent A\nParticipant 17,Sample Respondent A\nParticipant 54,Sample Respondent B",
 "defaultMatch": false,
 "canBeUsedToMatch": true
 }
@@ -794,7 +792,7 @@
 "parameters": {
 "width": 400.381109509268,
 "height": 679.5610243514676,
-"content": "## Try It Out!\n\n### This workflow generates highly-detailed insights from survey responses. Works best when dealing with a large number of participants.\n\n* Import survey responses and vectorise in Qdrant vectorstore.\n* Identify clusters of popular responses to questions using K-means clustering algorithm. \n* Each valid cluster is analysed and summarised by LLM.\n* Export LLM response and cluster results back into sheet.\n\nCheck out the reference google sheet here: https://docs.google.com/spreadsheets/d/e/2PACX-1vT6m8XH8JWJTUAfwojc68NAUGC7q0lO7iV738J7aO5fuVjiVzdTRRPkMmT1C4N8TwejaiT0XrmF1Q48/pubhtml\n\n### Need Help?\nJoin the [Discord](https://discord.com/invite/XPKeKXeB7d) or ask in the [Forum](https://community.n8n.io/)!\n\nHappy Hacking!"
+"content": "## Try It Out!\n\n### This workflow generates highly-detailed insights from survey responses. Works best when dealing with a large number of participants.\n\n* Import survey responses and vectorise in Qdrant vectorstore.\n* Identify clusters of popular responses to questions using K-means clustering algorithm. \n* Each valid cluster is analysed and summarised by LLM.\n* Export LLM response and cluster results back into sheet.\n\nCreate a sheet with survey questions as column headers and one respondent per row. Select it in Get Survey Results and allow the integration to create the insights tab.\n\n### Need Help?\nJoin the [Discord](https://discord.com/invite/XPKeKXeB7d) or ask in the [Forum](https://community.n8n.io/)!\n\nHappy Hacking!"
 },
 "typeVersion": 1
 },

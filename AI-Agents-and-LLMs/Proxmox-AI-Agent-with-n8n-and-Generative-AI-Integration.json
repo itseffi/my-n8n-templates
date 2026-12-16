@@ -826,7 +826,7 @@
 "color": 4,
 "width": 475.27306699862953,
 "height": 515.4734551650874,
-"content": "## Developed by Workflow Author\n\nThank you for using this workflow template. It has taken me countless hours of hard work, research, and dedication to develop, and I sincerely hope it adds value to your work.\n\nIf you find this template helpful, I kindly ask you to consider supporting my efforts. Your support will help me continue improving and creating more valuable resources.\n\nYou can contribute via PayPal here:\n\nhttp://example.com/donate\n\nAdditionally, when sharing this template, I would greatly appreciate it if you include my original information to ensure proper credit is given.\n\nThank you for your generosity and support!\nEmail : author@example.com\nhttps://linkedin.com/in/example\nhttps://example.com\nhttps://youtube.com/@example"
+"content": "## Setup\nUse a test environment and review the available Proxmox actions before enabling the agent."
 },
 "typeVersion": 1
 }

@@ -103,16 +103,14 @@
 "sheetName": {
 "__rl": true,
 "mode": "list",
-"value": "gid=0",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1s1v58pqGaVha9g_evNX4UEMchzteO7CyLNp87tcKJ1Q/edit#gid=0",
-"cachedResultName": "Sheet1"
+"value": "REPLACE_ME_SHEET_ID",
+"cachedResultName": "REPLACE_ME_SHEET_ID (Sheet1)"
 },
 "documentId": {
 "__rl": true,
 "mode": "list",
-"value": "1s1v58pqGaVha9g_evNX4UEMchzteO7CyLNp87tcKJ1Q",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1s1v58pqGaVha9g_evNX4UEMchzteO7CyLNp87tcKJ1Q/edit?usp=drivesdk",
-"cachedResultName": "Docs Summarise Data"
+"value": "REPLACE_ME_SPREADSHEET_ID",
+"cachedResultName": "REPLACE_ME_SPREADSHEET_ID"
 }
 },
 "credentials": {
@@ -161,9 +159,8 @@
 "folderToWatch": {
 "__rl": true,
 "mode": "list",
-"value": "1H8Xe2uIO0sI-QdxFsDH0Yg_w9RaPOoD_",
-"cachedResultUrl": "https://drive.google.com/drive/folders/1H8Xe2uIO0sI-QdxFsDH0Yg_w9RaPOoD_",
-"cachedResultName": "yashdata"
+"value": "REPLACE_ME_DRIVE_FOLDER_ID",
+"cachedResultName": "REPLACE_ME_DRIVE_FOLDER_ID"
 },
 "authentication": "serviceAccount"
 },
@@ -283,7 +280,7 @@
 "parameters": {
 "color": 5,
 "width": 1280,
-"content": "## Description\nThis workflow is created by WeblineIndia, it streamlines and automates the end-to-end process of managing recently added document files in Google Drive. It begins by identifying the most recently uploaded .doc file in a designated folder within Google Drive. The document's content is then directly retrieved and passed through an AI-powered summarization model that condenses the content into a concise and meaningful summary. Finally, the summarized content, along with relevant metadata such as the document's name, upload date, and other details, is systematically stored in a Google Sheet. This ensures easy reference, enhanced organization, and quick access to key information, making it an ideal solution for managing and summarizing large volumes of document data efficiently."
+"content": "## Description\nThis workflow streamlines and automates the end-to-end process of managing recently added document files in Google Drive. It begins by identifying the most recently uploaded .doc file in a designated folder within Google Drive. The document's content is then directly retrieved and passed through an AI-powered summarization model that condenses the content into a concise and meaningful summary. Finally, the summarized content, along with relevant metadata such as the document's name, upload date, and other details, is systematically stored in a Google Sheet. This ensures easy reference, enhanced organization, and quick access to key information, making it an ideal solution for managing and summarizing large volumes of document data efficiently."
 },
 "typeVersion": 1
 }

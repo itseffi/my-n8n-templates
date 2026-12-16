@@ -70,8 +70,8 @@
 "channelId": {
 "__rl": true,
 "mode": "list",
-"value": "C07QMTJHR0A",
-"cachedResultName": "ai-chat-gemini"
+"value": "REPLACE_ME_SLACK_CHANNEL_ID",
+"cachedResultName": "REPLACE_ME_SLACK_CHANNEL_ID"
 },
 "otherOptions": {
 "mrkdwn": true,
@@ -81,7 +81,7 @@
 "credentials": {
 "slackApi": {
 "id": "DFQMzAsWKIdZFCR4",
-"name": "Slack account - iKemo"
+"name": "Slack account"
 }
 },
 "typeVersion": 2.1
@@ -102,8 +102,8 @@
 "calendar": {
 "__rl": true,
 "mode": "list",
-"value": "user@example.com",
-"cachedResultName": "user@example.com"
+"value": "REPLACE_ME_CALENDAR_ID",
+"cachedResultName": "REPLACE_ME_CALENDAR_ID"
 },
 "operation": "getAll",
 "descriptionType": "manual",

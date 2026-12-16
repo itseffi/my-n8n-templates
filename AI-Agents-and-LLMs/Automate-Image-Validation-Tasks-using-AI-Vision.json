@@ -44,7 +44,7 @@
 "id": "6baa3e08-8957-454e-8ee9-d5414a0ff990",
 "name": "data",
 "type": "array",
-"value": "={{\n[\n{\n \"name\": \"portrait_1\",\n \"url\": \"https://drive.google.com/file/d/1zs963iFkO-3g2rKak8Hcy555h55D8gjF/view?usp=sharing\"\n},\n{\n \"name\": \"portrait_2\",\n \"url\": \"https://drive.google.com/file/d/19FyDcs68dZauQSEf6SEulJMag51SPsFy/view?usp=sharing\"\n},\n{\n \"name\": \"portrait_3\",\n \"url\": \"https://drive.google.com/file/d/1gbXjfNYE7Tvuw_riFmHMKoqPPu696VfW/view?usp=sharing\",\n\n},\n{\n \"name\": \"portrait_4\",\n \"url\": \"https://drive.google.com/file/d/1s19hYdxgfMkrnU25l6YIDq-myQr1tQMa/view?usp=sharing\"\n},\n{\n \"name\": \"portrait_5\",\n \"url\": \"https://drive.google.com/file/d/193FqIXJWAKj6O2SmOj3cLBfypHBkgdI5/view?usp=sharing\"\n}\n]\n}}"
+"value": "={{\n[\n{\n \"name\": \"portrait_1\",\n \"url\": \"REPLACE_ME_DRIVE_FILE_URL\"\n},\n{\n \"name\": \"portrait_2\",\n \"url\": \"REPLACE_ME_DRIVE_FILE_URL_2\"\n},\n{\n \"name\": \"portrait_3\",\n \"url\": \"REPLACE_ME_DRIVE_FILE_URL_3\",\n\n},\n{\n \"name\": \"portrait_4\",\n \"url\": \"REPLACE_ME_DRIVE_FILE_URL_4\"\n},\n{\n \"name\": \"portrait_5\",\n \"url\": \"REPLACE_ME_DRIVE_FILE_URL_5\"\n}\n]\n}}"
 }
 ]
 }

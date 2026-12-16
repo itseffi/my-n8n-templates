@@ -92,8 +92,8 @@
 "calendar": {
 "__rl": true,
 "mode": "list",
-"value": "c_5792bdf04bc395cbcbc6f7b754268245a33779d36640cc80a357711aa2f09a0a@group.calendar.google.com",
-"cachedResultName": "n8n-events"
+"value": "REPLACE_ME_CALENDAR_ID",
+"cachedResultName": "REPLACE_ME_CALENDAR_ID"
 },
 "operation": "getAll"
 },
@@ -250,10 +250,10 @@
 "parameters": {
 "textBody": "={{ $json.text }}",
 "operation": "send",
-"phoneNumberId": "477115632141067",
+"phoneNumberId": "REPLACE_ME_WHATSAPP_PHONE_NUMBER_ID",
 "requestOptions": {},
 "additionalFields": {},
-"recipientPhoneNumber": "44123456789"
+"recipientPhoneNumber": "REPLACE_ME_RECIPIENT_PHONE"
 },
 "credentials": {
 "whatsAppApi": {

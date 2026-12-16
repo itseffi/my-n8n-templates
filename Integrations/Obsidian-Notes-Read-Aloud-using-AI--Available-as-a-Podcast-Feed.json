@@ -402,16 +402,14 @@
 "sheetName": {
 "__rl": true,
 "mode": "list",
-"value": "gid=0",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1F73a7uuzLAq916w2JFndumv0JhnCAvOTN-Cn_OOP3uA/edit#gid=0",
-"cachedResultName": "Blad1"
+"value": "REPLACE_ME_SHEET_ID",
+"cachedResultName": "REPLACE_ME_SHEET_ID (Blad1)"
 },
 "documentId": {
 "__rl": true,
 "mode": "list",
-"value": "1F73a7uuzLAq916w2JFndumv0JhnCAvOTN-Cn_OOP3uA",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1F73a7uuzLAq916w2JFndumv0JhnCAvOTN-Cn_OOP3uA/edit?usp=drivesdk",
-"cachedResultName": "obsidian-n8n"
+"value": "REPLACE_ME_SPREADSHEET_ID",
+"cachedResultName": "REPLACE_ME_SPREADSHEET_ID"
 }
 },
 "credentials": {
@@ -435,16 +433,14 @@
 "sheetName": {
 "__rl": true,
 "mode": "list",
-"value": "gid=0",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1F73a7uuzLAq916w2JFndumv0JhnCAvOTN-Cn_OOP3uA/edit#gid=0",
-"cachedResultName": "Blad1"
+"value": "REPLACE_ME_SHEET_ID",
+"cachedResultName": "REPLACE_ME_SHEET_ID (Blad1)"
 },
 "documentId": {
 "__rl": true,
 "mode": "list",
-"value": "1F73a7uuzLAq916w2JFndumv0JhnCAvOTN-Cn_OOP3uA",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1F73a7uuzLAq916w2JFndumv0JhnCAvOTN-Cn_OOP3uA/edit?usp=drivesdk",
-"cachedResultName": "obsidian-n8n"
+"value": "REPLACE_ME_SPREADSHEET_ID",
+"cachedResultName": "REPLACE_ME_SPREADSHEET_ID"
 }
 },
 "credentials": {
@@ -590,25 +586,25 @@
 "id": "f5008697-3e52-4ae2-94da-c059b60a6de9",
 "name": "authorName",
 "type": "string",
-"value": "Your Name"
+"value": "REPLACE_ME_AUTHOR_NAME"
 },
 {
 "id": "6595bf45-e054-4e18-ade9-13e38e6efedb",
 "name": "ownerName",
 "type": "string",
-"value": "Owner Name"
+"value": "REPLACE_ME_OWNER_NAME"
 },
 {
 "id": "b21efe1c-e5b5-4bb3-bf07-a52859c7a607",
 "name": "ownerEmail",
 "type": "string",
-"value": "user@example.com"
+"value": "owner@example.invalid"
 },
 {
 "id": "3f0b090c-0b5e-41cb-9841-05b7b8f83126",
 "name": "coverImageUrl",
 "type": "string",
-"value": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPDcMnpgGkzIFxDpDaHEIFVg_D6nVG5Z0pPA&s"
+"value": "REPLACE_ME_COVER_IMAGE_URL"
 },
 {
 "id": "1fb27792-1f2b-4a9a-a353-a64e31bb4747",

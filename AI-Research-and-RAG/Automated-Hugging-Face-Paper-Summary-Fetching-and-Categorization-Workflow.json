@@ -358,7 +358,7 @@
 {
 "json": {
 "query": {
-"imageURL": "https://storage.googleapis.com/n8n-qdrant-demo/agricultural-crops%2Fcotton%2Fimage%20(36).jpg"
+"imageURL": "REPLACE_ME_SAMPLE_IMAGE_URL"
 }
 }
 }

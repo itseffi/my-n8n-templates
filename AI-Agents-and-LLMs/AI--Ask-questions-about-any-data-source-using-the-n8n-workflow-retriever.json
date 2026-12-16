@@ -62,7 +62,7 @@
 "credentials": {
 "openAiApi": {
 "id": "4jRB4A20cPycBqP5",
-"name": "OpenAI account - n8n"
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1

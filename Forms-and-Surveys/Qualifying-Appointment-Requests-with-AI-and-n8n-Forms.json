@@ -41,7 +41,7 @@
 }
 ]
 },
-"formDescription": "Welcome to Jim's Appointment Form.\nBefore we set a date, please tell me a little about yourself and how I can help."
+"formDescription": "Welcome to REPLACE_ME_HOST_NAME's Appointment Form.\nBefore we set a date, please tell me a little about yourself and how I can help."
 },
 "typeVersion": 2.1
 },
@@ -217,7 +217,7 @@
 ],
 "webhookId": "ab9c6c5e-334d-44bb-a8fd-a58140bc680d",
 "parameters": {
-"sendTo": "=admin@example.com",
+"sendTo": "=recipient@example.invalid",
 "message": "=<h2>A new appointment request was submitted!</h2>\n<p>\nRequesting appointment date is <strong>{{ DateTime.fromISO($('Execute Workflow Trigger').item.json.dateTime).format('EEE, dd MMM @ t') }}</strong>.\n</p>\n<p>\nName: {{ $('Execute Workflow Trigger').first().json.name }}<br/>\nEmail: {{ $('Execute Workflow Trigger').first().json.email }}<br/>\nEnquiry Summary: {{ $json.text }}<br/>\nSubmitted at: {{ $('Execute Workflow Trigger').first().json.submittedAt }}\n</p>",
 "subject": "New Appointment Request!",
 "operation": "sendAndWait",
@@ -303,11 +303,11 @@
 "calendar": {
 "__rl": true,
 "mode": "list",
-"value": "c_5792bdf04bc395cbcbc6f7b754268245a33779d36640cc80a357711aa2f09a0a@group.calendar.google.com",
-"cachedResultName": "n8n-events"
+"value": "REPLACE_ME_CALENDAR_ID",
+"cachedResultName": "REPLACE_ME_CALENDAR_ID"
 },
 "additionalFields": {
-"summary": "=Appointment Scheduled - {{ $('Execute Workflow Trigger').item.json.name }} & Jim",
+"summary": "=Appointment Scheduled - {{ $('Execute Workflow Trigger').item.json.name }} & REPLACE_ME_HOST_NAME",
 "attendees": [
 "={{ $('Execute Workflow Trigger').item.json.email }}"
 ],
@@ -395,7 +395,7 @@
 "options": {},
 "operation": "completion",
 "completionTitle": "Send me a DM Instead!",
-"completionMessage": "Thanks for your enquiry but it may not necessarily need an appointment. Please feel free to email me instead at jim@example.com."
+"completionMessage": "Thanks for your enquiry but it may not necessarily need an appointment. Please feel free to email me instead at contact@example.invalid."
 },
 "typeVersion": 1
 },
@@ -412,7 +412,7 @@
 "options": {},
 "operation": "completion",
 "completionTitle": "Send me a DM Instead!",
-"completionMessage": "Thanks for your enquiry but it may not necessarily need an appointment. Please feel free to email me instead at jim@example.com."
+"completionMessage": "Thanks for your enquiry but it may not necessarily need an appointment. Please feel free to email me instead at contact@example.invalid."
 },
 "typeVersion": 1
 },

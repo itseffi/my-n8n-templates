@@ -15,7 +15,7 @@
 "color": 7,
 "width": 319.5392879244982,
 "height": 218.88813194060202,
-"content": "### AI agent that can scrape webpages\nRemake of https://n8n.io/workflows/2006-ai-agent-that-can-scrape-webpages/\n\n**Changes**:\n* Replaces Execute Workflow Tool and Subworkflow\n* Replaces Response Formatting"
+"content": "### AI agent that can scrape webpages\n\n**Changes**:\n* Replaces Execute Workflow Tool and Subworkflow\n* Replaces Response Formatting"
 },
 "typeVersion": 1
 },
@@ -50,7 +50,7 @@
 "color": 7,
 "width": 365.9021913627245,
 "height": 245.35379866205295,
-"content": "### Allow your AI to call an API to fetch data\nRemake of https://n8n.io/workflows/2094-allow-your-ai-to-call-an-api-to-fetch-data/\n\n**Changes**:\n* Replaces Execute Workflow Tool and Subworkflow\n* Replaces Manual Query Params Definitions\n* Replaces Response Formatting"
+"content": "### Allow your AI to call an API to fetch data\n\n**Changes**:\n* Replaces Execute Workflow Tool and Subworkflow\n* Replaces Manual Query Params Definitions\n* Replaces Response Formatting"
 },
 "typeVersion": 1
 },

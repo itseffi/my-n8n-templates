@@ -40,9 +40,8 @@
 "fileId": {
 "__rl": true,
 "mode": "list",
-"value": "18Ac2xorxirIBm9FNFDDB5aVUSPBCCg1U",
-"cachedResultUrl": "https://drive.google.com/file/d/18Ac2xorxirIBm9FNFDDB5aVUSPBCCg1U/view?usp=drivesdk",
-"cachedResultName": "Invoice-798FE2FA-0004.pdf"
+"value": "REPLACE_ME_DRIVE_FILE_ID",
+"cachedResultName": "REPLACE_ME_DRIVE_FILE_ID"
 },
 "options": {},
 "operation": "download"
@@ -76,7 +75,7 @@
 "credentials": {
 "anthropicApi": {
 "id": "eOt6Ois0jSizRFMJ",
-"name": "Anthropic Mira Account"
+"name": "Anthropic account"
 },
 "googlePalmApi": {
 "id": "IQrjvfoUd5LUft3b",
@@ -119,7 +118,7 @@
 "credentials": {
 "anthropicApi": {
 "id": "eOt6Ois0jSizRFMJ",
-"name": "Anthropic Mira Account"
+"name": "Anthropic account"
 }
 },
 "typeVersion": 4.2

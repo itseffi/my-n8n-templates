@@ -35,7 +35,7 @@
 "credentials": {
 "gmailOAuth2": {
 "id": "uBcIMfsTtKjexw7I",
-"name": "Gmail (user@example.com)"
+"name": "Gmail account"
 }
 },
 "typeVersion": 4.1
@@ -56,7 +56,7 @@
 "credentials": {
 "gmailOAuth2": {
 "id": "uBcIMfsTtKjexw7I",
-"name": "Gmail (user@example.com)"
+"name": "Gmail account"
 }
 },
 "typeVersion": 2.1
@@ -212,7 +212,7 @@
 "color": 3,
 "width": 421.0932411886662,
 "height": 257.42916378714597,
-"content": "## ⚠️ Note\n\n1. Complete video guide for this workflow is available [on my YouTube](https://example.com/video). \n2. Remember to add your credentials and configure nodes (covered in the video guide).\n3. If you like this workflow, please subscribe to [my YouTube channel](https://www.youtube.com/@example) and/or [my newsletter](https://example.com/).\n\n**Thank you for your support!**"
+"content": "## Before running\nConnect your accounts and review the node settings. Test with sample data before enabling the workflow."
 },
 "typeVersion": 1
 },
@@ -309,7 +309,7 @@
 "credentials": {
 "gmailOAuth2": {
 "id": "uBcIMfsTtKjexw7I",
-"name": "Gmail (user@example.com)"
+"name": "Gmail account"
 }
 },
 "typeVersion": 2.1
@@ -337,7 +337,7 @@
 "credentials": {
 "openAiApi": {
 "id": "jazew1WAaSRrjcHp",
-"name": "OpenAI (user@example.com)"
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -374,7 +374,7 @@
 "credentials": {
 "gmailOAuth2": {
 "id": "uBcIMfsTtKjexw7I",
-"name": "Gmail (user@example.com)"
+"name": "Gmail account"
 }
 },
 "typeVersion": 2.1
@@ -409,7 +409,7 @@
 "credentials": {
 "gmailOAuth2": {
 "id": "uBcIMfsTtKjexw7I",
-"name": "Gmail (user@example.com)"
+"name": "Gmail account"
 }
 },
 "typeVersion": 2.1

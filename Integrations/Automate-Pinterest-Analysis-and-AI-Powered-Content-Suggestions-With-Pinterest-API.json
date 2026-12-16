@@ -44,16 +44,14 @@
 "base": {
 "__rl": true,
 "mode": "list",
-"value": "appfsNi1QEhw6WvXK",
-"cachedResultUrl": "https://airtable.com/appfsNi1QEhw6WvXK",
-"cachedResultName": "Pinterest_Metrics"
+"value": "REPLACE_ME_AIRTABLE_BASE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_BASE_ID"
 },
 "table": {
 "__rl": true,
 "mode": "list",
-"value": "tbl9Dxdrwx5QZGFnp",
-"cachedResultUrl": "https://airtable.com/appfsNi1QEhw6WvXK/tbl9Dxdrwx5QZGFnp",
-"cachedResultName": "Pinterest_Organic_Data"
+"value": "REPLACE_ME_AIRTABLE_TABLE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_TABLE_ID (Pinterest_Organic_Data)"
 },
 "options": {}
 },
@@ -167,16 +165,14 @@
 "base": {
 "__rl": true,
 "mode": "list",
-"value": "appfsNi1QEhw6WvXK",
-"cachedResultUrl": "https://airtable.com/appfsNi1QEhw6WvXK",
-"cachedResultName": "Pinterest_Metrics"
+"value": "REPLACE_ME_AIRTABLE_BASE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_BASE_ID"
 },
 "table": {
 "__rl": true,
 "mode": "list",
-"value": "tbl9Dxdrwx5QZGFnp",
-"cachedResultUrl": "https://airtable.com/appfsNi1QEhw6WvXK/tbl9Dxdrwx5QZGFnp",
-"cachedResultName": "Pinterest_Organic_Data"
+"value": "REPLACE_ME_AIRTABLE_TABLE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_TABLE_ID (Pinterest_Organic_Data)"
 },
 "columns": {
 "value": {
@@ -360,7 +356,7 @@
 ],
 "webhookId": "f149c1b5-c028-4dff-9d22-a72951f2ef91",
 "parameters": {
-"sendTo": "user@example.com",
+"sendTo": "recipient@example.invalid",
 "message": "={{ $json.response.text }}",
 "options": {},
 "subject": "Pinterest Trends & Suggestions"

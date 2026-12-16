@@ -323,7 +323,7 @@
 "color": 7,
 "width": 328.419768654291,
 "height": 462.65463700396174,
-"content": "Fig 1. Result of Classification\n![image of classification](https://res.cloudinary.com/daglih2g8/image/upload/f_auto,q_auto,w_300/v1/n8n-workflows/ywtzjcmqrypihci1npgh)"
+"content": "## Check the result\nUse a sample image to confirm that the classification matches the objects in the image."
 },
 "typeVersion": 1
 },

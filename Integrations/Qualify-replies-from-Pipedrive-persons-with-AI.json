@@ -23,7 +23,7 @@
 "credentials": {
 "pipedriveApi": {
 "id": "MdJQDtRDHnpwuVYP",
-"name": "Pipedrive LinkedUp"
+"name": "Pipedrive account"
 }
 },
 "typeVersion": 1
@@ -65,7 +65,7 @@
 "credentials": {
 "pipedriveApi": {
 "id": "MdJQDtRDHnpwuVYP",
-"name": "Pipedrive LinkedUp"
+"name": "Pipedrive account"
 }
 },
 "typeVersion": 1
@@ -134,7 +134,7 @@
 "credentials": {
 "pipedriveApi": {
 "id": "MdJQDtRDHnpwuVYP",
-"name": "Pipedrive LinkedUp"
+"name": "Pipedrive account"
 }
 },
 "typeVersion": 1

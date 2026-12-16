@@ -153,12 +153,12 @@
 "options": {},
 "subject": "=Here are Top HN Recommendations for Learning {{ $('GetTopicFromToLearn').item.json[\"I want to learn\"] }}",
 "toEmail": "={{ $('GetTopicFromToLearn').item.json[\"What's your email ?\"] }}",
-"fromEmail": "user@example.com"
+"fromEmail": "sender@example.invalid"
 },
 "credentials": {
 "smtp": {
 "id": "knhWxmnfY16ZQwBm",
-"name": "allsamll Gmail SMTP account"
+"name": "SMTP account"
 }
 },
 "typeVersion": 2.1

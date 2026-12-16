@@ -71,9 +71,8 @@
 "propertyId": {
 "__rl": true,
 "mode": "list",
-"value": "345060083",
-"cachedResultUrl": "https://analytics.google.com/analytics/web/#/p345060083/",
-"cachedResultName": "https://www.ep-reisen.de  – GA4"
+"value": "REPLACE_ME_ANALYTICS_PROPERTY_ID",
+"cachedResultName": "REPLACE_ME_ANALYTICS_PROPERTY_ID"
 },
 "dimensionsGA4": {
 "dimensionValues": [
@@ -102,8 +101,8 @@
 "html": "={{ $json.message.content }}",
 "options": {},
 "subject": "Weekly Report: Google Analytics: Last 7 days",
-"toEmail": "friedemann.schuetz@ep-reisen.de",
-"fromEmail": "friedemann.schuetz@posteo.de"
+"toEmail": "recipient@example.invalid",
+"fromEmail": "sender@example.invalid"
 },
 "credentials": {
 "smtp": {
@@ -123,7 +122,7 @@
 ],
 "parameters": {
 "text": "={{ $json.message.content }}",
-"chatId": "1810565648",
+"chatId": "REPLACE_ME_TELEGRAM_CHAT_ID",
 "additionalFields": {}
 },
 "credentials": {
@@ -222,9 +221,8 @@
 "propertyId": {
 "__rl": true,
 "mode": "list",
-"value": "345060083",
-"cachedResultUrl": "https://analytics.google.com/analytics/web/#/p345060083/",
-"cachedResultName": "https://www.ep-reisen.de  – GA4"
+"value": "REPLACE_ME_ANALYTICS_PROPERTY_ID",
+"cachedResultName": "REPLACE_ME_ANALYTICS_PROPERTY_ID"
 },
 "dimensionsGA4": {
 "dimensionValues": [
@@ -511,7 +509,7 @@
 "parameters": {
 "width": 440,
 "height": 560,
-"content": "Welcome to my Google Analytics Weekly Report Workflow!\n\nThis workflow has the following sequence:\n\n1. time trigger (e.g. every Monday at 7 a.m.)\n2. retrieval of Google Analytics data from the last 7 days\n3. assignment and summary of the data\n4. retrieval of Google Analytics data from the last 7 days of the previous year\n5. allocation and summary of the data\n6. preparation in tabular form and brief analysis by AI.\n7. sending the report as an email\n8. preparation in short form by AI for Telegram (optional)\n9. sending as Telegram message.\n\nThe following accesses are required for the workflow:\n- Google Analytics (via Google Analytics API): https://docs.n8n.io/integrations/builtin/credentials/google/\n- AI API access (e.g. via OpenAI, Anthropic, Google or Ollama)\n- SMTP access data (for sending the mail)\n- Telegram access data (optional for sending as Telegram message): https://docs.n8n.io/integrations/builtin/credentials/telegram/\n\nYou can contact me via LinkedIn, if you have any questions: https://www.linkedin.com/in/friedemann-schuetz"
+"content": "Welcome to my Google Analytics Weekly Report Workflow!\n\nThis workflow has the following sequence:\n\n1. time trigger (e.g. every Monday at 7 a.m.)\n2. retrieval of Google Analytics data from the last 7 days\n3. assignment and summary of the data\n4. retrieval of Google Analytics data from the last 7 days of the previous year\n5. allocation and summary of the data\n6. preparation in tabular form and brief analysis by AI.\n7. sending the report as an email\n8. preparation in short form by AI for Telegram (optional)\n9. sending as Telegram message.\n\nThe following accesses are required for the workflow:\n- Google Analytics (via Google Analytics API): https://docs.n8n.io/integrations/builtin/credentials/google/\n- AI API access (e.g. via OpenAI, Anthropic, Google or Ollama)\n- SMTP access data (for sending the mail)\n- Telegram access data (optional for sending as Telegram message): https://docs.n8n.io/integrations/builtin/credentials/telegram/\n\nSelect your Google Analytics property. Set the SMTP sender and report recipient before enabling the schedule."
 },
 "typeVersion": 1
 },

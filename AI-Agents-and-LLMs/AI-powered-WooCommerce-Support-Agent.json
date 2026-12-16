@@ -527,7 +527,7 @@
 "credentials": {
 "dhlApi": {
 "id": "AYAwLZA02lSGlGTd",
-"name": "DHL account Jan"
+"name": "DHL account"
 }
 },
 "typeVersion": 1
@@ -586,7 +586,7 @@
 "credentials": {
 "openAiApi": {
 "id": "h7YcjvQLK5VrUYLz",
-"name": "OpenAi Jan"
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1

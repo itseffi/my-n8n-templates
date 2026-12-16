@@ -120,13 +120,13 @@
 "replyTo": "={{ $json.Email }}"
 },
 "subject": "=[n8n Contacts] Product info",
-"toEmail": "to@domain.com",
-"fromEmail": "from@domain.com"
+"toEmail": "recipient@example.invalid",
+"fromEmail": "sender@example.invalid"
 },
 "credentials": {
 "smtp": {
 "id": "hRjP3XbDiIQqvi7x",
-"name": "SMTP info@n3witalia.com"
+"name": "SMTP account"
 }
 },
 "typeVersion": 2.1
@@ -145,13 +145,13 @@
 "replyTo": "={{ $json.Email }}"
 },
 "subject": "=[n8n Contacts] Quote",
-"toEmail": "to@domain.com",
-"fromEmail": "from@domain.com"
+"toEmail": "recipient@example.invalid",
+"fromEmail": "sender@example.invalid"
 },
 "credentials": {
 "smtp": {
 "id": "hRjP3XbDiIQqvi7x",
-"name": "SMTP info@n3witalia.com"
+"name": "SMTP account"
 }
 },
 "typeVersion": 2.1
@@ -170,13 +170,13 @@
 "replyTo": "={{ $json.Email }}"
 },
 "subject": "=[n8n Contacts] General",
-"toEmail": "to@domain.com",
-"fromEmail": "from@domain.com"
+"toEmail": "recipient@example.invalid",
+"fromEmail": "sender@example.invalid"
 },
 "credentials": {
 "smtp": {
 "id": "hRjP3XbDiIQqvi7x",
-"name": "SMTP info@n3witalia.com"
+"name": "SMTP account"
 }
 },
 "typeVersion": 2.1
@@ -195,13 +195,13 @@
 "replyTo": "={{ $json.Email }}"
 },
 "subject": "=[n8n Contacts] Order info",
-"toEmail": "to@domain.com",
-"fromEmail": "from@domain.com"
+"toEmail": "recipient@example.invalid",
+"fromEmail": "sender@example.invalid"
 },
 "credentials": {
 "smtp": {
 "id": "hRjP3XbDiIQqvi7x",
-"name": "SMTP info@n3witalia.com"
+"name": "SMTP account"
 }
 },
 "typeVersion": 2.1
@@ -220,13 +220,13 @@
 "replyTo": "={{ $json.Email }}"
 },
 "subject": "=[n8n Contacts] Other",
-"toEmail": "to@domain.com",
-"fromEmail": "from@domain.com"
+"toEmail": "recipient@example.invalid",
+"fromEmail": "sender@example.invalid"
 },
 "credentials": {
 "smtp": {
 "id": "hRjP3XbDiIQqvi7x",
-"name": "SMTP info@n3witalia.com"
+"name": "SMTP account"
 }
 },
 "typeVersion": 2.1
@@ -316,16 +316,14 @@
 "sheetName": {
 "__rl": true,
 "mode": "list",
-"value": "gid=0",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1D6tfsAK81ZE6VA0-sd_syuyI_rloNYjgWOhwgszPIZw/edit#gid=0",
-"cachedResultName": "Foglio1"
+"value": "REPLACE_ME_SHEET_ID",
+"cachedResultName": "REPLACE_ME_SHEET_ID (Foglio1)"
 },
 "documentId": {
 "__rl": true,
 "mode": "list",
-"value": "1D6tfsAK81ZE6VA0-sd_syuyI_rloNYjgWOhwgszPIZw",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1D6tfsAK81ZE6VA0-sd_syuyI_rloNYjgWOhwgszPIZw/edit?usp=drivesdk",
-"cachedResultName": "Classified Contact Form"
+"value": "REPLACE_ME_SPREADSHEET_ID",
+"cachedResultName": "REPLACE_ME_SPREADSHEET_ID"
 }
 },
 "credentials": {
@@ -421,16 +419,14 @@
 "sheetName": {
 "__rl": true,
 "mode": "list",
-"value": "gid=0",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1D6tfsAK81ZE6VA0-sd_syuyI_rloNYjgWOhwgszPIZw/edit#gid=0",
-"cachedResultName": "Foglio1"
+"value": "REPLACE_ME_SHEET_ID",
+"cachedResultName": "REPLACE_ME_SHEET_ID (Foglio1)"
 },
 "documentId": {
 "__rl": true,
 "mode": "list",
-"value": "1D6tfsAK81ZE6VA0-sd_syuyI_rloNYjgWOhwgszPIZw",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1D6tfsAK81ZE6VA0-sd_syuyI_rloNYjgWOhwgszPIZw/edit?usp=drivesdk",
-"cachedResultName": "Classified Contact Form"
+"value": "REPLACE_ME_SPREADSHEET_ID",
+"cachedResultName": "REPLACE_ME_SPREADSHEET_ID"
 }
 },
 "credentials": {
@@ -526,16 +522,14 @@
 "sheetName": {
 "__rl": true,
 "mode": "list",
-"value": "gid=0",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1D6tfsAK81ZE6VA0-sd_syuyI_rloNYjgWOhwgszPIZw/edit#gid=0",
-"cachedResultName": "Foglio1"
+"value": "REPLACE_ME_SHEET_ID",
+"cachedResultName": "REPLACE_ME_SHEET_ID (Foglio1)"
 },
 "documentId": {
 "__rl": true,
 "mode": "list",
-"value": "1D6tfsAK81ZE6VA0-sd_syuyI_rloNYjgWOhwgszPIZw",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1D6tfsAK81ZE6VA0-sd_syuyI_rloNYjgWOhwgszPIZw/edit?usp=drivesdk",
-"cachedResultName": "Classified Contact Form"
+"value": "REPLACE_ME_SPREADSHEET_ID",
+"cachedResultName": "REPLACE_ME_SPREADSHEET_ID"
 }
 },
 "credentials": {
@@ -631,16 +625,14 @@
 "sheetName": {
 "__rl": true,
 "mode": "list",
-"value": "gid=0",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1D6tfsAK81ZE6VA0-sd_syuyI_rloNYjgWOhwgszPIZw/edit#gid=0",
-"cachedResultName": "Foglio1"
+"value": "REPLACE_ME_SHEET_ID",
+"cachedResultName": "REPLACE_ME_SHEET_ID (Foglio1)"
 },
 "documentId": {
 "__rl": true,
 "mode": "list",
-"value": "1D6tfsAK81ZE6VA0-sd_syuyI_rloNYjgWOhwgszPIZw",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1D6tfsAK81ZE6VA0-sd_syuyI_rloNYjgWOhwgszPIZw/edit?usp=drivesdk",
-"cachedResultName": "Classified Contact Form"
+"value": "REPLACE_ME_SPREADSHEET_ID",
+"cachedResultName": "REPLACE_ME_SPREADSHEET_ID"
 }
 },
 "credentials": {
@@ -736,16 +728,14 @@
 "sheetName": {
 "__rl": true,
 "mode": "list",
-"value": "gid=0",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1D6tfsAK81ZE6VA0-sd_syuyI_rloNYjgWOhwgszPIZw/edit#gid=0",
-"cachedResultName": "Foglio1"
+"value": "REPLACE_ME_SHEET_ID",
+"cachedResultName": "REPLACE_ME_SHEET_ID (Foglio1)"
 },
 "documentId": {
 "__rl": true,
 "mode": "list",
-"value": "1D6tfsAK81ZE6VA0-sd_syuyI_rloNYjgWOhwgszPIZw",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1D6tfsAK81ZE6VA0-sd_syuyI_rloNYjgWOhwgszPIZw/edit?usp=drivesdk",
-"cachedResultName": "Classified Contact Form"
+"value": "REPLACE_ME_SPREADSHEET_ID",
+"cachedResultName": "REPLACE_ME_SPREADSHEET_ID"
 }
 },
 "credentials": {

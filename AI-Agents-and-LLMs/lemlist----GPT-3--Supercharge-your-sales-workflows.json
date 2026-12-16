@@ -278,7 +278,7 @@
 "credentials": {
 "openAiApi": {
 "id": "67",
-"name": "Lucas Open AI"
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -394,4 +394,4 @@
 ]
 }
 }
-}slemlist <> GPT-3: Supercharge your sales workflows
+}

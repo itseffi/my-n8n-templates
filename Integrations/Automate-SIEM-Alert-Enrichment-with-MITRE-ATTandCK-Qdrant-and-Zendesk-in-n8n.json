@@ -337,9 +337,8 @@
 "fileId": {
 "__rl": true,
 "mode": "list",
-"value": "1oWBLO5AlIqbgo9mKD1hNtx92HdC6O28d",
-"cachedResultUrl": "https://drive.google.com/file/d/1oWBLO5AlIqbgo9mKD1hNtx92HdC6O28d/view?usp=drivesdk",
-"cachedResultName": "cleaned_mitre_attack_data.json"
+"value": "REPLACE_ME_DRIVE_FILE_ID",
+"cachedResultName": "REPLACE_ME_DRIVE_FILE_ID"
 },
 "options": {},
 "operation": "download"
@@ -347,7 +346,7 @@
 "credentials": {
 "googleDriveOAuth2Api": {
 "id": "AVa7MXBLiB9NYjuO",
-"name": "Angel Gdrive"
+"name": "Google Drive account"
 }
 },
 "typeVersion": 3
@@ -372,7 +371,7 @@
 "credentials": {
 "qdrantApi": {
 "id": "u0qre50aar6iqyxu",
-"name": "Angel MitreAttack Demo Cluster"
+"name": "Qdrant account"
 }
 },
 "typeVersion": 1
@@ -400,7 +399,7 @@
 "credentials": {
 "qdrantApi": {
 "id": "u0qre50aar6iqyxu",
-"name": "Angel MitreAttack Demo Cluster"
+"name": "Qdrant account"
 }
 },
 "typeVersion": 1
@@ -428,7 +427,7 @@
 "credentials": {
 "qdrantApi": {
 "id": "u0qre50aar6iqyxu",
-"name": "Angel MitreAttack Demo Cluster"
+"name": "Qdrant account"
 }
 },
 "typeVersion": 1

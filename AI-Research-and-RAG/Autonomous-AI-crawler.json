@@ -53,7 +53,7 @@
 "credentials": {
 "openAiApi": {
 "id": "Qp9mop4DylpfqiTH",
-"name": "OpenAI (avirago@avirago.pl)"
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -128,7 +128,7 @@
 "credentials": {
 "supabaseApi": {
 "id": "TZeFGe5qO3z7X5Zk",
-"name": "Supabase (user@example.com)"
+"name": "Supabase account"
 }
 },
 "typeVersion": 1
@@ -205,7 +205,7 @@
 "credentials": {
 "supabaseApi": {
 "id": "TZeFGe5qO3z7X5Zk",
-"name": "Supabase (user@example.com)"
+"name": "Supabase account"
 }
 },
 "typeVersion": 1
@@ -689,7 +689,7 @@
 "color": 3,
 "width": 369.60264559047334,
 "height": 256.26672065702303,
-"content": "## ⚠️ Note\n\n1. Complete video guide for this workflow is available [on my YouTube](https://example.com/video). \n2. Remember to add your credentials and configure nodes.\n3. If you like this workflow, please subscribe to [my YouTube channel](https://www.youtube.com/@example) and/or [my newsletter](https://example.com/).\n\n**Thank you for your support!**"
+"content": "## Before running\nConnect your accounts and review the node settings. Test with sample data before enabling the workflow."
 },
 "typeVersion": 1
 },

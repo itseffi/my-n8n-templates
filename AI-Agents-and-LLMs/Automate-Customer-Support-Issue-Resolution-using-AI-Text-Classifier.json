@@ -442,8 +442,8 @@
 "channelId": {
 "__rl": true,
 "mode": "list",
-"value": "C07S0NQ04D7",
-"cachedResultName": "n8n-jira"
+"value": "REPLACE_ME_SLACK_CHANNEL_ID",
+"cachedResultName": "REPLACE_ME_SLACK_CHANNEL_ID"
 },
 "messageType": "block",
 "otherOptions": {}
@@ -765,8 +765,8 @@
 "channelId": {
 "__rl": true,
 "mode": "list",
-"value": "C07S0NQ04D7",
-"cachedResultName": "n8n-jira"
+"value": "REPLACE_ME_SLACK_CHANNEL_ID",
+"cachedResultName": "REPLACE_ME_SLACK_CHANNEL_ID"
 },
 "messageType": "block",
 "otherOptions": {}

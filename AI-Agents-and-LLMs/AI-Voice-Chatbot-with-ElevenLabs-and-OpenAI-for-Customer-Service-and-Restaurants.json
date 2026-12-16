@@ -206,13 +206,12 @@
 "__rl": true,
 "mode": "list",
 "value": "My Drive",
-"cachedResultUrl": "https://drive.google.com/drive/my-drive",
 "cachedResultName": "My Drive"
 },
 "folderId": {
 "__rl": true,
 "mode": "id",
-"value": "=test-whatsapp"
+"value": "REPLACE_ME_DRIVE_FOLDER_ID"
 }
 },
 "options": {},

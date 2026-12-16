@@ -43,7 +43,7 @@
 "credentials": {
 "gmailOAuth2": {
 "id": "fegneFqi8XJX3NJH",
-"name": "Gmail account (hana@hanamizuki.tw)"
+"name": "Gmail account"
 }
 },
 "typeVersion": 1.1
@@ -77,7 +77,7 @@
 "credentials": {
 "gmailOAuth2": {
 "id": "fegneFqi8XJX3NJH",
-"name": "Gmail account (hana@hanamizuki.tw)"
+"name": "Gmail account"
 }
 },
 "typeVersion": 1.1
@@ -298,20 +298,19 @@
 "sheetName": {
 "__rl": true,
 "mode": "list",
-"value": 2071031170,
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1ccwhQeUSUkINccAucC6_clRyNF5Mw4IjIxAtcH4ftIs/edit#gid=2071031170",
-"cachedResultName": "raw data 2"
+"value": "REPLACE_ME_SHEET_ID",
+"cachedResultName": "REPLACE_ME_SHEET_ID (raw data 2)"
 },
 "documentId": {
 "__rl": true,
 "mode": "url",
-"value": "https://docs.google.com/spreadsheets/d/1ccwhQeUSUkINccAucC6_clRyNF5Mw4IjIxAtcH4ftIs/edit?gid=370005862#gid=370005862"
+"value": "REPLACE_ME_SPREADSHEET_URL"
 }
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
 "id": "flAcWUeyvdjh7MiW",
-"name": "Google Sheets account: hana@hanamizuki.tw (GCP: n8n)"
+"name": "Google Sheets account"
 }
 },
 "retryOnFail": true,
@@ -574,7 +573,7 @@
 "operation": "contains"
 },
 "leftValue": "={{ $json.from }}",
-"rightValue": "service@pxbillrc01.cathaybk.com.tw"
+"rightValue": "filter-sender@example.invalid"
 }
 ]
 },
@@ -775,20 +774,19 @@
 "sheetName": {
 "__rl": true,
 "mode": "list",
-"value": 2071031170,
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1ccwhQeUSUkINccAucC6_clRyNF5Mw4IjIxAtcH4ftIs/edit#gid=2071031170",
-"cachedResultName": "raw data 2"
+"value": "REPLACE_ME_SHEET_ID",
+"cachedResultName": "REPLACE_ME_SHEET_ID (raw data 2)"
 },
 "documentId": {
 "__rl": true,
 "mode": "url",
-"value": "https://docs.google.com/spreadsheets/d/1ccwhQeUSUkINccAucC6_clRyNF5Mw4IjIxAtcH4ftIs/edit?gid=370005862#gid=370005862"
+"value": "REPLACE_ME_SPREADSHEET_URL"
 }
 },
 "credentials": {
 "googleSheetsOAuth2Api": {
 "id": "flAcWUeyvdjh7MiW",
-"name": "Google Sheets account: hana@hanamizuki.tw (GCP: n8n)"
+"name": "Google Sheets account"
 }
 },
 "retryOnFail": true,

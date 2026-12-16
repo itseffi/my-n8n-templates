@@ -98,16 +98,14 @@
 "sheetName": {
 "__rl": true,
 "mode": "list",
-"value": 258629074,
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1VDbfi2PpeheD2ZlO6feX3RdMeSsm0XukQlNVW8uVcuo/edit#gid=258629074",
-"cachedResultName": "Sheet2"
+"value": "REPLACE_ME_SHEET_ID",
+"cachedResultName": "REPLACE_ME_SHEET_ID (Sheet2)"
 },
 "documentId": {
 "__rl": true,
 "mode": "list",
-"value": "1VDbfi2PpeheD2ZlO6feX3RdMeSsm0XukQlNVW8uVcuo",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1VDbfi2PpeheD2ZlO6feX3RdMeSsm0XukQlNVW8uVcuo/edit?usp=drivesdk",
-"cachedResultName": "Book Prices"
+"value": "REPLACE_ME_SPREADSHEET_ID",
+"cachedResultName": "REPLACE_ME_SPREADSHEET_ID"
 }
 },
 "credentials": {
@@ -132,7 +130,7 @@
 "credentials": {
 "openAiApi": {
 "id": "5oYe8Cxj7liOPAKk",
-"name": "Derek T"
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -191,7 +189,7 @@
 "color": 5,
 "width": 587,
 "height": 570,
-"content": "## Start here: Step-by Step Youtube Tutorial :star:\n\n[![AI Powered Web Scraping : the EASY way with n8n and Jina.ai (no-code!)](https://img.youtube.com/vi/f3AJYXHirr8/sddefault.jpg)](https://youtu.be/f3AJYXHirr8)\n\n[Google Sheet Example](https://docs.google.com/spreadsheets/d/1VDbfi2PpeheD2ZlO6feX3RdMeSsm0XukQlNVW8uVcuo/edit?usp=sharing)\n\n\n"
+"content": "## Setup\nIn Google Sheets, create the columns name, price, availability, image and link. Select your spreadsheet and tab in the output node."
 },
 "typeVersion": 1
 }

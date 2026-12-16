@@ -115,16 +115,14 @@
 "base": {
 "__rl": true,
 "mode": "list",
-"value": "appViDaeaFw4qv9La",
-"cachedResultUrl": "https://airtable.com/appViDaeaFw4qv9La",
-"cachedResultName": "Sentiment Analysis over Issue Comments"
+"value": "REPLACE_ME_AIRTABLE_BASE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_BASE_ID"
 },
 "table": {
 "__rl": true,
 "mode": "list",
-"value": "tblhO0sfRhKP6ibS8",
-"cachedResultUrl": "https://airtable.com/appViDaeaFw4qv9La/tblhO0sfRhKP6ibS8",
-"cachedResultName": "Table 1"
+"value": "REPLACE_ME_AIRTABLE_TABLE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_TABLE_ID (Table 1)"
 },
 "options": {
 "fields": [
@@ -156,16 +154,14 @@
 "base": {
 "__rl": true,
 "mode": "list",
-"value": "appViDaeaFw4qv9La",
-"cachedResultUrl": "https://airtable.com/appViDaeaFw4qv9La",
-"cachedResultName": "Sentiment Analysis over Issue Comments"
+"value": "REPLACE_ME_AIRTABLE_BASE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_BASE_ID"
 },
 "table": {
 "__rl": true,
 "mode": "list",
-"value": "tblhO0sfRhKP6ibS8",
-"cachedResultUrl": "https://airtable.com/appViDaeaFw4qv9La/tblhO0sfRhKP6ibS8",
-"cachedResultName": "Table 1"
+"value": "REPLACE_ME_AIRTABLE_TABLE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_TABLE_ID (Table 1)"
 },
 "columns": {
 "value": {
@@ -364,12 +360,12 @@
 "baseId": {
 "__rl": true,
 "mode": "id",
-"value": "appViDaeaFw4qv9La"
+"value": "REPLACE_ME_AIRTABLE_BASE_ID"
 },
 "tableId": {
 "__rl": true,
 "mode": "id",
-"value": "tblhO0sfRhKP6ibS8"
+"value": "REPLACE_ME_AIRTABLE_TABLE_ID"
 },
 "pollTimes": {
 "item": [
@@ -507,8 +503,8 @@
 "channelId": {
 "__rl": true,
 "mode": "list",
-"value": "C0749JVFERK",
-"cachedResultName": "n8n-tickets"
+"value": "REPLACE_ME_SLACK_CHANNEL_ID",
+"cachedResultName": "REPLACE_ME_SLACK_CHANNEL_ID"
 },
 "messageType": "block",
 "otherOptions": {}
@@ -566,7 +562,7 @@
 "color": 7,
 "width": 840,
 "height": 560,
-"content": "## 3. Capture and Track Results in Airtable\n[Learn more about the Airtable node](https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.airtable)\n\nNext, we can capture this analysis in our insights database as means for human review. When the issue is new, we can create a new row but if the issue exists, we will update it's existing row instead.\n\nWhen updating an existing row, we move its previous \"current sentiment\" value into the \"previous sentiment\" column and replace with our new current sentiment. This gives us a \"sentiment transition\" which will be useful in the next step.\n\nCheck out the Airtable here: https://airtable.com/appViDaeaFw4qv9La/shrq6HgeYzpW6uwXL"
+"content": "## 3. Capture and Track Results in Airtable\n[Learn more about the Airtable node](https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.airtable)\n\nNext, we can capture this analysis in our insights database as means for human review. When the issue is new, we can create a new row but if the issue exists, we will update it's existing row instead.\n\nWhen updating an existing row, we move its previous \"current sentiment\" value into the \"previous sentiment\" column and replace with our new current sentiment. This gives us a \"sentiment transition\" which will be useful in the next step.\n\nCreate an Airtable table with fields Summary, Assigned, Issue ID, Issue Title, Issue Created, Issue Updated, Current Sentiment, Previous Sentiment, Created and Last Modified. Select this table in the trigger and action nodes."
 },
 "typeVersion": 1
 },
@@ -597,7 +593,7 @@
 "parameters": {
 "width": 480,
 "height": 840,
-"content": "## Try It Out!\n### This n8n template performs continous monitoring on Linear Issue conversations performing sentiment analysis and alerting when the sentiment becomes negative.\nThis is helpful to quickly identify difficult customer support situations early and prioritising them before they get out of hand.\n\n## How it works\n* A scheduled trigger is used to fetch recently updated issues in Linear using the GraphQL node.\n* Each issue's comments thread is passed into a simple Information Extractor node to identify the overall sentiment.\n* The resulting sentiment analysis combined with the some issue details are uploaded to Airtable for review.\n* When the template is re-run at a later date, each issue is re-analysed for sentiment\n* Each issue's new sentiment state is saved to the airtable whilst its previous state is moved to the \"previous sentiment\" column.\n* An Airtable trigger is used to watch for recently updated rows\n* Each matching Airtable row is filtered to check if it has a previous non-negative state but now has a negative state in its current sentiment.\n* The results are sent via notification to a team slack channel for priority.\n\n**Check out the sample Airtable here**: https://airtable.com/appViDaeaFw4qv9La/shrq6HgeYzpW6uwXL\n\n## How to use\n* Modify the GraphQL filter to fetch issues to a relevant issue type, team or person.\n* Update the Slack channel to ensure messages are sent to the correct location.\n\n### Need Help?\nJoin the [Discord](https://discord.com/invite/XPKeKXeB7d) or ask in the [Forum](https://community.n8n.io/)!\n\nHappy Hacking!"
+"content": "## Try It Out!\n### This n8n template performs continous monitoring on Linear Issue conversations performing sentiment analysis and alerting when the sentiment becomes negative.\nThis is helpful to quickly identify difficult customer support situations early and prioritising them before they get out of hand.\n\n## How it works\n* A scheduled trigger is used to fetch recently updated issues in Linear using the GraphQL node.\n* Each issue's comments thread is passed into a simple Information Extractor node to identify the overall sentiment.\n* The resulting sentiment analysis combined with the some issue details are uploaded to Airtable for review.\n* When the template is re-run at a later date, each issue is re-analysed for sentiment\n* Each issue's new sentiment state is saved to the airtable whilst its previous state is moved to the \"previous sentiment\" column.\n* An Airtable trigger is used to watch for recently updated rows\n* Each matching Airtable row is filtered to check if it has a previous non-negative state but now has a negative state in its current sentiment.\n* The results are sent via notification to a team slack channel for priority.\n\nCreate an Airtable table with fields Summary, Assigned, Issue ID, Issue Title, Issue Created, Issue Updated, Current Sentiment, Previous Sentiment, Created and Last Modified. Select this table in the trigger and action nodes.\n\n## How to use\n* Modify the GraphQL filter to fetch issues to a relevant issue type, team or person.\n* Update the Slack channel to ensure messages are sent to the correct location.\n\n### Need Help?\nJoin the [Discord](https://discord.com/invite/XPKeKXeB7d) or ask in the [Forum](https://community.n8n.io/)!\n\nHappy Hacking!"
 },
 "typeVersion": 1
 }

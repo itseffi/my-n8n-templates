@@ -49,9 +49,8 @@
 "folderToWatch": {
 "__rl": true,
 "mode": "list",
-"value": "1HOeRP5iwccg93UPUYmWYD7DyDmRREkhj",
-"cachedResultUrl": "https://drive.google.com/drive/folders/1HOeRP5iwccg93UPUYmWYD7DyDmRREkhj",
-"cachedResultName": "Actual Budget"
+"value": "REPLACE_ME_DRIVE_FOLDER_ID",
+"cachedResultName": "REPLACE_ME_DRIVE_FOLDER_ID"
 },
 "authentication": "serviceAccount"
 },
@@ -214,16 +213,14 @@
 "__rl": true,
 "mode": "list",
 "value": "My Drive",
-"cachedResultUrl": "https://drive.google.com/drive/my-drive",
 "cachedResultName": "My Drive"
 },
 "options": {},
 "folderId": {
 "__rl": true,
 "mode": "list",
-"value": "1Zo4OFCv1qWRX1jo0VL_iqUBf4v0fZEXe",
-"cachedResultUrl": "https://drive.google.com/drive/folders/1Zo4OFCv1qWRX1jo0VL_iqUBf4v0fZEXe",
-"cachedResultName": "CSV Exports"
+"value": "REPLACE_ME_DRIVE_FOLDER_ID_2",
+"cachedResultName": "REPLACE_ME_DRIVE_FOLDER_ID_2"
 },
 "authentication": "serviceAccount"
 },
@@ -262,16 +259,14 @@
 "__rl": true,
 "mode": "list",
 "value": "My Drive",
-"cachedResultUrl": "https://drive.google.com/drive/my-drive",
 "cachedResultName": "My Drive"
 },
 "options": {},
 "folderId": {
 "__rl": true,
 "mode": "list",
-"value": "1Zo4OFCv1qWRX1jo0VL_iqUBf4v0fZEXe",
-"cachedResultUrl": "https://drive.google.com/drive/folders/1Zo4OFCv1qWRX1jo0VL_iqUBf4v0fZEXe",
-"cachedResultName": "CSV Exports"
+"value": "REPLACE_ME_DRIVE_FOLDER_ID_2",
+"cachedResultName": "REPLACE_ME_DRIVE_FOLDER_ID_2"
 },
 "authentication": "serviceAccount"
 },
@@ -310,7 +305,7 @@
 "color": 4,
 "width": 248.11715481171547,
 "height": 432.7364016736402,
-"content": "## Get PDF or image\nYou need to create a new folder inside Google Drive for uploading your PDF and images.\n\nOnce you create a folder, you need to add your Google cloud user by going to Share -> Add user. The user email should be like: n8n-server@n8n-server-435232.iam.gserviceaccount.com"
+"content": "## Get PDF or image\nYou need to create a new folder inside Google Drive for uploading your PDF and images.\n\nOnce you create a folder, you need to add your Google cloud user by going to Share -> Add user. The user email should be like: service-account@example.invalid"
 },
 "typeVersion": 1
 },

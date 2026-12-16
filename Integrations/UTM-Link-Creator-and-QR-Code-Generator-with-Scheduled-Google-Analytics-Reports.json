@@ -65,9 +65,8 @@
 "propertyId": {
 "__rl": true,
 "mode": "list",
-"value": "404306108",
-"cachedResultUrl": "https://analytics.google.com/analytics/web/#/p404306108/",
-"cachedResultName": "East Coast Concrete Coating"
+"value": "REPLACE_ME_ANALYTICS_PROPERTY_ID",
+"cachedResultName": "REPLACE_ME_ANALYTICS_PROPERTY_ID"
 },
 "dimensionsGA4": {
 "dimensionValues": [
@@ -176,16 +175,14 @@
 "base": {
 "__rl": true,
 "mode": "list",
-"value": "appIXd8a8JeB9bPaL",
-"cachedResultUrl": "https://airtable.com/appIXd8a8JeB9bPaL",
-"cachedResultName": "Untitled Base"
+"value": "REPLACE_ME_AIRTABLE_BASE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_BASE_ID"
 },
 "table": {
 "__rl": true,
 "mode": "list",
-"value": "tblXyFxXMHraieGCa",
-"cachedResultUrl": "https://airtable.com/appIXd8a8JeB9bPaL/tblXyFxXMHraieGCa",
-"cachedResultName": "UTM_URL"
+"value": "REPLACE_ME_AIRTABLE_TABLE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_TABLE_ID (UTM_URL)"
 },
 "columns": {
 "value": {
@@ -290,7 +287,7 @@
 ],
 "webhookId": "a9b88615-c7e2-4b56-891a-98f4d6b34220",
 "parameters": {
-"sendTo": "user@example.com",
+"sendTo": "recipient@example.invalid",
 "message": "={{ $json.output }}",
 "options": {},
 "subject": "Google Analytics Metrics Summary Report"

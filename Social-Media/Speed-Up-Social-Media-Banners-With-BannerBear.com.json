@@ -284,7 +284,7 @@
 "color": 5,
 "width": 391.9308945140308,
 "height": 288.0739771936459,
-"content": "### Result!\nHere is a screenshot of the generated banner.\n![Result](https://res.cloudinary.com/daglih2g8/image/upload/f_auto,q_auto,w_360/v1/n8n-workflows/qlzyrjjhxeh3zgerglti)"
+"content": "## Check the banner\nOpen the generated image and verify the text and layout before posting."
 },
 "typeVersion": 1
 },
@@ -365,18 +365,16 @@
 "guildId": {
 "__rl": true,
 "mode": "list",
-"value": "1248678443432808509",
-"cachedResultUrl": "https://discord.com/channels/1248678443432808509",
-"cachedResultName": "Datamoldxyz"
+"value": "REPLACE_ME_DISCORD_SERVER_ID",
+"cachedResultName": "REPLACE_ME_DISCORD_SERVER_ID"
 },
 "options": {},
 "resource": "message",
 "channelId": {
 "__rl": true,
 "mode": "list",
-"value": "1248678443432808512",
-"cachedResultUrl": "https://discord.com/channels/1248678443432808509/1248678443432808512",
-"cachedResultName": "general"
+"value": "REPLACE_ME_DISCORD_CHANNEL_ID",
+"cachedResultName": "REPLACE_ME_DISCORD_CHANNEL_ID"
 }
 },
 "credentials": {

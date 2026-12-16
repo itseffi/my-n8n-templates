@@ -69,9 +69,9 @@
       "parameters": {
         "calendar": {
           "__rl": true,
-          "value": "sa55guij9k6kv47dee76voei5c@group.calendar.google.com",
+          "value": "REPLACE_ME_CALENDAR_ID",
           "mode": "list",
-          "cachedResultName": "Content Calendar"
+          "cachedResultName": "REPLACE_ME_CALENDAR_ID"
         },
         "start": "={{ $fromAI(\"eventStart\") }}",
         "end": "={{ $fromAI(\"eventEnd\") }}",
@@ -101,9 +101,9 @@
       "parameters": {
         "calendar": {
           "__rl": true,
-          "value": "sa55guij9k6kv47dee76voei5c@group.calendar.google.com",
+          "value": "REPLACE_ME_CALENDAR_ID",
           "mode": "list",
-          "cachedResultName": "Content Calendar"
+          "cachedResultName": "REPLACE_ME_CALENDAR_ID"
         },
         "start": "={{ $fromAI(\"eventStart\") }}",
         "end": "={{ $fromAI(\"eventEnd\") }}",
@@ -132,9 +132,9 @@
         "operation": "getAll",
         "calendar": {
           "__rl": true,
-          "value": "sa55guij9k6kv47dee76voei5c@group.calendar.google.com",
+          "value": "REPLACE_ME_CALENDAR_ID",
           "mode": "list",
-          "cachedResultName": "Content Calendar"
+          "cachedResultName": "REPLACE_ME_CALENDAR_ID"
         },
         "returnAll": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Return_All', ``, 'boolean') }}",
         "timeMin": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('After', `the day after the date the user requested`, 'string') }}",
@@ -161,9 +161,9 @@
         "operation": "delete",
         "calendar": {
           "__rl": true,
-          "value": "sa55guij9k6kv47dee76voei5c@group.calendar.google.com",
+          "value": "REPLACE_ME_CALENDAR_ID",
           "mode": "list",
-          "cachedResultName": "Content Calendar"
+          "cachedResultName": "REPLACE_ME_CALENDAR_ID"
         },
         "eventId": "={{ $fromAI(\"eventID\") }}",
         "options": {}
@@ -188,9 +188,9 @@
         "operation": "update",
         "calendar": {
           "__rl": true,
-          "value": "sa55guij9k6kv47dee76voei5c@group.calendar.google.com",
+          "value": "REPLACE_ME_CALENDAR_ID",
           "mode": "list",
-          "cachedResultName": "Content Calendar"
+          "cachedResultName": "REPLACE_ME_CALENDAR_ID"
         },
         "eventId": "={{ $fromAI(\"eventID\") }}",
         "updateFields": {

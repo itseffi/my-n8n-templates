@@ -18,7 +18,7 @@
         "filter": {
           "folderId": {
             "__rl": true,
-            "value": "1NQ_9HXkMrjm_DPZENAmwRo0JJkvQm8BU",
+            "value": "REPLACE_ME_DRIVE_FOLDER_ID_2",
             "mode": "id"
           }
         },
@@ -100,7 +100,7 @@
         "filter": {
           "folderId": {
             "__rl": true,
-            "value": "11t72SNGpHJvGk-UurfuLwGpdMz37-cwW",
+            "value": "REPLACE_ME_DRIVE_FOLDER_ID_3",
             "mode": "id"
           }
         },
@@ -251,10 +251,6 @@
         "headerParameters": {
           "parameters": [
             {
-              "name": "Authorization",
-              "value": "Bearer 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"
-            },
-            {
               "name": "Content-type",
               "value": "application/json"
             }
@@ -277,7 +273,9 @@
             }
           ]
         },
-        "options": {}
+        "options": {},
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "openAiApi"
       },
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
@@ -381,10 +379,9 @@
         },
         "folderId": {
           "__rl": true,
-          "value": "1V_USzVT-v-6LIjk3HPd0nlr2vnv4nJAr",
+          "value": "REPLACE_ME_DRIVE_FOLDER_ID",
           "mode": "list",
-          "cachedResultName": "n8n testing",
-          "cachedResultUrl": "https://drive.google.com/drive/folders/1V_USzVT-v-6LIjk3HPd0nlr2vnv4nJAr"
+          "cachedResultName": "REPLACE_ME_DRIVE_FOLDER_ID"
         },
         "options": {}
       },

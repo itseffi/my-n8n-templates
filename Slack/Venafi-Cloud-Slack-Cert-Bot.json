@@ -287,22 +287,19 @@
 "curlImport": "",
 "infoMessage": "",
 "sendHeaders": true,
-"authentication": "none",
+"authentication": "predefinedCredentialType",
 "specifyHeaders": "keypair",
 "headerParameters": {
 "parameters": [
 {
 "name": "accept",
 "value": "application/json"
-},
-{
-"name": "X-Apikey",
-"value": "455144dac89b783b2f5421578b9ab4072adebfc011c969ba384d1c8f0e2ce39e"
 }
 ]
 },
 "httpVariantWarning": "",
-"provideSslCertificates": false
+"provideSslCertificates": false,
+"nodeCredentialType": "virusTotalApi"
 },
 "credentials": {
 "virusTotalApi": {
@@ -509,7 +506,7 @@
 "credentials": {
 "openAiApi": {
 "id": "2KVzlb0XZRZkoObj",
-"name": "angel openai auth"
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.5
@@ -640,7 +637,7 @@
 "channelId": {
 "__rl": true,
 "mode": "id",
-"value": "C07MB8PGZ36"
+"value": "REPLACE_ME_SLACK_CHANNEL_ID"
 },
 "messageType": "block",
 "otherOptions": {}
@@ -668,7 +665,7 @@
 "channelId": {
 "__rl": true,
 "mode": "id",
-"value": "C07MB8PGZ36"
+"value": "REPLACE_ME_SLACK_CHANNEL_ID"
 },
 "messageType": "block",
 "otherOptions": {}
@@ -816,7 +813,7 @@
 "channelId": {
 "__rl": true,
 "mode": "id",
-"value": "C07MB8PGZ36"
+"value": "REPLACE_ME_SLACK_CHANNEL_ID"
 },
 "messageType": "block",
 "otherOptions": {}

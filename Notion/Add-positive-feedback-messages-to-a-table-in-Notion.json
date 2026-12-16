@@ -60,7 +60,7 @@
 ],
 "parameters": {
 "resource": "databasePage",
-"databaseId": "b7d1130a-3756-4bb3-aa56-0c77bf416437",
+"databaseId": "REPLACE_ME_NOTION_DATABASE_ID",
 "propertiesUi": {
 "propertyValues": [
 {

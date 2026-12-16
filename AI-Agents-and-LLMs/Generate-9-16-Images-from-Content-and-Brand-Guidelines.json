@@ -66,7 +66,7 @@
 "color": 6,
 "width": 290,
 "height": 1110,
-"content": "# Demo Author \n![Demo Author](https://example.com/avatar.png"
+"content": "## Setup\nChoose the Airtable base and tables for your brand guidelines and content."
 },
 "typeVersion": 1
 },
@@ -154,16 +154,14 @@
 "base": {
 "__rl": true,
 "mode": "list",
-"value": "appRDq3E42JNtruIP",
-"cachedResultUrl": "https://airtable.com/appRDq3E42JNtruIP",
-"cachedResultName": "Content Manager"
+"value": "REPLACE_ME_AIRTABLE_BASE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_BASE_ID"
 },
 "table": {
 "__rl": true,
 "mode": "list",
-"value": "tblF8Ye2g0gPdpsaI",
-"cachedResultUrl": "https://airtable.com/appRDq3E42JNtruIP/tblF8Ye2g0gPdpsaI",
-"cachedResultName": "Brand Guidelines"
+"value": "REPLACE_ME_AIRTABLE_TABLE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_TABLE_ID (Brand Guidelines)"
 },
 "options": {},
 "operation": "search"
@@ -188,16 +186,14 @@
 "base": {
 "__rl": true,
 "mode": "list",
-"value": "appRDq3E42JNtruIP",
-"cachedResultUrl": "https://airtable.com/appRDq3E42JNtruIP",
-"cachedResultName": "Content Manager"
+"value": "REPLACE_ME_AIRTABLE_BASE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_BASE_ID"
 },
 "table": {
 "__rl": true,
 "mode": "list",
-"value": "tblU1fgGH1LXwnWRb",
-"cachedResultUrl": "https://airtable.com/appRDq3E42JNtruIP/tblU1fgGH1LXwnWRb",
-"cachedResultName": "SEO Keywords"
+"value": "REPLACE_ME_AIRTABLE_TABLE_ID_2",
+"cachedResultName": "REPLACE_ME_AIRTABLE_TABLE_ID_2 (SEO Keywords)"
 },
 "options": {
 "fields": [
@@ -295,16 +291,14 @@
 "base": {
 "__rl": true,
 "mode": "list",
-"value": "appRDq3E42JNtruIP",
-"cachedResultUrl": "https://airtable.com/appRDq3E42JNtruIP",
-"cachedResultName": "Content Manager"
+"value": "REPLACE_ME_AIRTABLE_BASE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_BASE_ID"
 },
 "table": {
 "__rl": true,
 "mode": "list",
-"value": "tblU1fgGH1LXwnWRb",
-"cachedResultUrl": "https://airtable.com/appRDq3E42JNtruIP/tblU1fgGH1LXwnWRb",
-"cachedResultName": "SEO Keywords"
+"value": "REPLACE_ME_AIRTABLE_TABLE_ID_2",
+"cachedResultName": "REPLACE_ME_AIRTABLE_TABLE_ID_2 (SEO Keywords)"
 },
 "options": {}
 },
@@ -475,7 +469,7 @@
 "credentials": {
 "httpCustomAuth": {
 "id": "pJguwbEclNjPgU6F",
-"name": "Leo Custom Auth account"
+"name": "Custom auth account"
 }
 },
 "typeVersion": 4.2
@@ -512,7 +506,7 @@
 "credentials": {
 "httpCustomAuth": {
 "id": "pJguwbEclNjPgU6F",
-"name": "Leo Custom Auth account"
+"name": "Custom auth account"
 }
 },
 "typeVersion": 4.2
@@ -583,7 +577,7 @@
 "credentials": {
 "httpCustomAuth": {
 "id": "pJguwbEclNjPgU6F",
-"name": "Leo Custom Auth account"
+"name": "Custom auth account"
 }
 },
 "typeVersion": 4.2
@@ -670,7 +664,7 @@
 "credentials": {
 "httpCustomAuth": {
 "id": "pJguwbEclNjPgU6F",
-"name": "Leo Custom Auth account"
+"name": "Custom auth account"
 }
 },
 "typeVersion": 4.2
@@ -707,7 +701,7 @@
 "credentials": {
 "httpCustomAuth": {
 "id": "pJguwbEclNjPgU6F",
-"name": "Leo Custom Auth account"
+"name": "Custom auth account"
 }
 },
 "typeVersion": 4.2
@@ -778,7 +772,7 @@
 "credentials": {
 "httpCustomAuth": {
 "id": "pJguwbEclNjPgU6F",
-"name": "Leo Custom Auth account"
+"name": "Custom auth account"
 }
 },
 "typeVersion": 4.2
@@ -840,16 +834,14 @@
 "base": {
 "__rl": true,
 "mode": "list",
-"value": "appRDq3E42JNtruIP",
-"cachedResultUrl": "https://airtable.com/appRDq3E42JNtruIP",
-"cachedResultName": "Content Manager"
+"value": "REPLACE_ME_AIRTABLE_BASE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_BASE_ID"
 },
 "table": {
 "__rl": true,
 "mode": "list",
-"value": "tblqoaJ7bRLBgENED",
-"cachedResultUrl": "https://airtable.com/appRDq3E42JNtruIP/tblqoaJ7bRLBgENED",
-"cachedResultName": "Assets"
+"value": "REPLACE_ME_AIRTABLE_TABLE_ID_3",
+"cachedResultName": "REPLACE_ME_AIRTABLE_TABLE_ID_3 (Assets)"
 },
 "columns": {
 "value": {
@@ -1055,16 +1047,14 @@
 "base": {
 "__rl": true,
 "mode": "list",
-"value": "appRDq3E42JNtruIP",
-"cachedResultUrl": "https://airtable.com/appRDq3E42JNtruIP",
-"cachedResultName": "Content Manager"
+"value": "REPLACE_ME_AIRTABLE_BASE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_BASE_ID"
 },
 "table": {
 "__rl": true,
 "mode": "list",
-"value": "tblqoaJ7bRLBgENED",
-"cachedResultUrl": "https://airtable.com/appRDq3E42JNtruIP/tblqoaJ7bRLBgENED",
-"cachedResultName": "Assets"
+"value": "REPLACE_ME_AIRTABLE_TABLE_ID_3",
+"cachedResultName": "REPLACE_ME_AIRTABLE_TABLE_ID_3 (Assets)"
 },
 "columns": {
 "value": {
@@ -1403,7 +1393,7 @@
 "json": {
 "id": "recouwkSXqppzecEL",
 "Name": "Brand Story",
-"Description": "Demo Author was born from a love of AI, automation, and creativity. I saw businesses struggling with manual workflows and inefficiency, so I set out to build tools and share knowledge that simplify work and spark innovation. From branding to AI-native automations, the goal is simple: Empower businesses to work smarter, not harder.",
+"Description": "REPLACE_ME_BRAND_NAME was born from a love of AI, automation, and creativity. I saw businesses struggling with manual workflows and inefficiency, so I set out to build tools and share knowledge that simplify work and spark innovation. From branding to AI-native automations, the goal is simple: Empower businesses to work smarter, not harder.",
 "createdTime": "2024-12-19T04:54:09.000Z"
 }
 },
@@ -1463,7 +1453,7 @@
 "generated_images": [
 {
 "id": "03ae728b-f305-464d-9a61-92f624f50ee6",
-"url": "https://cdn.leonardo.ai/users/18c4756f-8bfb-4e43-ac59-cc3ced68c735/generations/40cf89f4-dc20-4546-b22c-26017f42d20f/Leonardo_Phoenix_10_Emerging_from_the_computer_screen_futurist_0.jpg",
+"url": "REPLACE_ME_SAMPLE_IMAGE_URL",
 "nsfw": false,
 "likeCount": 0,
 "motionMP4URL": null,
@@ -1585,7 +1575,7 @@
 "json": {
 "id": "recouwkSXqppzecEL",
 "Name": "Brand Story",
-"Content": "Demo Author was born from a love of AI, automation, and creativity. I saw businesses struggling with manual workflows and inefficiency, so I set out to build tools and share knowledge that simplify work and spark innovation. From branding to AI-native automations, the goal is simple: Empower businesses to work smarter, not harder.",
+"Content": "REPLACE_ME_BRAND_NAME was born from a love of AI, automation, and creativity. I saw businesses struggling with manual workflows and inefficiency, so I set out to build tools and share knowledge that simplify work and spark innovation. From branding to AI-native automations, the goal is simple: Empower businesses to work smarter, not harder.",
 "createdTime": "2024-12-19T04:54:09.000Z"
 }
 },

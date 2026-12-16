@@ -21,7 +21,7 @@
 "credentials": {
 "openAiApi": {
 "id": "X7Jf0zECd3IkQdSw",
-"name": "OpenAi (octionicsolutions)"
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -91,7 +91,7 @@
 "credentials": {
 "openAiApi": {
 "id": "X7Jf0zECd3IkQdSw",
-"name": "OpenAi (octionicsolutions)"
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1
@@ -213,7 +213,7 @@
 "credentials": {
 "notionApi": {
 "id": "ObmaBA0dJss3JJPv",
-"name": "Notion (octionicsolutions / Test)"
+"name": "Notion account"
 }
 },
 "executeOnce": true,
@@ -292,15 +292,14 @@
 "databaseId": {
 "__rl": true,
 "mode": "list",
-"value": "ec6dc7b4-9ce0-47f7-8025-ef09295999fd",
-"cachedResultUrl": "https://www.notion.so/ec6dc7b49ce047f78025ef09295999fd",
-"cachedResultName": "Knowledge Base"
+"value": "REPLACE_ME_NOTION_DATABASE_ID",
+"cachedResultName": "REPLACE_ME_NOTION_DATABASE_ID"
 }
 },
 "credentials": {
 "notionApi": {
 "id": "ObmaBA0dJss3JJPv",
-"name": "Notion (octionicsolutions / Test)"
+"name": "Notion account"
 }
 },
 "typeVersion": 1
@@ -329,16 +328,15 @@
 "databaseId": {
 "__rl": true,
 "mode": "list",
-"value": "ec6dc7b4-9ce0-47f7-8025-ef09295999fd",
-"cachedResultUrl": "https://www.notion.so/ec6dc7b49ce047f78025ef09295999fd",
-"cachedResultName": "Knowledge Base"
+"value": "REPLACE_ME_NOTION_DATABASE_ID",
+"cachedResultName": "REPLACE_ME_NOTION_DATABASE_ID"
 },
 "filterType": "manual"
 },
 "credentials": {
 "notionApi": {
 "id": "ObmaBA0dJss3JJPv",
-"name": "Notion (octionicsolutions / Test)"
+"name": "Notion account"
 }
 },
 "typeVersion": 2.2

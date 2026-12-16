@@ -30,7 +30,7 @@
 "color": 7,
 "width": 513,
 "height": 350.4434384638342,
-"content": "## STEP 1. Get a Google Drive file and upload to OpenAI \n\n[Music Festival example document](https://docs.google.com/document/d/1_miLvjUQJ-E9bWgEBK87nHZre26-4Fz0RpfSfO548H0/edit?usp=sharing\n)\n\n[OpenAI API doc for the file upload](https://platform.openai.com/docs/api-reference/files)\n"
+"content": "## STEP 1. Get a Google Drive file and upload to OpenAI \n\nSelect a file you own, such as a festival schedule, in the Google Drive node.\n\n[OpenAI API doc for the file upload](https://platform.openai.com/docs/api-reference/files)"
 },
 "typeVersion": 1
 },
@@ -46,9 +46,8 @@
 "fileId": {
 "__rl": true,
 "mode": "list",
-"value": "1_miLvjUQJ-E9bWgEBK87nHZre26-4Fz0RpfSfO548H0",
-"cachedResultUrl": "https://docs.google.com/document/d/1_miLvjUQJ-E9bWgEBK87nHZre26-4Fz0RpfSfO548H0/edit?usp=drivesdk",
-"cachedResultName": "Music Festival"
+"value": "REPLACE_ME_DRIVE_FILE_ID",
+"cachedResultName": "REPLACE_ME_DRIVE_FILE_ID"
 },
 "options": {
 "googleFileConversion": {
@@ -122,7 +121,7 @@
 "color": 4,
 "width": 508,
 "height": 487.17391304347825,
-"content": "### STEP 4. Expand the Assistant. Check the tutorials:\n\n[Create a WhatsApp bot](https://blog.n8n.io/whatsapp-bot/)\n[Create simple Telegram bot](https://blog.n8n.io/telegram-bots/)\n[![Create a Telegram AI bot](https://i.ytimg.com/vi/ODdRXozldPw/hqdefault.jpg)](https://www.youtube.com/watch?v=ODdRXozldPw)\n\n"
+"content": "### STEP 4. Expand the Assistant. Check the tutorials:\n\n[Create a WhatsApp bot](https://blog.n8n.io/whatsapp-bot/)\n[Create simple Telegram bot](https://blog.n8n.io/telegram-bots/)"
 },
 "typeVersion": 1
 },

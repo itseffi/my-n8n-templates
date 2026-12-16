@@ -397,16 +397,14 @@
 "base": {
 "__rl": true,
 "mode": "list",
-"value": "appM2JWvA5AstsGdn",
-"cachedResultUrl": "https://airtable.com/appM2JWvA5AstsGdn",
-"cachedResultName": "HN Who is hiring?"
+"value": "REPLACE_ME_AIRTABLE_BASE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_BASE_ID"
 },
 "table": {
 "__rl": true,
 "mode": "list",
-"value": "tblGvcOjqbliwM7AS",
-"cachedResultUrl": "https://airtable.com/appM2JWvA5AstsGdn/tblGvcOjqbliwM7AS",
-"cachedResultName": "Table 1"
+"value": "REPLACE_ME_AIRTABLE_TABLE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_TABLE_ID (Table 1)"
 },
 "columns": {
 "value": {
@@ -547,7 +545,7 @@
 "parameters": {
 "width": 380,
 "height": 500,
-"content": "## Hacker News - Who is Hiring Scrape\n\nIn this template we setup a scraper for the monthly HN Who is Hiring post. This way we can scrape the data and transform it to a common data strcutre.\n\nFirst we use the [Algolia Search](https://hn.algolia.com/) provided by hackernews to drill down the results.\n\nWe can use the official [Hacker News API](https://github.com/HackerNews/API\n) to get the post data and also all the replies!\n\nThis will obviously work for any kind of post on hacker news! Get creative 😃\n\nAll you need is an Openai Account to structure the text data and an Airtable Account (or similar) to write the results to a list.\n\nCopy my base https://airtable.com/appM2JWvA5AstsGdn/shrAuo78cJt5C2laR"
+"content": "## Hacker News - Who is Hiring Scrape\n\nIn this template we setup a scraper for the monthly HN Who is Hiring post. This way we can scrape the data and transform it to a common data strcutre.\n\nFirst we use the [Algolia Search](https://hn.algolia.com/) provided by hackernews to drill down the results.\n\nWe can use the official [Hacker News API](https://github.com/HackerNews/API\n) to get the post data and also all the replies!\n\nThis will obviously work for any kind of post on hacker news! Get creative 😃\n\nAll you need is an Openai Account to structure the text data and an Airtable Account (or similar) to write the results to a list.\n\nCreate an Airtable table with type, title, salary, company, location, apply_url, company_url, description and posted_date. Select it in the Airtable nodes."
 },
 "typeVersion": 1
 },

@@ -468,7 +468,7 @@
 "parameters": {
 "textBody": "={{ $json.output }}",
 "operation": "send",
-"phoneNumberId": "477115632141067",
+"phoneNumberId": "REPLACE_ME_WHATSAPP_PHONE_NUMBER_ID",
 "requestOptions": {},
 "additionalFields": {},
 "recipientPhoneNumber": "={{ $('WhatsApp Trigger').item.json.messages[0].from }}"

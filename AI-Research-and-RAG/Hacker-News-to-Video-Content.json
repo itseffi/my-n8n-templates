@@ -3,7 +3,7 @@
 "meta": {
 "instanceId": "d868e3d040e7bda892c81b17cf446053ea25d2556fcef89cbe19dd61a3e876e9"
 },
-"name": "Hacker News to Video Template - Demo Author",
+"name": "Hacker News to Video Template",
 "tags": [
 {
 "id": "04PL2irdWYmF2Dg3",
@@ -1055,7 +1055,7 @@
 "color": 6,
 "width": 252,
 "height": 946,
-"content": "# Demo Author \n![Demo Author](https://example.com/avatar.png"
+"content": "## Setup\nSelect your own media files. Review the generated content before sharing it."
 },
 "typeVersion": 1
 },

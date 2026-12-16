@@ -213,7 +213,7 @@
 "parameters": {
 "textBody": "={{ $json.output }}",
 "operation": "send",
-"phoneNumberId": "477115632141067",
+"phoneNumberId": "REPLACE_ME_WHATSAPP_PHONE_NUMBER_ID",
 "requestOptions": {},
 "additionalFields": {
 "previewUrl": false
@@ -239,7 +239,7 @@
 "parameters": {
 "textBody": "=I'm unable to process non-text messages. Please send only text messages. Thanks!",
 "operation": "send",
-"phoneNumberId": "477115632141067",
+"phoneNumberId": "REPLACE_ME_WHATSAPP_PHONE_NUMBER_ID",
 "requestOptions": {},
 "additionalFields": {
 "previewUrl": false
@@ -341,7 +341,7 @@
 "parameters": {
 "width": 338,
 "height": 92,
-"content": "### Want to handle all message types?\nCheck out my other WhatsApp template in my creator page! https://n8n.io/creators/jimleuk/"
+"content": "## Setup\nTest the WhatsApp trigger with a text message. Check the message type before passing other formats to the agent."
 },
 "typeVersion": 1
 },

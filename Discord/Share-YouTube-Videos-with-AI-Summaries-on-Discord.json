@@ -56,7 +56,7 @@
 "credentials": {
 "youTubeOAuth2Api": {
 "id": "uy3xy1Ks2ATwRGr4",
-"name": "Creator Magic - YouTube account"
+"name": "YouTube account"
 }
 },
 "typeVersion": 4.2
@@ -78,7 +78,7 @@
 "credentials": {
 "youTubeOAuth2Api": {
 "id": "uy3xy1Ks2ATwRGr4",
-"name": "Creator Magic - YouTube account"
+"name": "YouTube account"
 }
 },
 "typeVersion": 4.2
@@ -185,7 +185,7 @@
 "parameters": {
 "width": 448.11859838274916,
 "height": 417.2722371967648,
-"content": "### Summarise Your YouTube Videos with AI for Discord\n\n📽️ [Watch the Video Tutorial](https://mrc.fm/ai2d)\n\n* Add your [YouTube channel ID](https://www.youtube.com/account_advanced) to the URL in the first node: `https://www.youtube.com/feeds/videos.xml?channel_id=YOUR_CHANNEL_ID`.\n\n* Ensure authorization with the YouTube channel that you want to download captions from."
+"content": "### Summarise Your YouTube Videos with AI for Discord\n\n\n* Add your [YouTube channel ID](https://www.youtube.com/account_advanced) to the URL in the first node: `https://www.youtube.com/feeds/videos.xml?channel_id=YOUR_CHANNEL_ID`.\n\n* Ensure authorization with the YouTube channel that you want to download captions from."
 },
 "typeVersion": 1
 }

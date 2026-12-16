@@ -48,14 +48,13 @@
 "base": {
 "__rl": true,
 "mode": "list",
-"value": "appbgxPBurOmQK3E7",
-"cachedResultUrl": "https://airtable.com/appbgxPBurOmQK3E7",
-"cachedResultName": "Building Inventory Survey Example"
+"value": "REPLACE_ME_AIRTABLE_BASE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_BASE_ID"
 },
 "table": {
 "__rl": true,
 "mode": "id",
-"value": "tblEHkoTvKpa4Aa0Q"
+"value": "REPLACE_ME_AIRTABLE_TABLE_ID"
 },
 "options": {},
 "operation": "search",
@@ -460,14 +459,13 @@
 "base": {
 "__rl": true,
 "mode": "list",
-"value": "appbgxPBurOmQK3E7",
-"cachedResultUrl": "https://airtable.com/appbgxPBurOmQK3E7",
-"cachedResultName": "Building Inventory Survey Example"
+"value": "REPLACE_ME_AIRTABLE_BASE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_BASE_ID"
 },
 "table": {
 "__rl": true,
 "mode": "id",
-"value": "tblEHkoTvKpa4Aa0Q"
+"value": "REPLACE_ME_AIRTABLE_TABLE_ID"
 },
 "columns": {
 "value": {

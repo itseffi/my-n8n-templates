@@ -21,7 +21,7 @@
 "credentials": {
 "imap": {
 "id": "k31W9oGddl9pMDy4",
-"name": "IMAP info@n3witalia.com"
+"name": "IMAP account"
 }
 },
 "typeVersion": 2
@@ -84,7 +84,7 @@
 "credentials": {
 "smtp": {
 "id": "hRjP3XbDiIQqvi7x",
-"name": "SMTP info@n3witalia.com"
+"name": "SMTP account"
 }
 },
 "typeVersion": 2.1
@@ -344,7 +344,7 @@
 "credentials": {
 "gmailOAuth2": {
 "id": "nyuHvSX5HuqfMPlW",
-"name": "Gmail account (n3w.it)"
+"name": "Gmail account"
 }
 },
 "typeVersion": 2.1

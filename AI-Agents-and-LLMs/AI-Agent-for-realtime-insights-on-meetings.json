@@ -25,7 +25,7 @@
 "credentials": {
 "openAiApi": {
 "id": "SphXAX7rlwRLkiox",
-"name": "Test club key"
+"name": "OpenAI account"
 }
 },
 "typeVersion": 1.6
@@ -90,7 +90,7 @@
 "url": "https://us-west-2.recall.ai/api/v1/bot",
 "method": "POST",
 "options": {},
-"jsonBody": "={\n \"meeting_url\":\"{{ $json.meeting_url }}\",\n \"transcription_options\": {\n \"provider\": \"assembly_ai\"\n }\n,\n\"real_time_transcription\": {\n \"destination_url\": \"https://n8n.lowcoding.dev/webhook/d074ca1e-52f9-47af-8587-8c24d431f9cd\"\n },\n\"automatic_leave\": {\n \"silence_detection\": {\n \"timeout\": 300, \n \"activate_after\": 600\n },\n \"bot_detection\": {\n \"using_participant_events\": {\n \"timeout\": 600, \n \"activate_after\": 1200\n }\n },\n \"waiting_room_timeout\": 600,\n \"noone_joined_timeout\": 600,\n \"everyone_left_timeout\": 2,\n \"in_call_not_recording_timeout\": 600,\n \"recording_permission_denied_timeout\": 600\n}\n}",
+"jsonBody": "={\n \"meeting_url\":\"{{ $json.meeting_url }}\",\n \"transcription_options\": {\n \"provider\": \"assembly_ai\"\n }\n,\n\"real_time_transcription\": {\n \"destination_url\": \"REPLACE_ME_TRANSCRIPTION_WEBHOOK_URL\"\n },\n\"automatic_leave\": {\n \"silence_detection\": {\n \"timeout\": 300, \n \"activate_after\": 600\n },\n \"bot_detection\": {\n \"using_participant_events\": {\n \"timeout\": 600, \n \"activate_after\": 1200\n }\n },\n \"waiting_room_timeout\": 600,\n \"noone_joined_timeout\": 600,\n \"everyone_left_timeout\": 2,\n \"in_call_not_recording_timeout\": 600,\n \"recording_permission_denied_timeout\": 600\n}\n}",
 "sendBody": true,
 "specifyBody": "json",
 "authentication": "genericCredentialType",
@@ -131,7 +131,7 @@
 "credentials": {
 "openAiApi": {
 "id": "SphXAX7rlwRLkiox",
-"name": "Test club key"
+"name": "OpenAI account"
 }
 },
 "typeVersion": 4.2
@@ -179,7 +179,7 @@
 "color": 7,
 "width": 330.5152611046425,
 "height": 239.5888196628349,
-"content": "### ... or watch set up video [10 min]\n[![Youtube Thumbnail](https://res.cloudinary.com/de9jgixzm/image/upload/v1739773273/Youtube%20Thumbs/Realtim%20AI%20Agent.png)](https://www.youtube.com/watch?v=rtaX6BMiTeo)\n"
+"content": "## Setup\nUse your transcription webhook URL in the Recall request. Set REPLACE_ME_KEYWORD in the filter. Test with one matching sentence and one nonmatching sentence."
 },
 "typeVersion": 1
 },
@@ -195,7 +195,7 @@
 "color": 7,
 "width": 636,
 "height": 657,
-"content": "![Demo Logo](https://res.cloudinary.com/de9jgixzm/image/upload/v1739773200/Skool%20Assets/ejm3hqnvhgwpnu2fv92s.png)\n## AI Agent for realtime insights on meetings\n**Made by [Workflow Author](https://www.linkedin.com/in/example/) from community [Demo Community](https://www.example.com/community)**\n\nTranscribing meetings manually can be tedious and prone to error. This workflow automates the transcription process in real-time, ensuring that key discussions and decisions are accurately captured and easily accessible for later review, thus enhancing productivity and clarity in communications.\n\nThe workflow employs an AI-powered assistant to join virtual meetings and capture discussions through real-time transcription. Key functionalities include:\n- Automatic joining of meetings on platforms like Zoom, Google Meet, and others with the ability to provide real-time transcription.\n- Integration with transcription APIs (e.g., AssemblyAI) to deliver seamless and accurate capture of dialogue.\n- Structuring and storing transcriptions efficiently in a database for easy retrieval and analysis.\n\n1. **Real-Time Transcription**: The assistant captures audio during meetings and transcribes it in real-time, allowing participants to focus on discussions.\n2. **Keyword Recognition**: Key phrases can trigger specific actions, such as noting important points or making prompts to the assistant.\n3. **Structured Data Management**: The assistant maintains a database of transcriptions linked to meeting details for organized storage and quick access later."
+"content": "## AI Agent for realtime insights on meetings\n\nTranscribing meetings manually can be tedious and prone to error. This workflow automates the transcription process in real-time, ensuring that key discussions and decisions are accurately captured and easily accessible for later review, thus enhancing productivity and clarity in communications.\n\nThe workflow employs an AI-powered assistant to join virtual meetings and capture discussions through real-time transcription. Key functionalities include:\n- Automatic joining of meetings on platforms like Zoom, Google Meet, and others with the ability to provide real-time transcription.\n- Integration with transcription APIs (e.g., AssemblyAI) to deliver seamless and accurate capture of dialogue.\n- Structuring and storing transcriptions efficiently in a database for easy retrieval and analysis.\n\n1. **Real-Time Transcription**: The assistant captures audio during meetings and transcribes it in real-time, allowing participants to focus on discussions.\n2. **Keyword Recognition**: Key phrases can trigger specific actions, such as noting important points or making prompts to the assistant.\n3. **Structured Data Management**: The assistant maintains a database of transcriptions linked to meeting details for organized storage and quick access later."
 },
 "typeVersion": 1
 },
@@ -256,7 +256,7 @@
 },
 {
 "id": "107b26af-d1d2-40c7-ad4f-7193d3ae9b70",
-"name": "If Jimmy word",
+"name": "If keyword matches",
 "type": "n8n-nodes-base.if",
 "position": [
 80,
@@ -280,7 +280,7 @@
 "operation": "contains"
 },
 "leftValue": "={{ $('Scenario 2 Start - Webhook').item.json.body.data.transcript.words.map(word => word.text.replace(/'/g, \"''\")).join(\" \") }}",
-"rightValue": "=Jimmy"
+"rightValue": "=REPLACE_ME_KEYWORD"
 }
 ]
 }
@@ -426,7 +426,7 @@
 ],
 "Insert Transcription Part": [
 {
-"dialog": "[{\"order\": 1, \"words\": \"Wait.\", \"speaker\": \"Mark S.\", \"language\": null, \"speaker_id\": 100}, {\"order\": 2, \"words\": \"A bit.\", \"speaker\": \"Mark S.\", \"language\": null, \"speaker_id\": 100}, {\"order\": 3, \"words\": \"It's not even subtitles and it's not even a real. It's. A Google Meet.\", \"speaker\": \"Mark S.\", \"language\": null, \"speaker_id\": 100}, {\"order\": 4, \"words\": \"Same story. I wasn't prepared. I don't know what to tell you. Maybe my AI body can help me.\", \"speaker\": \"Mark S.\", \"language\": null, \"speaker_id\": 100}, {\"order\": 5, \"words\": \"What truth?\", \"speaker\": \"Mark S.\", \"language\": null, \"speaker_id\": 100}, {\"order\": 6, \"words\": \"You can get the same AI body in one day. Just drop AI in comment and I will. Send you a guide.\", \"speaker\": \"Mark S.\", \"language\": null, \"speaker_id\": 100}, {\"order\": 7, \"words\": \"As it works well.\", \"speaker\": \"Mark S.\", \"language\": \"null\", \"speaker_id\": 100}, {\"order\": 8, \"words\": \"As it works well.\", \"speaker\": \"Mark S.\", \"language\": \"null\", \"speaker_id\": 100}, {\"order\": 9, \"words\": \"As it works well.\", \"speaker\": \"Mark S.\", \"language\": \"null\", \"speaker_id\": 100}, {\"order\": 10, \"words\": \"Let's it works well.\", \"speaker\": \"Mark S.\", \"language\": \"null\", \"speaker_id\": 100}, {\"order\": 11, \"words\": \"Let's it works well.\", \"speaker\": \"Mark S.\", \"language\": \"null\", \"speaker_id\": 100}, {\"order\": 12, \"words\": \"Let's it works well.\", \"speaker\": \"Mark S.\", \"language\": \"null\", \"speaker_id\": 100, \"date_updated\": \"2024-11-22T08:41:24.164+01:00\"}, {\"order\": 13, \"words\": \"Let's it works well.\", \"speaker\": \"Mark S.\", \"language\": \"null\", \"speaker_id\": 100, \"date_updated\": \"2024-11-22T08:50:11.330+01:00\"}]",
+"dialog": "[{\"order\": 1, \"words\": \"Wait.\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": null, \"speaker_id\": 100}, {\"order\": 2, \"words\": \"A bit.\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": null, \"speaker_id\": 100}, {\"order\": 3, \"words\": \"It's not even subtitles and it's not even a real. It's. A Google Meet.\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": null, \"speaker_id\": 100}, {\"order\": 4, \"words\": \"Same story. I wasn't prepared. I don't know what to tell you. Maybe my AI body can help me.\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": null, \"speaker_id\": 100}, {\"order\": 5, \"words\": \"What truth?\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": null, \"speaker_id\": 100}, {\"order\": 6, \"words\": \"You can get the same AI body in one day. Just drop AI in comment and I will. Send you a guide.\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": null, \"speaker_id\": 100}, {\"order\": 7, \"words\": \"As it works well.\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": \"null\", \"speaker_id\": 100}, {\"order\": 8, \"words\": \"As it works well.\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": \"null\", \"speaker_id\": 100}, {\"order\": 9, \"words\": \"As it works well.\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": \"null\", \"speaker_id\": 100}, {\"order\": 10, \"words\": \"Let's it works well.\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": \"null\", \"speaker_id\": 100}, {\"order\": 11, \"words\": \"Let's it works well.\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": \"null\", \"speaker_id\": 100}, {\"order\": 12, \"words\": \"Let's it works well.\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": \"null\", \"speaker_id\": 100, \"date_updated\": \"2024-11-22T08:41:24.164+01:00\"}, {\"order\": 13, \"words\": \"Let's it works well.\", \"speaker\": \"REPLACE_ME_SPEAKER_NAME\", \"language\": \"null\", \"speaker_id\": 100, \"date_updated\": \"2024-11-22T08:50:11.330+01:00\"}]",
 "thread_id": "thread_0g7p3iE7MYmDPiUuPiZP5vfR",
 "date_updated": "2024-11-22T08:37:55.751+01:00"
 }
@@ -460,7 +460,7 @@
 }
 ],
 "source": "smart_annotator",
-"speaker": "Mark S.",
+"speaker": "REPLACE_ME_SPEAKER_NAME",
 "is_final": true,
 "language": null,
 "speaker_id": 100,
@@ -472,17 +472,8 @@
 },
 "query": {},
 "params": {},
-"headers": {
-"host": "n8n.lowcoding.dev",
-"accept": "*/*",
-"content-type": "application/json",
-"content-length": "495",
-"accept-encoding": "gzip",
-"x-forwarded-for": "52.10.191.34",
-"x-forwarded-host": "n8n.lowcoding.dev",
-"x-forwarded-proto": "https"
-},
-"webhookUrl": "https://n8n.lowcoding.dev/webhook/d074ca1e-52f9-47af-8587-8c24d431f9cd",
+"headers": {},
+"webhookUrl": "REPLACE_ME_TRANSCRIPTION_WEBHOOK_URL",
 "executionMode": "production"
 }
 ]
@@ -504,7 +495,7 @@
 ]
 ]
 },
-"If Jimmy word": {
+"If keyword matches": {
 "main": [
 [
 {
@@ -547,7 +538,7 @@
 "main": [
 [
 {
-"node": "If Jimmy word",
+"node": "If keyword matches",
 "type": "main",
 "index": 0
 }

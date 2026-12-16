@@ -145,16 +145,14 @@
 "base": {
 "__rl": true,
 "mode": "list",
-"value": "app7fh2kmMzPKS4RZ",
-"cachedResultUrl": "https://airtable.com/app7fh2kmMzPKS4RZ",
-"cachedResultName": "X Agent"
+"value": "REPLACE_ME_AIRTABLE_BASE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_BASE_ID"
 },
 "table": {
 "__rl": true,
 "mode": "list",
-"value": "tblf0cODJFdvDj7vU",
-"cachedResultUrl": "https://airtable.com/app7fh2kmMzPKS4RZ/tblf0cODJFdvDj7vU",
-"cachedResultName": "My Tweets"
+"value": "REPLACE_ME_AIRTABLE_TABLE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_TABLE_ID (My Tweets)"
 },
 "columns": {
 "value": {
@@ -323,16 +321,14 @@
 "base": {
 "__rl": true,
 "mode": "list",
-"value": "app7fh2kmMzPKS4RZ",
-"cachedResultUrl": "https://airtable.com/app7fh2kmMzPKS4RZ",
-"cachedResultName": "X Agent"
+"value": "REPLACE_ME_AIRTABLE_BASE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_BASE_ID"
 },
 "table": {
 "__rl": true,
 "mode": "list",
-"value": "tblf0cODJFdvDj7vU",
-"cachedResultUrl": "https://airtable.com/app7fh2kmMzPKS4RZ/tblf0cODJFdvDj7vU",
-"cachedResultName": "My Tweets"
+"value": "REPLACE_ME_AIRTABLE_TABLE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_TABLE_ID (My Tweets)"
 },
 "columns": {
 "value": {
@@ -480,16 +476,14 @@
 "base": {
 "__rl": true,
 "mode": "list",
-"value": "app7fh2kmMzPKS4RZ",
-"cachedResultUrl": "https://airtable.com/app7fh2kmMzPKS4RZ",
-"cachedResultName": "X Agent"
+"value": "REPLACE_ME_AIRTABLE_BASE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_BASE_ID"
 },
 "table": {
 "__rl": true,
 "mode": "list",
-"value": "tblf0cODJFdvDj7vU",
-"cachedResultUrl": "https://airtable.com/app7fh2kmMzPKS4RZ/tblf0cODJFdvDj7vU",
-"cachedResultName": "My Tweets"
+"value": "REPLACE_ME_AIRTABLE_TABLE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_TABLE_ID (My Tweets)"
 },
 "options": {
 "fields": [
@@ -524,16 +518,14 @@
 "base": {
 "__rl": true,
 "mode": "list",
-"value": "app7fh2kmMzPKS4RZ",
-"cachedResultUrl": "https://airtable.com/app7fh2kmMzPKS4RZ",
-"cachedResultName": "X Agent"
+"value": "REPLACE_ME_AIRTABLE_BASE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_BASE_ID"
 },
 "table": {
 "__rl": true,
 "mode": "list",
-"value": "tblf0cODJFdvDj7vU",
-"cachedResultUrl": "https://airtable.com/app7fh2kmMzPKS4RZ/tblf0cODJFdvDj7vU",
-"cachedResultName": "My Tweets"
+"value": "REPLACE_ME_AIRTABLE_TABLE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_TABLE_ID (My Tweets)"
 },
 "columns": {
 "value": {
@@ -805,7 +797,7 @@
 ],
 "parameters": {
 "text": "=Hi There, here is your readymade tweet - \n\n {{ $json.fields.Tweet }}\n\nAnd your readymade LinkedIn post -\n\n {{ $json.fields.LinkedIn }}\n\n",
-"chatId": "1297549992",
+"chatId": "REPLACE_ME_TELEGRAM_CHAT_ID",
 "additionalFields": {}
 },
 "credentials": {

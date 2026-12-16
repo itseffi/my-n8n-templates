@@ -681,7 +681,7 @@
 "color": 7,
 "width": 1627.0681704544622,
 "height": 636.4009080766225,
-"content": "## Prepare data in Google Sheets\nThis part of the workflow prepares the data for reading from a Google Sheets document containing information about different services or categories. Here's an example of Google Sheet: https://docs.google.com/spreadsheets/d/1DCf-phfLWvuTwu02bumx-qykVQeFANnacTTAkRj5tZk/edit?usp=sharing"
+"content": "## Prepare data in Google Sheets\nThis part of the workflow prepares the data for reading from a Google Sheets document containing information about different services or categories.\n\nCreate a sheet with your service data, displayName and status columns. Select it in both Google Sheets nodes."
 },
 "typeVersion": 1
 },

@@ -135,9 +135,8 @@
 "fileId": {
 "__rl": true,
 "mode": "list",
-"value": "1LZezppYrWpMStr4qJXtoIX-Dwzvgehll",
-"cachedResultUrl": "https://drive.google.com/file/d/1LZezppYrWpMStr4qJXtoIX-Dwzvgehll/view?usp=drivesdk",
-"cachedResultName": "crowdstrike.pdf"
+"value": "REPLACE_ME_DRIVE_FILE_ID",
+"cachedResultName": "REPLACE_ME_DRIVE_FILE_ID"
 },
 "options": {},
 "operation": "download"
@@ -293,7 +292,7 @@
 "color": 6,
 "width": 710.9124489067698,
 "height": 726.4452519516944,
-"content": "## Start here: Step-by Step Youtube Tutorial :star:\n\n[![Building an AI Crew to Analyze Financial Data with CrewAI and n8n](https://img.youtube.com/vi/pMvizUx5n1g/sddefault.jpg)](https://www.youtube.com/watch?v=pMvizUx5n1g)\n"
+"content": "## Setup\nSelect your source file in Google Drive and populate the vector store before asking questions."
 },
 "typeVersion": 1
 }

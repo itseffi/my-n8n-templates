@@ -243,9 +243,8 @@
 "databaseId": {
 "__rl": true,
 "mode": "list",
-"value": "9aba7f55-a7de-4329-9d5b-6d127937fa49",
-"cachedResultUrl": "https://www.notion.so/9aba7f55a7de43299d5b6d127937fa49",
-"cachedResultName": "LinkedIn Posts example"
+"value": "REPLACE_ME_NOTION_DATABASE_ID",
+"cachedResultName": "REPLACE_ME_NOTION_DATABASE_ID"
 },
 "filterType": "manual"
 },

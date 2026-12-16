@@ -147,8 +147,8 @@
 "calendar": {
 "__rl": true,
 "mode": "list",
-"value": "c_5792bdf04bc395cbcbc6f7b754268245a33779d36640cc80a357711aa2f09a0a@group.calendar.google.com",
-"cachedResultName": "n8n-events"
+"value": "REPLACE_ME_CALENDAR_ID",
+"cachedResultName": "REPLACE_ME_CALENDAR_ID"
 },
 "operation": "get"
 },
@@ -342,8 +342,8 @@
 "calendar": {
 "__rl": true,
 "mode": "list",
-"value": "c_5792bdf04bc395cbcbc6f7b754268245a33779d36640cc80a357711aa2f09a0a@group.calendar.google.com",
-"cachedResultName": "n8n-events"
+"value": "REPLACE_ME_CALENDAR_ID",
+"cachedResultName": "REPLACE_ME_CALENDAR_ID"
 },
 "operation": "update",
 "updateFields": {
@@ -438,8 +438,8 @@
 "calendar": {
 "__rl": true,
 "mode": "list",
-"value": "c_5792bdf04bc395cbcbc6f7b754268245a33779d36640cc80a357711aa2f09a0a@group.calendar.google.com",
-"cachedResultName": "n8n-events"
+"value": "REPLACE_ME_CALENDAR_ID",
+"cachedResultName": "REPLACE_ME_CALENDAR_ID"
 },
 "additionalFields": {
 "summary": "={{ $json.query.title }}",

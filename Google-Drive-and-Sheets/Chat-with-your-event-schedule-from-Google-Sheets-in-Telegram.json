@@ -76,7 +76,7 @@
 "id": "6714203d-04b3-4a3c-9183-09cddcffdfe8",
 "name": "scheduleURL",
 "type": "string",
-"value": "https://docs.google.com/spreadsheets/d/1BJFS9feEy94_WgIgzWZttBwzjp09siOw1xuUgq4yuI4"
+"value": "REPLACE_ME_SPREADSHEET_URL"
 }
 ]
 },
@@ -97,9 +97,8 @@
 "sheetName": {
 "__rl": true,
 "mode": "list",
-"value": "gid=0",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1BJFS9feEy94_WgIgzWZttBwzjp09siOw1xuUgq4yuI4/edit#gid=0",
-"cachedResultName": "Schedule"
+"value": "REPLACE_ME_SHEET_ID",
+"cachedResultName": "REPLACE_ME_SHEET_ID (Schedule)"
 },
 "documentId": {
 "__rl": true,

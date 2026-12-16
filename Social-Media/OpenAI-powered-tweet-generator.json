@@ -53,7 +53,7 @@
 "table": "main",
 "options": {},
 "operation": "append",
-"application": "appOaG8kEA8FAABOr"
+"application": "REPLACE_ME_AIRTABLE_BASE_ID"
 },
 "credentials": {
 "airtableApi": ""

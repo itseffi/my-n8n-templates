@@ -141,8 +141,8 @@
 "calendar": {
 "__rl": true,
 "mode": "list",
-"value": "user@example.com",
-"cachedResultName": "user@example.com"
+"value": "REPLACE_ME_CALENDAR_ID",
+"cachedResultName": "REPLACE_ME_CALENDAR_ID"
 },
 "operation": "getAll",
 "returnAll": true

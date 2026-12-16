@@ -29,9 +29,8 @@
 "folderToWatch": {
 "__rl": true,
 "mode": "list",
-"value": "18m0i341QLQuyWuHv_FBdz8-r-QDtofYm",
-"cachedResultUrl": "https://drive.google.com/drive/folders/18m0i341QLQuyWuHv_FBdz8-r-QDtofYm",
-"cachedResultName": "Influencersde"
+"value": "REPLACE_ME_DRIVE_FOLDER_ID",
+"cachedResultName": "REPLACE_ME_DRIVE_FOLDER_ID"
 }
 },
 "credentials": {
@@ -92,7 +91,7 @@
 "webhookId": "f6729386-9905-45f1-800f-4fe01a06ac9c",
 "parameters": {
 "text": "=🔔 ERROR SUBIENDO VIDEOS",
-"chatId": "-4127128831",
+"chatId": "REPLACE_ME_TELEGRAM_CHAT_ID",
 "additionalFields": {
 "appendAttribution": false
 }

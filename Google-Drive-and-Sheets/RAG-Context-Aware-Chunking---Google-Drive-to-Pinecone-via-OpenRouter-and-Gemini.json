@@ -141,9 +141,8 @@
 "fileId": {
 "__rl": true,
 "mode": "list",
-"value": "1gm0jxFTLuiWB5u4esEjzoCPImrVqu0AEMIKBIesTf9M",
-"cachedResultUrl": "https://docs.google.com/document/d/1gm0jxFTLuiWB5u4esEjzoCPImrVqu0AEMIKBIesTf9M/edit?usp=drivesdk",
-"cachedResultName": "Udit Rawat - Details"
+"value": "REPLACE_ME_DRIVE_FILE_ID",
+"cachedResultName": "REPLACE_ME_DRIVE_FILE_ID"
 },
 "options": {
 "googleFileConversion": {
@@ -298,7 +297,7 @@
 "parameters": {
 "width": 400,
 "height": 300,
-"content": "## Video Demo\n[![Video Thumbnail](https://img.youtube.com/vi/qBeWP65I4hg/maxresdefault.jpg)](https://www.youtube.com/watch?v=qBeWP65I4hg)"
+"content": "## Setup\nSelect the source file in Google Drive and the destination index in Pinecone. Verify the chunks with one short document."
 },
 "typeVersion": 1
 }

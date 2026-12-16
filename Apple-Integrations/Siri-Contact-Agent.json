@@ -6,17 +6,15 @@
         "operation": "search",
         "base": {
           "__rl": true,
-          "value": "appo2PMRHKC5xqeQe",
+          "value": "REPLACE_ME_AIRTABLE_BASE_ID",
           "mode": "list",
-          "cachedResultName": "Contact Information",
-          "cachedResultUrl": "https://airtable.com/appo2PMRHKC5xqeQe"
+          "cachedResultName": "REPLACE_ME_AIRTABLE_BASE_ID"
         },
         "table": {
           "__rl": true,
-          "value": "tblEdwApn1LvylF98",
+          "value": "REPLACE_ME_AIRTABLE_TABLE_ID",
           "mode": "list",
-          "cachedResultName": "Table 1",
-          "cachedResultUrl": "https://airtable.com/appo2PMRHKC5xqeQe/tblEdwApn1LvylF98"
+          "cachedResultName": "REPLACE_ME_AIRTABLE_TABLE_ID (Table 1)"
         },
         "options": {}
       },
@@ -40,17 +38,15 @@
         "operation": "upsert",
         "base": {
           "__rl": true,
-          "value": "appo2PMRHKC5xqeQe",
+          "value": "REPLACE_ME_AIRTABLE_BASE_ID",
           "mode": "list",
-          "cachedResultName": "Contact Information",
-          "cachedResultUrl": "https://airtable.com/appo2PMRHKC5xqeQe"
+          "cachedResultName": "REPLACE_ME_AIRTABLE_BASE_ID"
         },
         "table": {
           "__rl": true,
-          "value": "tblEdwApn1LvylF98",
+          "value": "REPLACE_ME_AIRTABLE_TABLE_ID",
           "mode": "list",
-          "cachedResultName": "Table 1",
-          "cachedResultUrl": "https://airtable.com/appo2PMRHKC5xqeQe/tblEdwApn1LvylF98"
+          "cachedResultName": "REPLACE_ME_AIRTABLE_TABLE_ID (Table 1)"
         },
         "columns": {
           "mappingMode": "defineBelow",

@@ -26,7 +26,7 @@
 "color": 7,
 "width": 727.9032097745135,
 "height": 110.58643966444157,
-"content": "# Auto Categorise Outlook Emails with AI\nBuilt by [Workflow Author](https://www.linkedin.com/in/example/) at [example.com](https://example.com)"
+"content": "# Auto Categorise Outlook Emails with AI"
 },
 "typeVersion": 1
 },
@@ -42,7 +42,7 @@
 "color": 7,
 "width": 506.8102696237577,
 "height": 337.24177957113216,
-"content": "### Watch Set Up Video 👇\n[![Auto Categorise Outlook Emails with AI](https://vdyfnvnstovfxpabhdjc.supabase.co/storage/v1/object/public/images/Thumbnails/auto-categories-emails.png?t=2024-10-11T09%3A56%3A37.961Z#full-width)](https://www.youtube.com/watch?v=EhRBkkjv_3c)\n\n"
+"content": "## Setup\nConnect Outlook and the model. Check the destination folders with sample messages before processing your inbox."
 },
 "typeVersion": 1
 },
@@ -74,9 +74,8 @@
 "folderId": {
 "__rl": true,
 "mode": "list",
-"value": "AQMkAGE3ZTU5MGMzLTFkNGItNGQ5Zi04MDQ1LThmNGFlMTVhYjMwYgAuAAAD8UhruVwm402lgPBG2Tj-aQEAnz-IOcWBGE2lrVuQgAF6zAAAAgFJAAAA",
-"cachedResultUrl": "https://outlook.office365.com/mail/AQMkAGE3ZTU5MGMzLTFkNGItNGQ5Zi04MDQ1LThmNGFlMTVhYjMwYgAuAAAD8UhruVwm402lgPBG2Tj%2FaQEAnz%2FIOcWBGE2lrVuQgAF6zAAAAgFJAAAA",
-"cachedResultName": "Junk Email"
+"value": "REPLACE_ME_OUTLOOK_FOLDER_ID",
+"cachedResultName": "REPLACE_ME_OUTLOOK_FOLDER_ID"
 },
 "messageId": {
 "__rl": true,
@@ -154,9 +153,8 @@
 "folderId": {
 "__rl": true,
 "mode": "list",
-"value": "AQMkAGE3ZTU5MGMzLTFkNGItNGQ5Zi04MDQ1LThmNGFlMTVhYjMwYgAuAAAD8UhruVwm402lgPBG2Tj-aQEAnz-IOcWBGE2lrVuQgAF6zAADLJmrBwAAAA==",
-"cachedResultUrl": "https://outlook.office365.com/mail/AQMkAGE3ZTU5MGMzLTFkNGItNGQ5Zi04MDQ1LThmNGFlMTVhYjMwYgAuAAAD8UhruVwm402lgPBG2Tj%2FaQEAnz%2FIOcWBGE2lrVuQgAF6zAADLJmrBwAAAA%3D%3D",
-"cachedResultName": "Receipt"
+"value": "REPLACE_ME_OUTLOOK_FOLDER_ID_2",
+"cachedResultName": "REPLACE_ME_OUTLOOK_FOLDER_ID_2"
 },
 "messageId": {
 "__rl": true,
@@ -200,9 +198,8 @@
 "folderId": {
 "__rl": true,
 "mode": "list",
-"value": "AQMkAGE3ZTU5MGMzLTFkNGItNGQ5Zi04MDQ1LThmNGFlMTVhYjMwYgAuAAAD8UhruVwm402lgPBG2Tj-aQEAnz-IOcWBGE2lrVuQgAF6zAADLJmrCAAAAA==",
-"cachedResultUrl": "https://outlook.office365.com/mail/AQMkAGE3ZTU5MGMzLTFkNGItNGQ5Zi04MDQ1LThmNGFlMTVhYjMwYgAuAAAD8UhruVwm402lgPBG2Tj%2FaQEAnz%2FIOcWBGE2lrVuQgAF6zAADLJmrCAAAAA%3D%3D",
-"cachedResultName": "Community"
+"value": "REPLACE_ME_OUTLOOK_FOLDER_ID_3",
+"cachedResultName": "REPLACE_ME_OUTLOOK_FOLDER_ID_3"
 },
 "messageId": {
 "__rl": true,
@@ -246,9 +243,8 @@
 "folderId": {
 "__rl": true,
 "mode": "list",
-"value": "AQMkAGE3ZTU5MGMzLTFkNGItNGQ5Zi04MDQ1LThmNGFlMTVhYjMwYgAuAAAD8UhruVwm402lgPBG2Tj-aQEAnz-IOcWBGE2lrVuQgAF6zAADLJmrCQAAAA==",
-"cachedResultUrl": "https://outlook.office365.com/mail/AQMkAGE3ZTU5MGMzLTFkNGItNGQ5Zi04MDQ1LThmNGFlMTVhYjMwYgAuAAAD8UhruVwm402lgPBG2Tj%2FaQEAnz%2FIOcWBGE2lrVuQgAF6zAADLJmrCQAAAA%3D%3D",
-"cachedResultName": "SaaS"
+"value": "REPLACE_ME_OUTLOOK_FOLDER_ID_4",
+"cachedResultName": "REPLACE_ME_OUTLOOK_FOLDER_ID_4"
 },
 "messageId": {
 "__rl": true,
@@ -709,9 +705,8 @@
 "folderId": {
 "__rl": true,
 "mode": "list",
-"value": "AQMkAGE3ZTU5MGMzLTFkNGItNGQ5Zi04MDQ1LThmNGFlMTVhYjMwYgAuAAAD8UhruVwm402lgPBG2Tj-aQEAnz-IOcWBGE2lrVuQgAF6zAADLJmrCwAAAA==",
-"cachedResultUrl": "https://outlook.office365.com/mail/AQMkAGE3ZTU5MGMzLTFkNGItNGQ5Zi04MDQ1LThmNGFlMTVhYjMwYgAuAAAD8UhruVwm402lgPBG2Tj%2FaQEAnz%2FIOcWBGE2lrVuQgAF6zAADLJmrCwAAAA%3D%3D",
-"cachedResultName": "Actioned"
+"value": "REPLACE_ME_OUTLOOK_FOLDER_ID_5",
+"cachedResultName": "REPLACE_ME_OUTLOOK_FOLDER_ID_5"
 },
 "messageId": {
 "__rl": true,

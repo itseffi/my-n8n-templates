@@ -105,15 +105,13 @@
 "sheetName": {
 "__rl": true,
 "mode": "list",
-"value": "gid=0",
-"cachedResultUrl": "",
-"cachedResultName": "List of URLs"
+"value": "REPLACE_ME_SHEET_ID",
+"cachedResultName": "REPLACE_ME_SHEET_ID (List of URLs)"
 },
 "documentId": {
 "__rl": true,
 "mode": "list",
 "value": "",
-"cachedResultUrl": "",
 "cachedResultName": "Google Sheets - Workflow Vision-Based Scraping"
 },
 "authentication": "serviceAccount"
@@ -154,7 +152,7 @@
 "color": 7,
 "width": 364.53488372093034,
 "height": 664.2441860465121,
-"content": "## Google Sheets - List of URLs\n\nThe Google Sheet will contain two sheets: \n- **List of URLs to** scrape \n- **Results** page, populated with the scraping results and AI-extracted data.\n\nHere is an **[example Google Sheet](https://docs.google.com/spreadsheets/d/10Gc7ooUeTBbOOE6bgdNe5vSKRkkcAamonsFSjFevkOE/)** you can use. The \"Results\" sheet is pre-configured for e-commerce website scraping. You can adapt it to your specific needs, but remember to adjust the `Structured Output Parser` node accordingly.\n"
+"content": "## Google Sheets - List of URLs\n\nThe Google Sheet will contain two sheets: \n- **List of URLs to** scrape \n- **Results** page, populated with the scraping results and AI-extracted data.\n\nCreate a List of URLs tab with a url column. Add a Results tab with the fields mapped in Google Sheets - Create Rows."
 },
 "typeVersion": 1
 },
@@ -366,7 +364,7 @@
 "color": 7,
 "width": 364.53488372093034,
 "height": 671.8750000000002,
-"content": "## Google Sheets - Create Rows\n\nThis node **creates rows** in the **Results** sheet using the extracted data. \n\nYou can use the **[example Google Sheet](https://docs.google.com/spreadsheets/d/10Gc7ooUeTBbOOE6bgdNe5vSKRkkcAamonsFSjFevkOE/)** as a template. However, ensure that the **columns in the Results sheet are aligned with the structure of the output** from the `Structured Output Parser node`.\n"
+"content": "## Google Sheets - Create Rows\n\nThis node **creates rows** in the **Results** sheet using the extracted data. \n\nUse the same spreadsheet and select the Results tab. Match the headers to the output mapping. The initial columns are promo, category, product_url, product_brand, product_price, promo_percent."
 },
 "typeVersion": 1
 },
@@ -452,16 +450,14 @@
 "sheetName": {
 "__rl": true,
 "mode": "list",
-"value": 648398171,
-"cachedResultUrl": "",
-"cachedResultName": "Results"
+"value": "REPLACE_ME_SHEET_ID_2",
+"cachedResultName": "REPLACE_ME_SHEET_ID_2 (Results)"
 },
 "documentId": {
 "__rl": true,
 "mode": "list",
-"value": "1g81_39MJUlwnInX30ZuBtHUb-Y80WrYyF5lccaRtcu0",
-"cachedResultUrl": "",
-"cachedResultName": "Google Sheets - Workflow Vision-Based Scraping"
+"value": "REPLACE_ME_SPREADSHEET_ID",
+"cachedResultName": "REPLACE_ME_SPREADSHEET_ID"
 },
 "authentication": "serviceAccount"
 },

@@ -21,7 +21,7 @@
 "credentials": {
 "imap": {
 "id": "k31W9oGddl9pMDy4",
-"name": "IMAP info@n3witalia.com"
+"name": "IMAP account"
 }
 },
 "typeVersion": 2
@@ -59,7 +59,7 @@
 "credentials": {
 "smtp": {
 "id": "hRjP3XbDiIQqvi7x",
-"name": "SMTP info@n3witalia.com"
+"name": "SMTP account"
 }
 },
 "typeVersion": 2.1
@@ -186,7 +186,7 @@
 ],
 "webhookId": "d6dd2e7c-90ea-4b65-9c64-523d2541a054",
 "parameters": {
-"sendTo": "info@n3w.it",
+"sendTo": "recipient@example.invalid",
 "message": "=<h3>MESSAGE</h3>\n{{ $('Email Trigger (IMAP)').item.json.textHtml }}\n\n<h3>AI RESPONSE</h3>\n{{ $json.email }}",
 "options": {},
 "subject": "=[Approval Required] {{ $('Email Trigger (IMAP)').item.json.subject }}",
@@ -196,7 +196,7 @@
 "credentials": {
 "gmailOAuth2": {
 "id": "nyuHvSX5HuqfMPlW",
-"name": "Gmail account (n3w.it)"
+"name": "Gmail account"
 }
 },
 "typeVersion": 2.1
@@ -347,13 +347,12 @@
 "__rl": true,
 "mode": "list",
 "value": "My Drive",
-"cachedResultUrl": "https://drive.google.com/drive/my-drive",
 "cachedResultName": "My Drive"
 },
 "folderId": {
 "__rl": true,
 "mode": "id",
-"value": "=test-whatsapp"
+"value": "REPLACE_ME_DRIVE_FOLDER_ID"
 }
 },
 "options": {},

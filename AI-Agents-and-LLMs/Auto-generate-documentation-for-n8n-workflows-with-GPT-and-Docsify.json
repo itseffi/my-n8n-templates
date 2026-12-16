@@ -423,7 +423,7 @@
 "credentials": {
 "n8nApi": {
 "id": "eW7IdTFt4ARJbEwR",
-"name": "Ted n8n account"
+"name": "n8n account"
 }
 },
 "typeVersion": 1
@@ -1068,7 +1068,7 @@
 "credentials": {
 "n8nApi": {
 "id": "eW7IdTFt4ARJbEwR",
-"name": "Ted n8n account"
+"name": "n8n account"
 }
 },
 "typeVersion": 1,
@@ -1219,7 +1219,7 @@
 "credentials": {
 "n8nApi": {
 "id": "eW7IdTFt4ARJbEwR",
-"name": "Ted n8n account"
+"name": "n8n account"
 }
 },
 "typeVersion": 1

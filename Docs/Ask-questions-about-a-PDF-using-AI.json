@@ -15,7 +15,7 @@
 "fileId": {
 "__rl": true,
 "mode": "url",
-"value": "https://drive.google.com/file/d/11Koq9q53nkk0F5Y8eZgaWJUVR03I4-MM/view"
+"value": "REPLACE_ME_DRIVE_FILE_URL"
 },
 "options": {},
 "operation": "download"
@@ -273,7 +273,7 @@
 "id": "50025ff5-1b53-475f-b150-2aafef1c4c21",
 "name": "file_url",
 "type": "string",
-"value": "https://drive.google.com/file/d/11Koq9q53nkk0F5Y8eZgaWJUVR03I4-MM/view"
+"value": "REPLACE_ME_DRIVE_FILE_URL"
 }
 ]
 }

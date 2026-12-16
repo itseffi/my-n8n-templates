@@ -48,9 +48,8 @@
 "databaseId": {
 "__rl": true,
 "mode": "list",
-"value": "17b11930-c10f-8000-a545-ece7cade03f9",
-"cachedResultUrl": "https://www.notion.so/17b11930c10f8000a545ece7cade03f9",
-"cachedResultName": "Embeddings"
+"value": "REPLACE_ME_NOTION_DATABASE_ID",
+"cachedResultName": "REPLACE_ME_NOTION_DATABASE_ID"
 }
 },
 "credentials": {

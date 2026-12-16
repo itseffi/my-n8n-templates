@@ -140,16 +140,14 @@
 "base": {
 "__rl": true,
 "mode": "list",
-"value": "appiNoPRvhJxz9crl",
-"cachedResultUrl": "https://airtable.com/appiNoPRvhJxz9crl",
-"cachedResultName": "US Grants.gov Tracker"
+"value": "REPLACE_ME_AIRTABLE_BASE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_BASE_ID"
 },
 "table": {
 "__rl": true,
 "mode": "list",
-"value": "tblX93C9MNzizhibd",
-"cachedResultUrl": "https://airtable.com/appiNoPRvhJxz9crl/tblX93C9MNzizhibd",
-"cachedResultName": "Table 1"
+"value": "REPLACE_ME_AIRTABLE_TABLE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_TABLE_ID (Table 1)"
 },
 "columns": {
 "value": {
@@ -459,16 +457,14 @@
 "base": {
 "__rl": true,
 "mode": "list",
-"value": "appiNoPRvhJxz9crl",
-"cachedResultUrl": "https://airtable.com/appiNoPRvhJxz9crl",
-"cachedResultName": "US Grants.gov Tracker"
+"value": "REPLACE_ME_AIRTABLE_BASE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_BASE_ID"
 },
 "table": {
 "__rl": true,
 "mode": "list",
-"value": "tblX93C9MNzizhibd",
-"cachedResultUrl": "https://airtable.com/appiNoPRvhJxz9crl/tblX93C9MNzizhibd",
-"cachedResultName": "Table 1"
+"value": "REPLACE_ME_AIRTABLE_TABLE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_TABLE_ID (Table 1)"
 },
 "options": {},
 "operation": "search",
@@ -579,7 +575,7 @@
 "color": 7,
 "width": 520,
 "height": 480,
-"content": "## 3. Save Results to Grant Tracker\n[Learn more about the Airtable Node](https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.airtable/)\n\nIn n8n, it's easy to send your data anywhere to manage yourself, share with your team or reuse with other workflows. Here for demonstration purposes, we'll just store each grant as a row in our Airtable database.\n\nCheck out the sample Airtable here: https://airtable.com/appiNoPRvhJxz9crl/shrRdP6zstgsxjDKL"
+"content": "## 3. Save Results to Grant Tracker\n[Learn more about the Airtable Node](https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.airtable/)\n\nIn n8n, it's easy to send your data anywhere to manage yourself, share with your team or reuse with other workflows. Here for demonstration purposes, we'll just store each grant as a row in our Airtable database.\n\nCreate an Airtable tracker with the following fields. URL, Goal, Notes, Title, Agency, Status, Funding, Duration, Award Floor, Posted Date, Agency Email, Agency Phone, Eligibility?, Award Ceiling, Response Date, Success Criteria, Eligibility Notes, Opportunity Number. Select the same table in the grant lookup and save nodes."
 },
 "typeVersion": 1
 },
@@ -627,16 +623,14 @@
 "base": {
 "__rl": true,
 "mode": "list",
-"value": "appiNoPRvhJxz9crl",
-"cachedResultUrl": "https://airtable.com/appiNoPRvhJxz9crl",
-"cachedResultName": "US Grants.gov Tracker"
+"value": "REPLACE_ME_AIRTABLE_BASE_ID",
+"cachedResultName": "REPLACE_ME_AIRTABLE_BASE_ID"
 },
 "table": {
 "__rl": true,
 "mode": "list",
-"value": "tblaS91hyhguntfaC",
-"cachedResultUrl": "https://airtable.com/appiNoPRvhJxz9crl/tblaS91hyhguntfaC",
-"cachedResultName": "Subscribers"
+"value": "REPLACE_ME_AIRTABLE_TABLE_ID_2",
+"cachedResultName": "REPLACE_ME_AIRTABLE_TABLE_ID_2 (Subscribers)"
 },
 "options": {},
 "operation": "search",
@@ -701,7 +695,7 @@
 "parameters": {
 "width": 460,
 "height": 900,
-"content": "## Try It Out!\n\n### This n8n templates demonstrates how to automatically ingest a source of leads at regular intervals and take advantage of n8n's remove duplicates node to simplify duplicate detection.\nAdditionally after the leads are captured, a simple alerts notification can be generated and shared with team members.\n\n### How it works\n* A scheduled trigger is set to fetch a list of AI grants listed on the grants.gov website in the past day.\n* A Remove Duplicates node is used to track Grant IDs to filter out those already processed by the workflow.\n* New grants are summarized and analysed by AI nodes to determine eligibility and interest which is then saved to an Airtable database.\n* Another scheduled trigger starts a little later than the first to collect and summarize the new grants\n* The results are then compiled into an email template using the HTML node, in the form of a newsletter designed to alert and brief team members of new AI grants.\n* This email is then sent to a list of subscribers using the gmail node.\n\n## How to use\n* Make a copy of sample Airtable here: https://airtable.com/appiNoPRvhJxz9crl/shrRdP6zstgsxjDKL\n* The filters for fetching the grants is currently set to the \"AI\" category. Feel free to change this to include more categories.\n* Not interested in grants, this template can works for other sources of leads just change the endpoint and how you're defining the item ID to track.\n\n\n### Need Help?\nJoin the [Discord](https://discord.com/invite/XPKeKXeB7d) or ask in the [Forum](https://community.n8n.io/)!\n\nHappy Hacking!"
+"content": "## Try It Out!\n\n### This n8n templates demonstrates how to automatically ingest a source of leads at regular intervals and take advantage of n8n's remove duplicates node to simplify duplicate detection.\nAdditionally after the leads are captured, a simple alerts notification can be generated and shared with team members.\n\n### How it works\n* A scheduled trigger is set to fetch a list of AI grants listed on the grants.gov website in the past day.\n* A Remove Duplicates node is used to track Grant IDs to filter out those already processed by the workflow.\n* New grants are summarized and analysed by AI nodes to determine eligibility and interest which is then saved to an Airtable database.\n* Another scheduled trigger starts a little later than the first to collect and summarize the new grants\n* The results are then compiled into an email template using the HTML node, in the form of a newsletter designed to alert and brief team members of new AI grants.\n* This email is then sent to a list of subscribers using the gmail node.\n\n## How to use\n* Create a grants table using the fields in Save to Tracker. Create a separate subscribers table with an Email field and select it in Get Subscribers.\n* The filters for fetching the grants is currently set to the \"AI\" category. Feel free to change this to include more categories.\n* Not interested in grants, this template can works for other sources of leads just change the endpoint and how you're defining the item ID to track.\n\n\n### Need Help?\nJoin the [Discord](https://discord.com/invite/XPKeKXeB7d) or ask in the [Forum](https://community.n8n.io/)!\n\nHappy Hacking!"
 },
 "typeVersion": 1
 },

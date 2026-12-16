@@ -114,7 +114,7 @@
 "simple": false,
 "filters": {
 "q": "has:attachment",
-"sender": "invoices@paypal.com"
+"sender": "filter-sender@example.invalid"
 },
 "options": {
 "downloadAttachments": true
@@ -303,9 +303,8 @@
 "documentId": {
 "__rl": true,
 "mode": "list",
-"value": "1omHDl1jpjHyrtga2ZHBddUkbkdatEr1ga9vHc4fQ1pI",
-"cachedResultUrl": "https://docs.google.com/spreadsheets/d/1omHDl1jpjHyrtga2ZHBddUkbkdatEr1ga9vHc4fQ1pI/edit?usp=drivesdk",
-"cachedResultName": "Invoice Reconciliation"
+"value": "REPLACE_ME_SPREADSHEET_ID",
+"cachedResultName": "REPLACE_ME_SPREADSHEET_ID"
 }
 },
 "credentials": {

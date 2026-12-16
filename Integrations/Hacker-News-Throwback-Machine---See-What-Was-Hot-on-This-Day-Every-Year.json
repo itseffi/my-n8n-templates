@@ -246,7 +246,7 @@
 ],
 "parameters": {
 "text": "={{ $json.text }}",
-"chatId": "@OnThisDayHN",
+"chatId": "REPLACE_ME_TELEGRAM_CHAT_ID",
 "additionalFields": {
 "parse_mode": "Markdown",
 "appendAttribution": false
@@ -255,7 +255,7 @@
 "credentials": {
 "telegramApi": {
 "id": "6nIwfhIWcwJFTPTg",
-"name": "OnThisDayHNBot"
+"name": "Telegram account"
 }
 },
 "typeVersion": 1.2
